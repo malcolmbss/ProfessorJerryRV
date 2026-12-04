@@ -8,13 +8,13 @@
 
     <div class="card-grid three-column">
       <article class="service-card reveal">
-        <a class="service-icon-link" href="services.html#training" aria-label="Learn about training">
-          <span class="icon" aria-hidden="true">&#x1F393;</span>
+        <a class="service-icon-link" href="services.html#training" aria-label="Learn about RV Confidence College">
+          <img src="/assets/images/rv-confidence-college-icon.png" alt="" width="84" height="56" loading="lazy">
         </a>
-        <h3 id="training"><a class="service-title-link" href="services.html#training">RV Consulting &amp; Training</a></h3>
+        <h3 id="training"><a class="service-title-link" href="services.html#training">RV Confidence College</a></h3>
         <p>Hands-on orientation and patient instruction tailored to your RV, your experience level, and the way you
           travel.</p>
-        <a href="services.html#training">Learn about consulting &amp; training <span aria-hidden="true">&#x2192;</span></a>
+        <a href="services.html#training">Explore training &amp; consulting <span aria-hidden="true">&#x2192;</span></a>
       </article>
       <article class="service-card reveal">
         <a class="service-icon-link" href="services.html#service" aria-label="Learn about service">

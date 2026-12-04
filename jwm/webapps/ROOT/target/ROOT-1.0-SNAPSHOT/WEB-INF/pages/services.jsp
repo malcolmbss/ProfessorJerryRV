@@ -6,6 +6,7 @@
 <%@ include file="/WEB-INF/shared/head-start.jspf" %>
 <%@ include file="/WEB-INF/heads/services.jspf" %>
 <link rel="stylesheet" href="assets/css/topic-picker.css">
+<link rel="stylesheet" href="assets/css/rv-confidence-college.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
