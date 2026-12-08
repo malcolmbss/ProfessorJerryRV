@@ -8,17 +8,19 @@
 
     <div class="card-grid three-column">
       <article class="service-card reveal">
-        <a class="service-icon-link" href="services.html#training" aria-label="Learn about RV Confidence College">
-          <img src="/assets/images/rv-confidence-college-icon.png" alt="" width="84" height="56" loading="lazy">
+        <a class="service-card-mark" href="services.html#training">
+          <img class="service-card-college-logo" src="/assets/images/rv-confidence-college-logo.png"
+               alt="RV Confidence College" loading="lazy">
         </a>
-        <h3 id="training"><a class="service-title-link" href="services.html#training">RV Confidence College</a></h3>
+        <h3 id="training"><a class="service-title-link" href="services.html#training">Training and Consulting</a></h3>
         <p>Hands-on orientation and patient instruction tailored to your RV, your experience level, and the way you
           travel.</p>
         <a href="services.html#training">Explore training &amp; consulting <span aria-hidden="true">&#x2192;</span></a>
       </article>
       <article class="service-card reveal">
-        <a class="service-icon-link" href="services.html#service" aria-label="Learn about service">
-          <span class="icon" aria-hidden="true">&#x1F527;</span>
+        <a class="service-card-mark" href="services.html#service" aria-label="Learn about RV maintenance and service">
+          <img class="service-card-college-logo" src="/assets/images/rv-maintenance-logo.png"
+               alt="" loading="lazy">
         </a>
         <h3 id="service"><a class="service-title-link" href="services.html#service">RV Maintenance &amp; Service</a></h3>
         <p>Practical troubleshooting, maintenance assistance, and straightforward explanations of what failed and
@@ -26,14 +28,12 @@
         <a href="services.html#service">Learn about maintenance &amp; service <span aria-hidden="true">&#x2192;</span></a>
       </article>
       <article class="service-card reveal">
-        <a class="service-icon-link" href="services.html#inspections" aria-label="Learn about inspections">
-          <span class="icon" aria-hidden="true">&#x2713;</span>
+        <a class="service-card-mark" href="services.html#inspections"
+           aria-label="Learn about RV inspections by an NRVIA Certified RV Inspector">
+          <img class="service-card-college-logo" src="/assets/images/rv-inspections-logo.png"
+               alt="" loading="lazy">
         </a>
         <h3 id="inspections"><a class="service-title-link" href="services.html#inspections">RV Inspections</a></h3>
-        <center>
-          <a href="services.html#inspections" aria-label="Learn about inspections"><img style="width:50px"
-              src="/assets/images/nrvia-patch.png" alt="Certified RV Inspector certification" loading="lazy"></a>
-        </center>
         <p>Detailed, independent inspections by a <b>National RV Inspectors Association (<a target="_new"
               href="https://nrvia.org">NRVIA)</a></b> certified inspector that help buyers and owners make informed
           decisions before problems become expensive.</p>

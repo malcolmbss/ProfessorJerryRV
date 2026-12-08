@@ -396,3 +396,29 @@ label.service-discount-checkbox input[type="checkbox"] {
   outline-offset: 4px;
   border-radius: 2px;
 }
+
+/* Homepage service card marks */
+#services .service-card-mark {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+}
+#services .service-card-mark:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+#services .service-card-college-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1136 / 344;
+  object-fit: contain;
+}
+#services .service-card-emblem,
+#services .service-card-patch {
+  display: block;
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+}

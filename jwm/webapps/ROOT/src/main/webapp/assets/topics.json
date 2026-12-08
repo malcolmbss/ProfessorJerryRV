@@ -192,6 +192,15 @@
     "href": "index.html#services"
   },
   {
+    "label": "RV Confidence College",
+    "href": "services.html#training"
+  },
+  {
+    "label": "Seminars",
+    "href": "services.html#seminars",
+        "keywords": ["rally", "rallies", "meet-up", "meet-ups"]
+  },
+  {
     "label": "Super C RV Inspection",
     "href": "services.html#inspect-super-c",
     "keywords": ["super c", "super-c", "superc"]
