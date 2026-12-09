@@ -1,3 +1,4 @@
+<%@ include file="/WEB-INF/picks/items/bucket-seat.jspf" %>
 <%@ include file="/WEB-INF/picks/items/tailgate-ladder.jspf" %>
 <%@ include file="/WEB-INF/picks/items/water-hose.jspf" %>
 <%@ include file="/WEB-INF/picks/items/wheel-lock.jspf" %>

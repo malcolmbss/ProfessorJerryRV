@@ -1,0 +1,24 @@
+<article class="partner-card pick-card" id="bucket-seat">
+  <div class="pick-photo-frame">
+    <img class="pick-photo" src="assets/images/Faint%20blue%20bucket%20on%20gravel.png"
+         alt="Camouflage swivel seat cushion snapped onto a blue five-gallon bucket"
+         width="1536" height="1024" loading="lazy">
+    <img class="pick-photo-badge" src="assets/icons/just-added.svg" alt="Just Added" width="144" height="144">
+  </div>
+  <div class="partner-body">
+    <p class="tag">Camping and RV Gear</p>
+    <h2>5-Gallon Bucket Seat with 360&deg; Swivel</h2>
+    <p>This snap-on seat turns a standard five-gallon bucket into a padded stool. It has a
+      3-inch foam cushion, a waterproof cover, and a quiet 360-degree swivel so you can turn
+      without moving the bucket.</p>
+    <aside aria-labelledby="bucket-seat-take" class="pick-assessment">
+      <h3 id="bucket-seat-take">Jerry&#x2019;s take</h3>
+      <p>Have you noticed that much of your RV maintenance activity seems to occur less than 4 feet off the ground, like checking a tire or working at a low
+        storage compartment? If you already carry a bucket in your RV, this cushion gives it a
+        second use without taking up room for another chair. The bucket shown illustrates
+        how the cushion mounts.</p>
+    </aside>
+    <a target="_amazon" class="button button-dark" href="https://link.amazon/B0coYEvoY">View on Amazon</a>
+    <p>I may earn a commission from qualifying purchases through this Amazon link.</p>
+  </div>
+</article>

@@ -74,6 +74,11 @@
       background: #dce7f2;
     }
 
+    img.pick-photo {
+      height: auto;
+      flex: none;
+    }
+
     .pick-photo-placeholder {
       display: grid;
       height: 100%;
@@ -88,4 +93,17 @@
 
 .picks-inline-2 {
   color:red;
+}
+
+
+.pick-photo-frame {
+  position: relative;
+  flex: none;
+}
+.pick-photo-badge {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: min(42%, 9rem);
+  height: auto;
+  pointer-events: none;
 }

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144">
+  <path d="M0 67 67 0h48L0 115Z" fill="#102541"/>
+  <path d="M0 68 68 0m46 0L0 114" fill="none" stroke="#f2c454" stroke-width="2"/>
+  <text x="0" y="0" transform="translate(46 46) rotate(-45)" fill="#fff" text-anchor="middle"
+        dominant-baseline="central" font-family="Arial, sans-serif" font-size="18" font-weight="700">Just Added</text>
+</svg>
