@@ -1,6 +1,8 @@
 (() => {
   const popup = document.getElementById("grand-opening-popup");
   const openButton = document.querySelector("[data-sale-open]");
+  const collegePopup = document.getElementById("college-intro-popup");
+  const collegeOpenButton = document.querySelector("[data-college-open]");
   if (!popup || !openButton) return;
 
   const seenKey = "professor-jerry-grand-opening-2026-seen";
@@ -53,6 +55,10 @@
   async function showSale() {
     clearTimeout(openTimer);
     if (popup.open) return;
+    if (collegePopup?.open) {
+      openTimer = setTimeout(showSale, 7000);
+      return;
+    }
     clearTimeout(closeTimer);
     closing = false;
     popup.classList.remove("is-closing");
@@ -90,6 +96,62 @@
   try { alreadySeen = localStorage.getItem(seenKey) === "true"; } catch {
     // Without storage, show automatically once per page load.
   }
-  if (!alreadySeen) openTimer = setTimeout(showSale, 7000);
+  if (!alreadySeen) {
+    openTimer = setTimeout(showSale, 7000);
+  }
+
+  const collegeSeenKey = "professor-jerry-rv-confidence-college-intro-seen";
+  if (!collegePopup) return;
+
+  let collegeAutoClose;
+  let collegeExitTimer;
+
+  function dismissCollege() {
+    if (!collegePopup.open || collegePopup.classList.contains("is-closing")) return;
+    clearTimeout(collegeAutoClose);
+    if (reducedMotion.matches) {
+      collegePopup.close();
+      return;
+    }
+    collegePopup.classList.add("is-closing");
+    collegeExitTimer = setTimeout(() => collegePopup.close(), 750);
+  }
+
+  collegePopup.querySelector('form[method="dialog"]').addEventListener("submit", event => {
+    event.preventDefault();
+    dismissCollege();
+  });
+  collegePopup.addEventListener("cancel", event => {
+    event.preventDefault();
+    dismissCollege();
+  });
+  collegePopup.addEventListener("close", () => {
+    clearTimeout(collegeAutoClose);
+    clearTimeout(collegeExitTimer);
+    collegePopup.classList.remove("is-closing");
+  });
+
+  function showCollege() {
+    if (popup.open || collegePopup.open) return;
+    collegePopup.showModal();
+    const entranceDuration = reducedMotion.matches ? 0 : 1100;
+    collegeAutoClose = setTimeout(dismissCollege, entranceDuration + 15000);
+    try { localStorage.setItem(collegeSeenKey, "true"); } catch {
+      // The manual button works even when storage is unavailable.
+    }
+  }
+
+  collegeOpenButton?.addEventListener("click", showCollege);
+
+  if (alreadySeen) {
+    setTimeout(() => {
+      try {
+        if (localStorage.getItem(collegeSeenKey) === "true") return;
+      } catch {
+        return;
+      }
+      showCollege();
+    }, 7000);
+  }
 })();
 

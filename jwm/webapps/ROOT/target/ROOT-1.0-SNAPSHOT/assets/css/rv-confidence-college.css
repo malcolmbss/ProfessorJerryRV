@@ -1,0 +1,49 @@
+#training.inner-page-heading {
+  background: #faf7ef;
+}
+
+.rv-confidence-college-logo {
+  display: block;
+  width: 100%;
+  max-width: 510px;
+  height: auto;
+}
+
+.rv-confidence-college-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.rv-confidence-college-note {
+  margin: 1rem 0 0;
+  font-size: 0.875rem;
+}
+
+.rv-confidence-college-intro {
+  max-width: 70ch;
+}
+
+.seminar-preview {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.75rem;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.55rem 0.8rem;
+  margin: 0.5rem 0 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: #faf7ef;
+  color: var(--navy);
+  font-size: 0.875rem;
+}
+
+.seminar-preview-icon {
+  width: 0;
+  height: 0;
+  border-top: 0.32rem solid transparent;
+  border-bottom: 0.32rem solid transparent;
+  border-left: 0.52rem solid currentColor;
+}

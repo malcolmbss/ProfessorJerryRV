@@ -1,0 +1,24 @@
+.catalog-heading { background: #faf7ef; }
+.catalog-heading h1 { margin-top: 1rem; }
+.catalog-list { padding-block: 2.5rem 4rem; }
+.catalog-group + .catalog-group { margin-top: 2.5rem; }
+.catalog-group h2 { margin-bottom: 0.75rem; }
+.catalog-group table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.catalog-group th,
+.catalog-group td {
+  padding: 0.85rem;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.catalog-group thead { background: var(--navy); color: white; }
+.catalog-group tbody th { width: 42%; }
+.catalog-group tbody tr:nth-child(even) { background: #faf7ef; }
+.catalog-group tbody a { text-underline-offset: 0.18em; }
+@media (max-width: 520px) {
+  .catalog-group th,
+  .catalog-group td { padding: 0.55rem; overflow-wrap: anywhere; }
+}

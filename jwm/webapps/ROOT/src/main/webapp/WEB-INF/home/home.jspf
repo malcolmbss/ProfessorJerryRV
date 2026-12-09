@@ -13,6 +13,8 @@
           <button class="button button-gold" type="button" aria-haspopup="dialog"
             aria-controls="grand-opening-popup" data-sale-open>Grand Opening Sale Info</button>
           <a class="button button-gold" href="veterans-first-responders.html">Veterans/First Responders Discount</a>
+          <button class="button button-gold" type="button" aria-haspopup="dialog"
+            aria-controls="college-intro-popup" data-college-open>Explore RV Confidence College</button>
         </div>
       </div>
     </section>

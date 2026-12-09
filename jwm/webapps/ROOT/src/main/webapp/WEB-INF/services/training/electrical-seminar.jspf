@@ -17,7 +17,35 @@
 -->
             <p>Available for RV rallies and other group gatherings. Contact me to discuss your event.</p>
 
-            <h4>Details Coming Soon</h4>
+            <dl>
+              <dt id="electrical-basics"><strong>RV Electrical System Basics</strong></dt>
+              <dd>
+                <p>Start with volts, amps, watts, and watt-hours. Follow how power gets into your RV and how to read appliance ratings to estimate what you can run.</p>
+                <div class="seminar-preview">
+                  <span class="seminar-preview-icon" aria-hidden="true"></span>
+                  <strong>YouTube Preview</strong>
+                  <span>Coming Soon</span>
+                </div>
+              </dd>
+              <dt id="electrical-power-sources"><strong>Batteries, Solar, Generators, and Shore Power</strong></dt>
+              <dd>
+                <p>Compare battery storage, solar charging, generators, and campground shore power. Work through how much energy your RV uses and how long a battery can support typical loads.</p>
+                <div class="seminar-preview">
+                  <span class="seminar-preview-icon" aria-hidden="true"></span>
+                  <strong>YouTube Preview</strong>
+                  <span>Coming Soon</span>
+                </div>
+              </dd>
+              <dt id="electrical-ac-dc"><strong>120V, 12V, Inverters, Converters, 30A/50A</strong></dt>
+              <dd>
+                <p>See which RV equipment uses 120-volt AC and which uses 12-volt DC. Learn how a converter supplies DC power and charges the battery, and how an inverter uses battery power to supply AC.</p>
+                <div class="seminar-preview">
+                  <span class="seminar-preview-icon" aria-hidden="true"></span>
+                  <strong>YouTube Preview</strong>
+                  <span>Coming Soon</span>
+                </div>
+              </dd>
+            </dl>
 
           </div>
 

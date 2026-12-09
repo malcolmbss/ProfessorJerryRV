@@ -42,3 +42,78 @@
   .grand-opening-popup::backdrop, .grand-opening-popup.is-closing::backdrop { animation: none; }
 }
 
+
+.college-intro-popup {
+  box-sizing: border-box;
+  width: min(38rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  overflow: auto;
+  border: 2px solid #e9b72e;
+  border-radius: 1rem;
+  background: #faf7ef;
+  color: #102541;
+  box-shadow: 0 1rem 4rem rgb(0 0 0 / 35%);
+}
+.college-intro-popup[open] {
+  animation: college-intro-slide-in 1100ms cubic-bezier(.16, 1, .3, 1) both;
+}
+.college-intro-popup::backdrop {
+  background: rgb(0 0 0 / 55%);
+  animation: sale-backdrop-in 1100ms ease both;
+}
+.college-intro-popup[open].is-closing {
+  animation: college-intro-slide-out 750ms ease-in both;
+}
+.college-intro-popup.is-closing::backdrop {
+  animation: sale-backdrop-out 750ms ease both;
+}
+@keyframes college-intro-slide-out {
+  from { opacity: 1; transform: translateX(0); }
+  to { opacity: 0; transform: translateX(-110vw); }
+}
+@keyframes college-intro-slide-in {
+  from { opacity: 0; transform: translateX(110vw); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .college-intro-popup[open],
+  .college-intro-popup[open].is-closing,
+  .college-intro-popup::backdrop,
+  .college-intro-popup.is-closing::backdrop { animation: none; }
+}
+.college-intro-popup .college-intro-popup__introducing {
+  margin: 0 0 .65rem;
+  color: #102541;
+  font-size: clamp(1.75rem, 6vw, 3rem);
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+}
+.college-intro-popup__art {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr);
+  align-items: center;
+  gap: .35rem;
+  margin-bottom: 1rem;
+}
+.college-intro-popup__art img { display: block; width: 100%; height: auto; }
+.college-intro-popup h2 { font-size: clamp(1.35rem, 4vw, 1.9rem); }
+.college-intro-popup__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+.college-intro-popup__actions form { margin: 0; }
+.college-intro-popup__actions button { cursor: pointer; }
+.college-intro-popup__actions .button-secondary {
+  background: #faf7ef;
+  border-color: #102541;
+  color: #000 !important;
+}
+.college-intro-popup__actions .button-secondary:hover {
+  background: #102541;
+  color: #fff !important;
+}

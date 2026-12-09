@@ -3,6 +3,7 @@
     <p class="eyebrow">The training program from Professor Jerry RV</p>
     <h1><img src="/assets/images/rv-confidence-college-logo.png" alt="RV Confidence College"
         width="1136" height="344" class="rv-confidence-college-logo"></h1>
+    <p class="college-degree-subtitle">Earn a <strong>Degree of Confidence</strong> in your RV</p>
     <p class="rv-confidence-college-intro"><strong>If the campground power went out tonight, what would
       still work in your RV, and for how long?</strong> If you have to think about it, that&rsquo;s a good
       place to start. At RV Confidence College, Professor Jerry helps you understand how your RV works
@@ -16,6 +17,7 @@
     <div class="rv-confidence-college-actions">
       <a class="button button-dark" href="#one-on-one">Explore Private Courses</a>
       <a class="button button-dark" href="#seminars">Explore Group Seminars</a>
+      <a class="button button-dark" href="course-catalog.html">Explore Full Course Catalog</a>
     </div>
     <p class="rv-confidence-college-note">RV Confidence College offers recreational training. Courses carry no
       academic credit, and diplomas are keepsakes.</p>

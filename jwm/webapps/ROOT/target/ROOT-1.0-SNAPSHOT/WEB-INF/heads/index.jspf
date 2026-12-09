@@ -15,7 +15,7 @@
   
   
   
-  <link rel="stylesheet" href="assets/css/grand-opening.css">
+  <link rel="stylesheet" href="assets/css/grand-opening.css?v=college-intro-6">
   <style>
     main section[id], main h3[id], #contact-form {
       scroll-margin-top: 7rem;

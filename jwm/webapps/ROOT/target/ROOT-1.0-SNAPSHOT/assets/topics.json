@@ -150,6 +150,21 @@
     "href": "services.html#electrical"
   },
   {
+    "label": "RV Electrical System Basics",
+    "href": "services.html#electrical-basics",
+    "keywords": ["electrical systems","part I","part 1","volts","amps","watts","watt-hours"]
+  },
+  {
+    "label": "Batteries, Solar, Generators, and Shore Power",
+    "href": "services.html#electrical-power-sources",
+    "keywords": ["electrical systems","part II","part 2","battery","solar panels","generator","campground power"]
+  },
+  {
+    "label": "120V, 12V, Inverters, Converters, 30A/50A",
+    "href": "services.html#electrical-ac-dc",
+    "keywords": ["electrical systems","part III","part 3","AC","DC","30 amp","50 amp","shore power"]
+  },
+  {
     "label": "RV Inspections",
     "href": "services.html#inspections"
   },
@@ -194,6 +209,11 @@
   {
     "label": "RV Confidence College",
     "href": "services.html#training"
+  },
+  {
+    "label": "RV Confidence College Course Catalog",
+    "href": "course-catalog.html",
+    "keywords": ["full course catalog","private courses","one-on-one","group seminars","training","consulting"]
   },
   {
     "label": "Seminars",

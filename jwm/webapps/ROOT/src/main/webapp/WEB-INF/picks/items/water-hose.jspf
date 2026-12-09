@@ -6,7 +6,6 @@
           <div class="partner-body">
             <p class="tag">Water and Plumbing</p>
             <h2>Camco EvoFlex2 25-ft RV Drinking Water Hose</h2>
-            <p><a href="rv-picks.html#water-hose">Link to this pick</a></p>
             <p>A 25-foot hose designed for connecting an RV to a drinking water hookup.</p>
 
             <aside aria-labelledby="water-hose-take" class="pick-assessment">
@@ -23,7 +22,8 @@
                 and Garden section.
             </aside>
 
-            <a target="_amazon" class="button button-dark" href="https://www.amazon.com/dp/B09Z6X4RVV">View on
+            <a target="_amazon" class="button button-dark" href="https://link.amazon/B0hTMWldp">View on
               Amazon</a>
+            <p>I may earn a commission from qualifying purchases through this Amazon link.</p>
           </div>
         </article>

@@ -40,4 +40,22 @@
       <button class="button button-small button-secondary" type="button" data-sale-dismiss autofocus>Dismiss</button>
     </div>
   </dialog>
-  <script src="assets/js/grand-opening.js" defer></script>
+  <dialog class="college-intro-popup" id="college-intro-popup" aria-labelledby="college-intro-title"
+    aria-describedby="college-intro-description">
+    <p class="college-intro-popup__introducing" id="college-intro-title">Introducing....</p>
+    <div class="college-intro-popup__art">
+      <img src="/assets/images/professorjerry.png" alt="" width="1199" height="1312">
+      <img src="/assets/images/rv-confidence-college-logo.png" alt="RV Confidence College" width="1136" height="344">
+    </div>
+    <p class="college-degree-subtitle">Earn a <strong>Degree of Confidence</strong> in your RV</p>
+    <p id="college-intro-description">Are you still saying, &ldquo;it would have been great if we&rsquo;d been told about this&hellip;&rdquo;?
+      Did you receive any training material, how-to guides customized to your RV model / floorplan?
+      How much do you remember from that dealer new-purchase walkthrough? RV Confidence College can help....</p>
+    <div class="college-intro-popup__actions">
+      <a class="button button-small button-dark" href="/services.html#training">Explore RV Confidence College</a>
+      <form method="dialog">
+        <button class="button button-small button-secondary" type="submit" autofocus>Dismiss</button>
+      </form>
+    </div>
+  </dialog>
+  <script src="assets/js/grand-opening.js?v=college-intro-4" defer></script>
