@@ -19,6 +19,23 @@
     </div>
   </section>
   <div class="container catalog-list">
+    <section class="catalog-group" id="short-online-courses">
+      <h2>Short Online Courses</h2>
+      <p>Quick reads you can finish in under 10 minutes. <a href="quick-reads.html">Browse the article index</a>.</p>
+      <table aria-label="Short Online Courses">
+        <thead><tr><th scope="col">Article</th><th scope="col">What it covers</th></tr></thead>
+        <tbody>
+          <tr>
+            <th scope="row"><a href="quick-reads.html#rv-rated-smoke-detectors">Why RV-Rated Smoke Detectors Matter</a></th>
+            <td>What to look for in an RV smoke alarm.</td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="quick-reads.html#rv-water-heater-anode-rods">What Is an Anode Rod, and Why Should I Care?</a></th>
+            <td>The role of an anode rod in RV water heater maintenance.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
     <section class="catalog-group">
       <h2>Private One-on-One Courses &amp; Consulting</h2>
       <table aria-label="Private One-on-One Courses &amp; Consulting">

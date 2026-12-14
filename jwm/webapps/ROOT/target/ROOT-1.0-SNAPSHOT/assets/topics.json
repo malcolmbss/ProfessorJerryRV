@@ -211,6 +211,21 @@
     "href": "services.html#training"
   },
   {
+    "label": "Short Online Courses / Quick-Read Articles",
+    "href": "quick-reads.html",
+    "keywords": ["blog", "articles", "quick reads", "short online courses", "rv confidence college"]
+  },
+  {
+    "label": "Why RV-Rated Smoke Detectors Matter",
+    "href": "quick-reads.html#rv-rated-smoke-detectors",
+    "keywords": ["rv rated smoke detector", "smoke alarm", "fire safety", "smoke detector replacement"]
+  },
+  {
+    "label": "What Is an Anode Rod, and Why Should I Care?",
+    "href": "quick-reads.html#rv-water-heater-anode-rods",
+    "keywords": ["anode", "anode rod", "water heater", "tank corrosion", "sacrificial rod"]
+  },
+  {
     "label": "RV Confidence College Course Catalog",
     "href": "course-catalog.html",
     "keywords": ["full course catalog","private courses","one-on-one","group seminars","training","consulting"]
@@ -247,6 +262,11 @@
   {
     "label": "Why Choose a Certified RV Inspector?",
     "href": "services.html#certified-inspector"
+  },
+  {
+    "label": "2027 Upgraded Cordless Leaf Blower (Amazon Pick)",
+    "href": "rv-picks.html#cordless-leaf-blower",
+    "keywords": ["handheld blower", "battery blower", "campsite cleanup", "cordless leaf blower"]
   },
   {
     "label": "5-Gallon Bucket Seat with 360° Swivel (Amazon Pick)",

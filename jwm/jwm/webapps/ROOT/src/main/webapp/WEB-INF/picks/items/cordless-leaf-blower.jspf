@@ -1,0 +1,22 @@
+<article class="partner-card pick-card" id="cordless-leaf-blower">
+  <div class="pick-photo-frame">
+    <img class="pick-photo" src="assets/images/ChatGPT%20Image%20Dec%2010%2C%202026%2C%2009_10_22%20PM.png"
+         alt="Red and black handheld cordless leaf blower standing on gravel"
+         width="1536" height="1024" loading="lazy">
+    <img class="pick-photo-badge" src="assets/icons/just-added.svg" alt="Just Added" width="144" height="144">
+  </div>
+  <div class="partner-body">
+    <p class="tag">Camping and RV Gear</p>
+    <h2>2027 Upgraded Cordless Leaf Blower</h2>
+    <p>This lightweight handheld blower comes with two 5.0 Ah batteries and a fast charger.
+      Use it to clear dry leaves and loose debris from a patio, truck bed, or campsite.</p>
+    <aside aria-labelledby="cordless-leaf-blower-take" class="pick-assessment">
+      <h3 id="cordless-leaf-blower-take">Jerry&#x2019;s take</h3>
+      <p>When I&#x2019;m packing up the RV, I want the dirt and leaves to stay at the campsite.
+        A compact cordless blower is handy for clearing the entry steps, outdoor mat, and
+        truck bed before heading out. The second battery gives you a spare to keep charged.</p>
+    </aside>
+    <a target="_amazon" class="button button-dark" href="https://link.amazon/B0gcY955f">View on Amazon</a>
+    <p>I may earn a commission from qualifying purchases through this Amazon link.</p>
+  </div>
+</article>

@@ -1,0 +1,299 @@
+[
+  {
+    "label": "About Professor Jerry",
+    "href": "index.html#about"
+  },
+  {
+    "label": "Certifications & Credentials",
+    "href": "index.html#about",
+    "keywords": ["National", "training","Academy", "NRVTA", "NRVIA"]
+  },
+  {
+    "label": "The Story Behind the Professor Jerry Name",
+    "href": "about.html",
+    "keywords": ["bio", "background", "history"]
+  },
+  {
+    "label": "Meet Professor Jerry",
+    "href": "about.html",
+    "keywords": ["bio", "background", "history"]
+  },
+  {
+    "label": "Advertise With Us",
+    "href": "index.html#advertising"
+  },
+  {
+    "label": "Amazon RV Picks",
+    "href": "index.html#rv-picks"
+  },
+  {
+    "label": "Jerry's Takes on Amazon RV Picks",
+    "href": "rv-picks.html"
+  },
+  {
+    "label": "Atlas RV Solutions",
+    "href": "index.html#atlas"
+  },
+  {
+    "label": "Class A RV Inspection",
+    "href": "services.html#inspect-class-a"
+  },
+  {
+    "label": "Class B RV Inspection",
+    "href": "services.html#inspect-class-b"
+  },
+  {
+    "label": "Class C RV Inspection",
+    "href": "services.html#inspect-class-c"
+  },
+  {
+    "label": "Contact Professor Jerry",
+    "href": "index.html#contact"
+  },
+  {
+    "label": "Professor Jerry's Phone Number",
+    "href": "index.html#contact",
+    "keywords": ["call", "phone", "text"]
+  },
+  {
+    "label": "Professor Jerry's Email Address",
+    "href": "index.html#contact",
+    "keywords": ["email", "message"]
+  },
+  {
+    "label": "Austin & Central Texas",
+    "href": "index.html#contact",
+    "keywords": ["location", "address"]
+  },
+  {
+    "label": "Location",
+    "href": "index.html#contact",
+    "keywords": ["location", "address"]
+  },
+  {
+    "label": "Customer Testimonials",
+    "href": "index.html#testimonials",
+    "keywords": ["reviews", "feedback", "comments"]
+  },
+  {
+    "label": "De-Winterizing (Pricing)",
+    "href": "services.html#de-winterizing",
+    "keywords": ["price", "cost"]
+  },
+  {
+    "label": "Fifth-Wheel RV Inspection",
+    "href": "services.html#inspect-fifth-wheel",
+    "keywords": ["fifth wheel", "fifth-wheel", "fifthwheel", "5th wheel", "5th-wheel", "5thwheel"]
+  },
+  {
+    "label": "Fresh Water Tank Sanitizing (Pricing)",
+    "href": "services.html#sanitizing",
+    "keywords": ["price", "cost"]
+  },
+  {
+    "label": "Grand Opening Sale 20% Discount Through December 31, 2026",
+    "href": "services.html#grand-opening-sale"
+  },
+  {
+    "label": "Home",
+    "href": "index.html#home"
+  },
+  {
+    "label": "Inspection Pricing",
+    "href": "services.html#inspection-prices",
+    "keywords": ["price", "pricing", "cost"]
+  },
+  {
+    "label": "Sample Inspection Report Documentation (PDF)",
+    "href": "services.html#sample-report"
+  },
+  {
+    "label": "One-on-One Consulting/Training",
+    "href": "services.html#one-on-one"
+  },
+  {
+    "label": "Water Heater Flush (Pricing)",
+    "href": "services.html#waterheaterflush",
+    "keywords": ["price", "pricing", "cost"]
+  },
+  {
+    "label": "Personalized One-on-One RV Training Walkthrough (Pricing)",
+    "href": "services.html#walkthrough",
+    "keywords": ["price", "pricing", "cost"]
+  },
+  {
+    "label": "Personalized One-on-One Pre-Purchase Consultation (Pricing)",
+    "href": "services.html#prepurchaseconsultation",
+    "keywords": ["prepurchase", "pre purchase", "buy"]
+  },
+  {
+    "label": "Personalized One-on-One RV Training Walkthrough With Video Recording (Pricing)",
+    "href": "services.html#walkthrough",
+    "keywords": ["price", "pricing", "cost"]
+  },
+  {
+    "label": "Products & Partners",
+    "href": "index.html#partners"
+  },
+  {
+    "label": "RV Concierge Service (Pricing)",
+    "href": "services.html#concierge",
+    "keywords": ["price", "pricing", "cost"]
+  },
+  {
+    "label": "RV Consulting & Troubleshooting (Pricing)",
+    "href": "services.html#consulting",
+    "keywords": ["price", "pricing", "cost"]
+  },
+  {
+    "label": "RV Electrical Systems",
+    "href": "services.html#electrical"
+  },
+  {
+    "label": "RV Electrical System Basics",
+    "href": "services.html#electrical-basics",
+    "keywords": ["electrical systems","part I","part 1","volts","amps","watts","watt-hours"]
+  },
+  {
+    "label": "Batteries, Solar, Generators, and Shore Power",
+    "href": "services.html#electrical-power-sources",
+    "keywords": ["electrical systems","part II","part 2","battery","solar panels","generator","campground power"]
+  },
+  {
+    "label": "120V, 12V, Inverters, Converters, 30A/50A",
+    "href": "services.html#electrical-ac-dc",
+    "keywords": ["electrical systems","part III","part 3","AC","DC","30 amp","50 amp","shore power"]
+  },
+  {
+    "label": "RV Inspections",
+    "href": "services.html#inspections"
+  },
+  {
+    "label": "RV Inspections Overview",
+    "href": "index.html#inspections"
+  },
+  {
+    "label": "RV Maintenance & Service",
+    "href": "services.html#service"
+  },
+  {
+    "label": "RV Maintenance & Service Overview",
+    "href": "index.html#service"
+  },
+  {
+    "label": "RV Consulting & Training (Pricing)",
+    "href": "services.html#training",
+    "keywords": ["price", "pricing", "cost"]
+  },
+  {
+    "label": "RV Consulting & Training Overview",
+    "href": "index.html#training"
+  },
+  {
+    "label": "RV Training Seminars",
+    "href": "services.html#seminars"
+  },
+  {
+    "label": "RV Winterizing (Pricing)",
+    "href": "services.html#winterizing",
+    "keywords": ["price", "pricing", "cost"]
+  },
+  {
+    "label": "Service Highlights",
+    "href": "index.html#highlights"
+  },
+  {
+    "label": "Services Overview",
+    "href": "index.html#services"
+  },
+  {
+    "label": "RV Confidence College",
+    "href": "services.html#training"
+  },
+  {
+    "label": "RV Confidence College Course Catalog",
+    "href": "course-catalog.html",
+    "keywords": ["full course catalog","private courses","one-on-one","group seminars","training","consulting"]
+  },
+  {
+    "label": "Seminars",
+    "href": "services.html#seminars",
+        "keywords": ["rally", "rallies", "meet-up", "meet-ups"]
+  },
+  {
+    "label": "Super C RV Inspection",
+    "href": "services.html#inspect-super-c",
+    "keywords": ["super c", "super-c", "superc"]
+  },
+  {
+    "label": "Travel Trailer Inspection \u2013 18 Feet and Longer",
+    "href": "services.html#inspect-large-trailer",
+    "keywords": ["bumper pull", "bumperpull"]
+  },
+  {
+    "label": "Travel Trailer Inspection \u2013 Under 18 Feet",
+    "href": "services.html#inspect-small-trailer",
+    "keywords": ["bumper pull", "bumperpull"]
+  },
+  {
+    "label": "Types of Inspections",
+    "href": "services.html#inspection-types",
+    "keywords": ["essentials", "comprehensive", "full"]
+  },
+  {
+    "label": "What Happens During an Inspection?",
+    "href": "services.html#inspection-process"
+  },
+  {
+    "label": "Why Choose a Certified RV Inspector?",
+    "href": "services.html#certified-inspector"
+  },
+  {
+    "label": "2027 Upgraded Cordless Leaf Blower (Amazon Pick)",
+    "href": "rv-picks.html#cordless-leaf-blower",
+    "keywords": ["handheld blower", "battery blower", "campsite cleanup", "cordless leaf blower"]
+  },
+  {
+    "label": "5-Gallon Bucket Seat with 360° Swivel (Amazon Pick)",
+    "href": "rv-picks.html#bucket-seat",
+    "keywords": ["bucket lid", "seat cushion", "camping stool", "swivel seat"]
+  },
+  {
+    "label": "TraXion Tailgate Ladder XL (Amazon Pick)",
+    "href": "rv-picks.html#tailgate-ladder"
+  },
+  {
+    "label": "Camco EvoFlex2 Drinking Water Hose (Amazon Pick)",
+    "href": "rv-picks.html#water-hose"
+  },
+  {
+    "label": "Trailer Wheel Lock (Amazon Pick)",
+    "href": "rv-picks.html#wheel-lock",
+    "keywords": ["SECURITY", "LOCK", "WHEEL LOCK", "TRAILER LOCK"]
+  },
+  {
+    "label": "Trailer Breakaway Brake Cable (Amazon Pick)",
+    "href": "rv-picks.html#breakaway-cable"
+  },
+  {
+    "label": "Aluminum RV Towing Chain Organizer (Amazon Pick)",
+    "href": "rv-picks.html#towing-chain-organizer"
+  },
+  {
+    "label": "Veterans & First Responders Discount",
+    "href": "veterans-first-responders.html",
+    "keywords": ["MILITARY", "VETERAN", "FIRST RESPONDER", "POLICE", "FIREFIGHTER", "EMT" ]
+  }
+,
+  {
+    "label": "Terms and Conditions",
+    "href": "termsandconditions.html",
+    "keywords": ["terms of service", "payment", "refund", "cancellation", "reschedule", "policies"]
+  }
+,
+  {
+    "label": "Personalized RV Walkthrough Topics",
+    "href": "walkthrough-topics.html",
+    "keywords": ["walkthru", "walk through", "walkthrough checklist", "orientation", "learn my rv", "training topics", "handout"]
+  }
+]

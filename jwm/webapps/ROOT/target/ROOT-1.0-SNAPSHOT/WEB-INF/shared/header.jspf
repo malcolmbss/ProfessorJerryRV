@@ -19,6 +19,7 @@
         <% if (picksPage) { %>
         <a href="rv-picks.html" aria-current="page">RV Picks</a>
         <% } %>
+        <a href="quick-reads.html">Quick Reads</a>
         <a href="index.html#contact">Contact</a>
         <a class="button button-small" href="tel:+15129156461">Call (512) 915-6461</a>
       </nav>

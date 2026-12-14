@@ -142,7 +142,7 @@
           <p>We offer two types of inspections for each class/size of RV.</p>
 
 
-          <div style="width:100%">
+          <div id="essentials-inspection" style="width:100%">
             <div class="about-portrait">
               <img src="/assets/images/essentials.png" alt="Essentials" loading="lazy">
             </div>
