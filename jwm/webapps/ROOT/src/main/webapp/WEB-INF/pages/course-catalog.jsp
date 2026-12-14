@@ -33,6 +33,10 @@
             <th scope="row"><a href="quick-reads.html#rv-water-heater-anode-rods">What Is an Anode Rod, and Why Should I Care?</a></th>
             <td>The role of an anode rod in RV water heater maintenance.</td>
           </tr>
+          <tr>
+            <th scope="row"><a href="quick-reads.html#dangerous-rv-pedestal">Is This the Most Dangerous Pedestal You Could Plug Into?</a></th>
+            <td>A visual comparison of campsite power pedestal conditions. Article in progress.</td>
+          </tr>
         </tbody>
       </table>
     </section>

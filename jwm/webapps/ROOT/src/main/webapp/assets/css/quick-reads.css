@@ -1,3 +1,13 @@
+/* Keep the heading below the menu throughout its height transition. */
+.site-header.site-header-in-flow {
+  position: sticky;
+  top: 0;
+}
+
+.inner-page-heading {
+  padding-top: 1.5rem;
+}
+
 .quick-reads {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -37,8 +47,9 @@
 .quick-read-image {
   display: block;
   float: right;
-  width: min(38%, 16rem);
+  width: min(38%, 12rem);
   height: auto;
+  object-fit: contain;
   margin: .25rem 0 .75rem 1rem;
   border-radius: .5rem;
 }
@@ -46,7 +57,28 @@
 @media (max-width: 30rem) {
   .quick-read-image {
     float: none;
-    width: min(100%, 16rem);
+    width: min(100%, 12rem);
     margin: .75rem auto 1rem;
   }
+}
+.quick-reads-college-logo {
+  display: block;
+  width: min(100%, 7rem);
+  height: auto;
+  object-fit: contain;
+  margin-bottom: .75rem;
+}
+
+.quick-reads-college-logo-hero {
+  width: min(100%, 17rem);
+  margin-inline: auto;
+}
+
+.quick-read-pedestal-image {
+  display: block;
+  width: min(100%, 18rem);
+  height: auto;
+  object-fit: contain;
+  margin-block: 1rem;
+  border-radius: .5rem;
 }
