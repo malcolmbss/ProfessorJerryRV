@@ -1,0 +1,164 @@
+<%@ page pageEncoding="UTF-8" %>
+  <article class="quick-read-card" id="dangerous-rv-pedestal" aria-labelledby="pedestal-heading">
+    <img class="quick-reads-college-logo" src="assets/images/rv-confidence-college-logo.png" width="1136" height="344"
+      alt="RV Confidence College">
+    <p class="eyebrow">RV Electrical</p>
+    <h2 id="pedestal-heading">Is This the Most Dangerous Pedestal You Could Plug Into?</h2>
+    <img class="quick-read-pedestal-image" src="assets/images/03-all-outlets-burned.png" width="1536" height="1024"
+      alt="Open RV pedestal panel with all three outlets badly burned" loading="lazy">
+    <p>The answer is "<b>No</b>." This isn't the most dangerous pedestal you could plug into. Neither are these:</p>
+    <div class="quick-read-pedestal-gallery">
+      <img class="quick-read-pedestal-image" src="assets/images/04-only-30A-outlet-burned.png" width="1536"
+        height="1024" alt="RV pedestal panel with visible burn damage at the 30A outlet" loading="lazy">
+      <img class="quick-read-pedestal-image" src="assets/images/06-corroded-outlets.png" width="1536" height="1024"
+        alt="RV pedestal outlets with green corrosion and white buildup" loading="lazy">
+    </div>
+    <div class="pedestal-damage">
+      <img class="quick-read-pedestal-image" src="assets/images/01-leaning-and-dented.png" width="1536" height="1024"
+        alt="Dented RV pedestal leaning sideways after an impact" loading="lazy">
+      <img class="quick-read-pedestal-image" src="assets/images/02-toppled-with-exposed-wiring.png" width="1536"
+        height="1024" alt="Toppled RV pedestal with wiring exposed at the base" loading="lazy">
+      <p>I'm not recommending you plug into a heavily dented, leaning pedestal or, worse, a pedestal that's lying on the
+        ground.
+        Nor do I recommend you plug into burned or corroded pedestal outlets. But if you did, there's a good chance that the worst
+        thing that would happen is that you simply wouldn't have power.
+      </p>
+    </div>
+    <hr class="pedestal-divider">
+    <img class="quick-read-pedestal-image pedestal-left" src="assets/images/05-pristine-with-sun-flare.png" width="1536"
+      height="1024" alt="Pristine RV pedestal with a sun flare off its open lid" loading="lazy">
+    <p>Actually, <b><i>this</i></b> is the most dangerous pedestal you could plug into. The reason is that with
+      a shiny new pedestal in pristine condition, your guard is down. Now, when this pedestal is wired correctly
+      on an adequately designed RV park electrical system, you should have nothing to worry about. Unfortunately,
+      you can't tell just by looking whether that shiny, pristine pedestal is wired correctly or whether the RV
+      park has an adequately designed electrical system.
+    </p>
+    <p>You may be thinking, "Why is this so different in an RV park? I've plugged all kinds of appliances into
+      plugs inside and outside of my house for years with no problem." Here's the difference. Every plug in your house was installed and
+      inspected
+      when the house was built and possibly reinspected when you purchased the house. It likely has not been touched
+      in years other than to plug and unplug devices. A stable system that is wired correctly and tested has a very
+      low probability of failing. However, for RV parks...
+
+    </p>
+    <p class="pedestal-story">Meet "Joe." In 1972, Joe opened "<b>Joe's RV Park and Bait Shop</b>" in Somewhere, USA, with 50
+      full-hookup campsites.
+      Joe had to pass all inspections and meet all electrical codes in order to open the park. So he hired
+      a licensed electrician to install the 50 pedestals. Over the years, various pedestals were damaged or failed
+      in some way, and Joe hired his electrician to repair or replace the pedestal boxes. After a few years, Joe began
+      to think, "<i>How hard could it be? What could possibly go wrong?</i>" and began saving money by repairing and replacing pedestals himself.
+      Now, 55+ years later, most all of the original 50 pedestals have been repaired or replaced multiple times by Joe, who is not a licensed
+      electrician.
+    </p>
+    <p>I'm not saying this is representative of all RV parks. I believe that the vast majority of RV parks
+      are well maintained and completely up to code. But realistically, I'm guessing there are still some "<b>Joe's RV Park
+      and Bait Shop</b>" places in business. The question is, are you willing to risk your <b>$40,000 - $300,000+</b> rig's
+      electrical system or,
+      even worse, the safety of your family, guests, and pets in a game of campsite pedestal Russian roulette?
+    </p>
+    <h3 class="pedestal-question">So, how bad could it really be?</h3>
+    <ul>
+      <li><b>Overvoltage</b> - Often called a "surge." Your A/C, microwave, Keurig, CPAP, hair dryer, etc. are designed
+        to accept 120 volts. If one of them accidentally gets 150V, 240V, or more, basically it fries. Overvoltage can
+        occur
+        for several reasons, including a poorly designed RV park electrical system, a lightning strike, or pedestal
+        wiring errors.
+        For example, my daughter hired an
+        electrician to install a 30A pedestal on her property. The electrician saw the 30A plug and thought it
+        was a 240V clothes dryer plug and wired the 120V 30A outlet for 240V. (They walk among us and can even be
+        licensed.)
+      </li>
+      <li>
+        <img class="quick-read-pedestal-image pedestal-right" src="assets/images/07-burned-rv-breaker-wiring.png"
+          width="1536" height="1024" alt="Open RV circuit breaker box with melted, blackened insulation on two wires"
+          loading="lazy">
+        <b>Undervoltage</b> - Undervoltage typically occurs in a crowded RV park on a hot day when all of the RV air conditioners are on.
+          An RV park electrical system may not be designed to handle that amount of load, resulting in a voltage sag.
+        Undervoltage is often overlooked. But it can do as much damage as overvoltage. All
+        appliances
+        have a wattage rating. This means they will attempt
+        to draw that much wattage from the power source. I don't want
+        to "geek out" here. But bear with me. Wattage is voltage times current. If voltage decreases, the current
+        must increase in order to maintain the required wattage. More current means more heat. Your wiring will get hot. Circuit
+        breakers are designed to trip with excessive current.
+        But if you are on the ragged edge of the current limit for long periods of time,
+        your wires can overheat, often leaving burn marks on the wires. This is one of the things inspectors
+        will check for and report on if you decide to sell your RV.
+      </li>
+      <li><b>Reverse Polarity</b> - This is the worst case of all and, sadly, the easiest mistake
+        to make when wiring a pedestal... simply flipping two wires on the outlet. When that happens,
+        all metal parts on your RV become "hot", i.e. charged with 120V. You could walk up and touch your
+        trailer hitch while barefooted and receive a shock. The same goes for your RV steps, bumper, and door handles.
+        The first test we as inspectors are required to perform for our own safety is a "hot skin" test measuring 
+        voltage across all exposed
+        metal over the entire exterior of your RV.
+      </li>
+      <li><b>Open Ground</b> - This problem can lie in wait. If some electrical device shorts out in your RV,
+        a correctly wired "closed ground" will protect you by routing the current to the ground. An open ground
+        is a potential life safety issue due to the electricity finding a different path to ground, possibly through a
+        human
+        or an animal.
+
+      </li>
+    </ul>
+    <h3>The Solution</h3>
+    <img class="quick-read-pedestal-image pedestal-right" src="assets/images/08-30a-ems-shore-power.png?v=2"
+      width="1024" height="1536"
+      alt="30A EMS between the pedestal and shore cord. Only System OK glows green. Red indicators cover reverse polarity, open ground, open neutral, high ground voltage, low or high voltage including 240V, low or high frequency, overcurrent, plug overheating and loss of surge protection."
+      loading="lazy">
+    <p>One of my favorite phrases is, <i>"It's impossible to sell someone on a solution until you have
+        first sold them on the problem."</i> I hope I have your attention now and have convinced you that this is a
+      serious
+      concern for all RVers that should be addressed. I'm going to recommend a purchase. In the interest of full
+      disclosure, I receive
+      a small commission for items purchased in my Amazon Picks store. But this is not an ad for one of those items.
+    </p>
+    <p>
+      I personally believe <i>every</i> RVer needs to have an <b>"Energy Management System"</b> (EMS).
+    </p>
+    <p>
+      Amazon has a wide range of EMSs from $35 up to $380, at last check. The high-end EMSs have Bluetooth and/or Wi-Fi capability plus
+      a lot of really nice features. But the less expensive ones will do the job <b><i>if they meet the minimum
+          criteria</i></b>.
+      This is where due diligence makes a difference. Things to check for:
+    </p>
+    <ul>
+      <li>
+        Verify what failure modes it checks. There's a good list in this image. But there may be other failure modes
+        that
+        you'd like for it to check in addition to these.
+      </li>
+      <li>
+        Verify that it actually <b><i>protects</i></b> your electrical system from these failures. Some products
+        say they check for these conditions. But just displaying a red light will not protect your RV, you, your pets, your family,
+        or your guests.
+        A good EMS will take corrective action when a failure condition is detected, most often by simply shutting
+        the system down.
+      </li>
+      <li>
+        Check to see if the EMS will auto-reset should the condition go away or if you need to be present to perform
+        a manual reset of the EMS. In my opinion, this is personal preference. If you're away for the day and there's
+        a temporary low-voltage condition, you definitely want the EMS to shut down power. But if it requires a
+        manual reset, you may return hours later to a very hot RV. On the other hand, there are risks with an
+        auto-reset depending on what items you had running that might not be happy with a stop/start scenario.
+      </li>
+      <li>Be very careful with an item labeled as a "<b>Surge Protector</b>." These devices are usually in the same section and
+        possibly intermixed with EMSs. A <b>Surge Protector</b> most often performs <b>one task</b>... preventing voltage spikes.
+        That's
+        not a bad thing in itself. But if that's all it does, then in my opinion it is not adequate for the protection
+        you need. An EMS is, by definition, a surge protector. Surge protection is one of the many functions
+        an EMS should provide. But unless otherwise stated explicitly, a surge protector will <b>not</b> meet the criteria
+        listed above.
+      </li>
+    </ul>
+    <p>You might be asking the question, "<b>Is an EMS mandatory?</b>" I guess that depends on the degree of risk
+      you are willing to take. You might get lucky with an electrical system failure in your RV, and it ends up
+      requiring only a new fuse or a circuit breaker reset. But in my experience, electrical system failures
+      are rarely that forgiving and can be very costly as well as incredibly unsafe. I mentioned the financial
+      investment most of us have made in our rigs. And protecting the people and pets that are in and out of
+      our RVs is of paramount importance. Comparing that to the price of an affordable EMS that meets all the criteria
+      should help your decision process.
+    </p>
+    <p><strong>Would you like to understand your RV's electrical system better?</strong></p>
+    <a class="button button-dark" href="services.html#walkthrough">Schedule a personalized RV walkthrough</a>
+  </article>

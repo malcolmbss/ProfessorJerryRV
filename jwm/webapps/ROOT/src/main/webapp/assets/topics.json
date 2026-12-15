@@ -228,7 +228,11 @@
   {
     "label": "Is This the Most Dangerous Pedestal You Could Plug Into?",
     "href": "quick-reads.html#dangerous-rv-pedestal",
-    "keywords": ["rv pedestal", "shore power", "campground power", "burned outlet", "corroded outlet", "30 amp", "50 amp"]
+    "keywords": [
+      "rv pedestal", "shore power", "campground power", "burned outlet", "corroded outlet", "30 amp", "50 amp",
+      "EMS", "energy management system", "electrical management system", "surge protector",
+      "overvoltage", "undervoltage", "high voltage", "low voltage", "reverse polarity", "open ground", "hot skin"
+    ]
   },
   {
     "label": "RV Confidence College Course Catalog",

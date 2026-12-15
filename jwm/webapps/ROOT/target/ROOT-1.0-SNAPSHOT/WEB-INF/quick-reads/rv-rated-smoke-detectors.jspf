@@ -1,0 +1,11 @@
+<%@ page pageEncoding="UTF-8" %>
+    <article class="quick-read-card" id="rv-rated-smoke-detectors" aria-labelledby="smoke-heading">
+      <img class="quick-reads-college-logo" src="assets/images/rv-confidence-college-logo.png" width="1136" height="344" alt="RV Confidence College">
+      <p class="eyebrow">RV Safety</p>
+      <h2 id="smoke-heading">Why RV-Rated Smoke Detectors Matter</h2>
+      <img class="quick-read-image" src="assets/images/rv-smoke-alarm-header.png"
+           width="1254" height="1254" alt="White smoke detector with a large question mark and the words RV-Rated?">
+      <p>Are you aware that the last bump your RV hit on the highway could have totally disabled your smoke detector? Just like everything else in your RV, your smoke detector gets bounced around while driving. Residential smoke detectors are not designed for bouncing. If you have a residential smoke detector installed in your RV, a big bump in the road could possibly cause the battery to become unseated and lose its connection. That is why you should only use <strong>RV-rated</strong> smoke detectors in your RV. <strong>RV-rated</strong> smoke detectors have a locking mechanism that holds the battery in place while driving on rough roads. Unfortunately, the RV rating statement is typically in very small print on the smoke detector itself, and the fact that it is not <strong>RV-rated</strong> is rarely mentioned in online catalogs. Most smoke detectors in Amazon and other stores are <strong>not</strong> <strong>RV-rated</strong>. I found only one a few months ago. So look closely for the <strong>RV-rated</strong> statement before purchasing.</p>
+      <p>Now would be a good time to twist that smoke detector loose and look for the <strong>RV-rated</strong> statement. Also check the date on your detector and check the battery.</p>
+      <p>Your smoke detector is just one of many items I inspect with the "Health and Wellness" option in my <a href="services.html#essentials-inspection">Essentials RV Inspection</a>.</p>
+    </article>
