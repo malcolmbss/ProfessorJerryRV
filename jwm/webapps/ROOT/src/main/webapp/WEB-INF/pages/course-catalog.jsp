@@ -37,6 +37,10 @@
             <th scope="row"><a href="quick-reads.html#dangerous-rv-pedestal">Is This the Most Dangerous Pedestal You Could Plug Into?</a></th>
             <td>A visual comparison of campsite power pedestal conditions. Article in progress.</td>
           </tr>
+          <tr>
+            <th scope="row"><a href="quick-reads.html#rv-theft-and-burglary">Is My RV at Risk of Being Stolen or Burglarized?</a></th>
+            <td>RV theft and break-in prevention. Article coming soon.</td>
+          </tr>
         </tbody>
       </table>
     </section>

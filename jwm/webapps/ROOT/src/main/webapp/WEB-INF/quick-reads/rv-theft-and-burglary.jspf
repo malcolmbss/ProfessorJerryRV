@@ -1,0 +1,9 @@
+    <article class="quick-read-card" id="rv-theft-and-burglary" aria-labelledby="rv-theft-heading">
+      <img class="quick-reads-college-logo" src="assets/images/rv-confidence-college-logo.png"
+           width="1136" height="344" alt="RV Confidence College">
+      <p class="eyebrow">RV Security</p>
+      <h2 id="rv-theft-heading">Is My RV at Risk of Being Stolen or Burglarized?</h2>
+      <img class="quick-read-image" src="assets/images/claws.png"
+           width="1536" height="1024" alt="Red and yellow wheel locks fitted to two travel trailer wheels" loading="lazy">
+      <p>Article coming soon. We&rsquo;ll look at RV theft and break-ins and what owners can do to protect their RV at home, in storage, and on the road.</p>
+    </article>

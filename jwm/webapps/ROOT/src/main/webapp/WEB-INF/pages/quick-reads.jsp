@@ -26,11 +26,13 @@
         <li><a href="#rv-rated-smoke-detectors">Why RV-Rated Smoke Detectors Matter</a></li>
         <li><a href="#rv-water-heater-anode-rods">What Is an Anode Rod, and Why Should I Care?</a></li>
         <li><a href="#dangerous-rv-pedestal">Is This the Most Dangerous Pedestal You Could Plug Into?</a></li>
+        <li><a href="#rv-theft-and-burglary">Is My RV at Risk of Being Stolen or Burglarized?</a></li>
       </ul>
     </nav>
 <%@ include file="/WEB-INF/quick-reads/rv-rated-smoke-detectors.jspf" %>
 <%@ include file="/WEB-INF/quick-reads/rv-water-heater-anode-rods.jspf" %>
 <%@ include file="/WEB-INF/quick-reads/dangerous-rv-pedestal.jspf" %>
+<%@ include file="/WEB-INF/quick-reads/rv-theft-and-burglary.jspf" %>
   </div>
 </main>
 <%@ include file="/WEB-INF/shared/footer.jspf" %>
