@@ -175,3 +175,23 @@ Photorealistic landscape 3:2 educational RV glossary photograph, natural lightin
 ## smoke-detector.png
 
 Photorealistic landscape 3:2 educational photograph, close-up looking up at one round white smoke alarm flush mounted to the cream textured ceiling inside a modern travel trailer RV. Central test button labeled TEST, small LED, ring of vent slits, small printed words SMOKE ALARM. Alarm dominates image, in sharp focus. Along the lower edge a hint of oak overhead cabinets and daylight from an RV window softly out of focus. Natural color. No people, logos or captions.
+
+## fire-extinguisher.png
+
+Photorealistic landscape RV glossary photograph. Close view of the upper half of a compact red dry chemical fire extinguisher secured upright in a black mounting bracket on a light oak wall inside a travel trailer near the entry door. Focus on the round pressure gauge facing camera on the brass valve, white dial with a green sector centered at 12 o'clock, red sectors either side, a single thin black needle pointing straight up into the green zone. Black squeeze handles with silver safety pin and tamper seal, subtle reflections, natural daylight, background softly blurred, no people, no callouts or added text. Gauge prominent and clear.
+
+## brake-controller.png
+
+Photorealistic landscape 3:2 RV glossary editorial photograph. Tight framing, natural daylight, crisp detail, no people, watermarks, branding or captions. Close-up of a factory integrated trailer brake controller set into the textured dark gray lower dashboard of a modern American pickup truck to the right of the steering wheel. The controller is a wide small black rectangular panel with two square matte black buttons marked minus and plus with the small word GAIN between them, above a horizontal recessed slot with a ridged black manual override slider and a simple white side silhouette of a little trailer. Subtle glimpse of steering wheel edge left. Authentic molded plastic. No screen or other words.
+
+## water-pressure-regulator.png
+
+Photorealistic landscape 3:2 product photo of a single standalone adjustable brass RV water pressure regulator resting upright on a wooden picnic table with blurry trailer behind. No hose or faucet. Knurled female swivel inlet on left, male threaded garden hose outlet right. Black bell housing with brass adjustment screw on top. Round white gauge facing forward with single fine needle pointing upward, radial black tick marks, PSI. Natural light, close up, no captions.Edit this product image only by moving the thin black needle of the pressure gauge from 60 to point directly at the 0 mark lower left, as this disconnected regulator has zero pressure. Keep all else identical.
+
+## dogbone.png
+
+Photorealistic landscape 3:2 product photograph of ONE short RV dogbone power adapter on a light gray tabletop. Two black molded heavy rubber connector heads side by side with faces pointing straight toward camera, joined behind by ONE continuous clearly visible short thick black cord curving in a neat upside down U. Show entire adapter. Left is NEMA TT-30P male RV plug with exactly THREE projecting prongs: one round silver ground pin at top center and two broad flat brass blades below at diagonal angles like / and \ . Right is NEMA 14-50R female receptacle with exactly FOUR holes: U-shaped ground hole top center, two vertical straight slots left and right, and one vertical straight slot bottom center. No horizontal slots. Accurate electrical hardware, soft shadows, realistic textured plastic, sharp focus, no captions, no labels, no other objects.
+
+## outdoor-kitchen.png
+
+Photorealistic landscape 3:2 editorial photograph for an RV glossary. Clear close front three-quarter view of an actual style of built-in outdoor kitchen on the curb side of a modern white travel trailer parked in a wooded campsite. A single wide exterior compartment hatch opens upward overhead on two gas struts. Inside on left a compact black mini fridge, on right a small stainless steel sink and faucet in a woodgrain countertop with cabinets below. A small two-burner unlit propane cooktop on a slide-out shelf extended outside the compartment. Show the whole kitchen at working height, enough of the trailer side, stripes, and part of a trailer wheel to show context. Soft natural daylight, realistic hardware, uncluttered, no people, no text, no branding.

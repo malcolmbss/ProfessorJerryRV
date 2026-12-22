@@ -16,7 +16,8 @@
     <div class="container">
       <img class="quick-reads-college-logo quick-reads-college-logo-hero" src="assets/images/rv-confidence-college-logo.png" width="1136" height="344" alt="RV Confidence College">
       <h1>RV Glossary of Terms</h1>
-      <p>Heard a term around the campground and wondered what it meant? Browse by category or switch to A-Z to look it up. You can also open the <a href="#topic-filter" data-open-topics>Find a Topic</a> index at the top of the page and type in the term you’re looking for.</p>
+      <p>Heard a term around the campground and wondered what it meant? I was lost before I ever got to the campground. On my first visit to an RV dealership, I guess the salesman wanted to impress me. He rattled off about 20 terms that went right over my head. I didn’t know enough to know what I didn’t know.</p>
+      <p>Browse by category or switch to A-Z to look it up. You can also open the <a href="#topic-filter" data-open-topics>Find a Topic</a> index at the top of the page and type in the term you’re looking for.</p>
       <p>We’re just getting started! Check back for new terms as this glossary grows.</p>
       <label for="glossary-style">Browse terms</label>
       <select id="glossary-style" disabled>

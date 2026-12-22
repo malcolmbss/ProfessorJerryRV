@@ -756,7 +756,13 @@
       }
     ],
     "category": "Cold Weather and Winterizing",
-    "recentlyAdded": false
+    "recentlyAdded": false,
+    "services": [
+      {
+        "id": "winterizing",
+        "label": "RV Winterizing"
+      }
+    ]
   },
   {
     "id": "fresh-tank-heater",
@@ -792,7 +798,7 @@
     "definition": "On a typical North American RV, the driver side is the left side when you face the direction of travel. For a trailer, picture the driver’s seat in the tow vehicle. If you tell someone to check the driver-side tires, you’ll both know which ones you mean even if you’re facing opposite directions.",
     "images": [],
     "category": "RV Features",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "control-panel",
@@ -806,7 +812,7 @@
       }
     ],
     "category": "RV Features",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "vin",
@@ -820,7 +826,7 @@
       }
     ],
     "category": "RV Features",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "water-pump",
@@ -829,7 +835,7 @@
     "definition": "The pump draws water from your fresh tank and pressurizes the RV’s plumbing.\n\nTurn it ON when you’re using water from the tank, such as when you’re boondocking. Once the lines are pressurized, the pump stops. It starts again when you open a faucet or flush the toilet. You don’t have to flip the switch each time.\n\nLeave it OFF when you’re using a pressurized city water hookup. The campground supply already provides the pressure. Turn the pump off when the tank is empty or you leave the RV unattended. If you’re on city water, shut off the campground faucet before you leave, too. The pump switch won’t stop water coming through the hose.",
     "images": [],
     "category": "Water Systems",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "dogbone",
@@ -838,12 +844,12 @@
     "definition": "A short cord with a different connector at each end. The bulky ends and skinny middle give it its nickname. For example, a 30-to-50 dogbone lets you plug a 50-amp RV cord into a 30-amp RV outlet. You still have only 30 amps available from that outlet.",
     "images": [
       {
-        "src": "assets/images/dogbone.svg",
+        "src": "assets/images/dogbone.png",
         "alt": "Short adapter with a 30-amp plug for the pedestal and a 50-amp socket for the RV cord."
       }
     ],
     "category": "Campsite Connections",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "power-pedestal",
@@ -857,7 +863,7 @@
       }
     ],
     "category": "Campsite Connections",
-    "recentlyAdded": true,
+    "recentlyAdded": false,
     "quickRead": {
       "id": "dangerous-rv-pedestal",
       "title": "Is This the Most Dangerous Pedestal You Could Plug Into?"
@@ -879,7 +885,7 @@
       }
     ],
     "category": "Electrical and Batteries",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "50-amp-service",
@@ -897,7 +903,7 @@
       }
     ],
     "category": "Electrical and Batteries",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "ems",
@@ -911,7 +917,7 @@
       }
     ],
     "category": "Electrical and Batteries",
-    "recentlyAdded": true,
+    "recentlyAdded": false,
     "quickRead": {
       "id": "dangerous-rv-pedestal",
       "title": "Is This the Most Dangerous Pedestal You Could Plug Into?"
@@ -921,7 +927,7 @@
     "id": "surge-protector",
     "name": "Surge Protector",
     "descriptor": "Protection against voltage spikes",
-    "definition": "A surge protector helps protect your RV from brief voltage spikes. A basic model may leave the power connected when campground voltage stays too high or too low.\n\nThat’s why I highly recommend a full Electrical Management System (EMS) over a standalone surge protector. Look for one that combines surge protection with automatic shutoff for high and low voltage and checks for wiring problems at the pedestal.",
+    "definition": "A surge protector helps protect your RV from brief voltage spikes. A basic model may only display error or warning lights and still leave the power connected when campground voltage stays too high or too low.\n\nThat’s why I highly recommend a full Electrical Management System (EMS) over a standalone surge protector. Look for one that combines surge protection with automatic shutoff for high and low voltage and checks for wiring problems at the pedestal.",
     "images": [
       {
         "src": "assets/images/surge-protector.svg",
@@ -929,7 +935,7 @@
       }
     ],
     "category": "Electrical and Batteries",
-    "recentlyAdded": true,
+    "recentlyAdded": false,
     "quickRead": {
       "id": "dangerous-rv-pedestal",
       "title": "Is This the Most Dangerous Pedestal You Could Plug Into?"
@@ -942,12 +948,12 @@
     "definition": "A fitting that lowers incoming water pressure before it reaches your RV’s plumbing. Putting it at the campground faucet also protects the hose downstream. A pressure gauge tells you the pressure. The regulator is what controls it.",
     "images": [
       {
-        "src": "assets/images/water-pressure-regulator.svg",
-        "alt": "A brass regulator between the campground faucet and drinking water hose."
+        "src": "assets/images/water-pressure-regulator.png",
+        "alt": "Adjustable brass RV water pressure regulator with hose fittings and a gauge reading zero PSI."
       }
     ],
     "category": "Water Systems",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "black-tank-flush",
@@ -961,7 +967,7 @@
       }
     ],
     "category": "Water Systems",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "leveling-jacks",
@@ -975,7 +981,7 @@
       }
     ],
     "category": "Campsite Setup",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "stabilizer-jacks",
@@ -989,7 +995,7 @@
       }
     ],
     "category": "Campsite Setup",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "wheel-chocks",
@@ -1003,7 +1009,7 @@
       }
     ],
     "category": "Campsite Setup",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "leveling-blocks",
@@ -1021,7 +1027,7 @@
       }
     ],
     "category": "Campsite Setup",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "tail-swing",
@@ -1035,7 +1041,7 @@
       }
     ],
     "category": "Towing and Hitches",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "brake-controller",
@@ -1044,12 +1050,12 @@
     "definition": "Your travel trailer has its own brakes. But when you step on the brake pedal in your tow vehicle, how do the trailer’s electric brakes know how hard to brake? That’s the brake controller’s job. It sends an electrical signal to the trailer telling the brakes how much force to apply.\n\nSome tow vehicles come with a built-in controller. If yours doesn’t, you can add a compatible one. You’ll often find the controls on or under the dash, within easy reach of the driver. The setting called “gain” adjusts how much braking power is available to the trailer.\n\nToo little gain and you may feel the trailer pushing you as you slow down. Your tow vehicle’s brakes have to do more of the work of stopping both vehicles.\n\nToo much gain and the trailer may brake harder than the tow vehicle. You and your passengers may feel a sudden forward lurch as the trailer tugs back on the hitch. The trailer wheels can even lock up and skid.\n\nThe goal is for the tow vehicle and trailer to slow down smoothly together. Follow your controller’s instructions to set the gain for the load you’re towing.",
     "images": [
       {
-        "src": "assets/images/brake-controller.svg",
-        "alt": "Example trailer brake controller with gain buttons and a manual slide lever."
+        "src": "assets/images/brake-controller.png",
+        "alt": "Pickup dashboard trailer brake controller with gain buttons and manual override slider."
       }
     ],
     "category": "Towing and Hitches",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "honey-wagon",
@@ -1063,7 +1069,7 @@
       }
     ],
     "category": "Water Systems",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "pdi",
@@ -1077,7 +1083,7 @@
       }
     ],
     "category": "RV Features",
-    "recentlyAdded": true,
+    "recentlyAdded": false,
     "services": [
       {
         "id": "inspections",
@@ -1097,7 +1103,7 @@
       }
     ],
     "category": "RV Features",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "dot-propane-cylinder",
@@ -1111,7 +1117,7 @@
       }
     ],
     "category": "Propane Systems",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "asme-propane-tank",
@@ -1125,7 +1131,7 @@
       }
     ],
     "category": "Propane Systems",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "data-plate",
@@ -1139,7 +1145,7 @@
       }
     ],
     "category": "RV Features",
-    "recentlyAdded": true
+    "recentlyAdded": false
   },
   {
     "id": "co-propane-detector",
@@ -1186,5 +1192,40 @@
         "label": "Health and Wellness Safety mini-inspection"
       }
     ]
+  },
+  {
+    "id": "fire-extinguisher",
+    "name": "Fire Extinguisher",
+    "descriptor": "Portable fire extinguisher",
+    "definition": "You’ll often find your RV’s fire extinguisher mounted near the entry door. Keep it easy to reach.\n\nOnce a month, look at the pressure gauge. The needle should point into the green zone, as shown here. Check that the pin and tamper seal are intact and the nozzle is clear. If the needle is outside the green zone or the extinguisher is damaged, replace it immediately or have a certified technician service it.\n\nA green gauge doesn’t tell you how old the extinguisher is. Check the cylinder for the manufacture date. Replace a disposable extinguisher within 12 years of that date, or sooner if the manufacturer specifies. For a rechargeable model, follow the manufacturer’s service and testing schedule.",
+    "images": [
+      {
+        "src": "assets/images/fire-extinguisher.png",
+        "alt": "Fire extinguisher by an RV entry door with the pressure gauge needle pointing into the green zone."
+      }
+    ],
+    "category": "RV Features",
+    "recentlyAdded": true,
+    "serviceIntro": "For help checking your RV’s fire extinguisher, see my",
+    "services": [
+      {
+        "id": "essentials-inspection",
+        "label": "Health and Wellness Safety mini-inspection"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-kitchen",
+    "name": "Outdoor Kitchen",
+    "descriptor": "Also called an outside kitchen",
+    "definition": "An outdoor kitchen is a cooking area built into the outside of an RV. Open a hatch on the campsite side of a travel trailer and you might find a mini fridge and a pullout cooktop. Some models also have a sink, counter space and cabinets.\n\nIt’s a handy place to fry bacon in the morning without heating up the RV or smelling bacon in the bedroom all day.",
+    "images": [
+      {
+        "src": "assets/images/outdoor-kitchen.png",
+        "alt": "Travel trailer kitchen under an open hatch with a mini fridge, pullout two-burner cooktop, sink and cabinets."
+      }
+    ],
+    "category": "RV Features",
+    "recentlyAdded": true
   }
 ]
