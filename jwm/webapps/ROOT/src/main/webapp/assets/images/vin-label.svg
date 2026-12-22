@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="Arial, sans-serif">
+  <title>Sample motorhome certification label</title>
+  <desc>The chassis VIN is the 17-character value in the VIN row. The coach serial number appears in a separate serial number row. Both values are fictional.</desc>
+  <rect width="960" height="540" fill="#edf2f6"/>
+  <rect x="21" y="24" width="588" height="492" rx="14" fill="white" stroke="#17283b" stroke-width="5"/>
+  <g fill="#17283b">
+    <text x="315" y="75" text-anchor="middle" font-size="33" font-weight="bold">VEHICLE CERTIFICATION</text>
+    <path d="M22 94H608M22 188H608M22 318H608M22 449H608M302 94V188" stroke="#526578" stroke-width="3"/>
+    <g font-size="25" font-weight="bold">
+      <text x="44" y="128">DATE OF MFR.</text>
+      <text x="326" y="128">VEHICLE TYPE</text>
+    </g>
+    <g font-size="33">
+      <text x="44" y="167">06 / 2025</text>
+      <text x="326" y="167">MOTOR HOME</text>
+    </g>
+    <text x="44" y="230" font-size="32" font-weight="bold">VIN</text>
+    <text x="44" y="360" font-size="32" font-weight="bold">SERIAL NO.</text>
+    <rect x="39" y="240" width="545" height="66" rx="8" fill="#d5ebff" stroke="#17568b" stroke-width="4"/>
+    <rect x="39" y="370" width="545" height="66" rx="8" fill="#ffebc5" stroke="#994500" stroke-width="4"/>
+    <g font-family="Consolas, monospace" font-weight="bold" font-size="48">
+      <text x="56" y="289">1XXABCDE0SX123456</text>
+      <text x="56" y="419">25M123456789</text>
+    </g>
+    <text x="315" y="493" text-anchor="middle" font-weight="bold" font-size="28" letter-spacing="2">SAMPLE • FICTIONAL DATA</text>
+  </g>
+  <g font-weight="bold" font-size="45" text-anchor="middle">
+    <g fill="#17568b">
+      <text x="786" y="139">Chassis</text>
+      <text x="786" y="190">VIN</text>
+      <path d="M798 208V285H660V307L592 273L660 239V261H774V208Z"/>
+    </g>
+    <g fill="#994500">
+      <text x="786" y="350">Coach</text>
+      <text x="817" y="399">serial</text>
+      <text x="817" y="449">number</text>
+      <path d="M722 391V415H660V437L592 403L660 369V391Z"/>
+    </g>
+  </g>
+</svg>

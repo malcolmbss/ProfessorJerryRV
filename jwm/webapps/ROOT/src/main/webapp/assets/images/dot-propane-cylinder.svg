@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" fill="#17365d">
+<title>DOT Propane Cylinder</title>
+<rect width="640" height="360" rx="16" fill="#eef4f8"/>
+<text x="320" y="53" font-size="34">After DOT requalification</text>
+<text x="320" y="97" font-size="27">Count from the latest test date</text>
+<rect x="39" y="120" width="562" height="65" rx="10" fill="white"/>
+<text x="175" y="165" font-size="35">E</text>
+<text x="455" y="165" font-size="35" fill="#00675e">5 years</text>
+<rect x="39" y="195" width="562" height="65" rx="10" fill="white"/>
+<text x="175" y="240" font-size="35">S</text>
+<text x="455" y="240" font-size="35" fill="#00675e">10 years</text>
+<rect x="39" y="270" width="562" height="65" rx="10" fill="white"/>
+<text x="175" y="315" font-size="35">No suffix</text>
+<text x="455" y="315" font-size="35" fill="#00675e">12 years</text>
+</svg>

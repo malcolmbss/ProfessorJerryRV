@@ -160,3 +160,13 @@
   line-height: 1.3;
   color: #a43c0b;
 }
+
+.glossary-button {
+  display: flex;
+  clear: both;
+  width: min(100%, 24rem);
+  min-height: 3.75rem;
+  margin: 1.5rem auto;
+  font-size: 1.25rem;
+  text-align: center;
+}

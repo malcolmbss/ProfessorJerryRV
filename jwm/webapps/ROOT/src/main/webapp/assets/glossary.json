@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "motorhome",
+    "name": "Motorhome",
+    "descriptor": "a.k.a. Motor coach",
+    "definition": "An RV with its own engine and driving compartment. The living space and the vehicle travel as one unit.",
+    "images": [],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "travel-trailer",
+    "name": "Travel Trailer",
+    "descriptor": "a.k.a. Trailer",
+    "definition": "An RV you tow using a hitch behind a car, SUV or truck. Once you unhitch at camp, you can take the tow vehicle out for the day.",
+    "images": [
+      {
+        "src": "assets/images/smalltraveltrailer.jpg",
+        "alt": "Small travel trailer"
+      }
+    ],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "shore-power",
+    "name": "Shore Power",
+    "descriptor": "Electricity from outside the RV",
+    "definition": "Electricity supplied through a cord connected to an external outlet, such as one on a campground pedestal.",
+    "images": [],
+    "category": "Campsite Connections",
+    "recentlyAdded": false
+  },
+  {
+    "id": "full-hookups",
+    "name": "Full Hookups",
+    "descriptor": "Water, electricity and sewer",
+    "definition": "A campsite with all three connections at your site. A shared dump station elsewhere in the park is different from a sewer hookup at your site.",
+    "images": [],
+    "category": "Campsite Connections",
+    "recentlyAdded": false
+  },
+  {
+    "id": "gray-water",
+    "name": "Gray Water",
+    "descriptor": "Also spelled grey water",
+    "definition": "Wastewater from fixtures such as the shower and bathroom sink. The gray water tank holds it until you drain it.",
+    "images": [],
+    "category": "Water Systems",
+    "recentlyAdded": false
+  },
+  {
+    "id": "black-water",
+    "name": "Black Water",
+    "descriptor": "Toilet wastewater",
+    "definition": "Wastewater and solids from the RV toilet. In a typical RV, they collect in a separate holding tank called the black tank.",
+    "images": [],
+    "category": "Water Systems",
+    "recentlyAdded": false
+  },
+  {
+    "id": "fresh-water-tank",
+    "name": "Fresh Water Tank",
+    "descriptor": "a.k.a. Fresh Tank",
+    "definition": "A storage tank that carries water for use when you’re away from a water hookup. An onboard pump moves the water to your faucets.",
+    "images": [],
+    "category": "Water Systems",
+    "recentlyAdded": false
+  },
+  {
+    "id": "drivable",
+    "name": "Drivable",
+    "descriptor": "a.k.a. Motorized RV",
+    "definition": "An RV you drive to the campsite. If you hear someone comparing drivables and towables, the drivables are the ones with their own engine and steering wheel.",
+    "images": [],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "towable",
+    "name": "Towable",
+    "descriptor": "An RV you pull",
+    "definition": "An RV that travels behind a separate vehicle. Travel trailers, fifth wheels and pop-up campers are all towables.",
+    "images": [],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "class-a-motorhome",
+    "name": "Class A Motorhome",
+    "descriptor": "The bus-style motorhome",
+    "definition": "Look for a broad windshield and a driver’s seat right up front. The cab and living area share one continuous body, often with large storage bays underneath.",
+    "images": [
+      {
+        "src": "assets/images/classa.jpg",
+        "alt": "Bus-style Class A motorhome with a wide windshield"
+      }
+    ],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "class-b-motorhome",
+    "name": "Class B Motorhome",
+    "descriptor": "a.k.a. Camper van",
+    "definition": "A motorhome built inside the body of a van. The original van walls give it a narrow profile, so the bed often doubles as daytime seating.",
+    "images": [
+      {
+        "src": "assets/images/classb.jpg",
+        "alt": "Class B camper van"
+      }
+    ],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "class-b-plus-motorhome",
+    "name": "Class B+ Motorhome",
+    "descriptor": "A low-profile Class C",
+    "definition": "A sales term for a compact motorhome with a separate living area built onto a van cab and chassis. Look for a wider body behind the cab and a low roof cap where a Class C might have a bunk.",
+    "images": [
+      {
+        "src": "assets/images/class-b-plus.png",
+        "alt": "Compact motorhome with a low roof cap and wider living area"
+      }
+    ],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "class-c-motorhome",
+    "name": "Class C Motorhome",
+    "descriptor": "The cab-over motorhome",
+    "definition": "The RV builder starts with a van or truck cab and chassis, then adds the living quarters behind it. The familiar section over the cab often holds a bed.",
+    "images": [
+      {
+        "src": "assets/images/classc.jpg",
+        "alt": "Class C motorhome with a section extending over the cab"
+      }
+    ],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "super-c-motorhome",
+    "name": "Super C Motorhome",
+    "descriptor": "A heavy-duty Class C",
+    "definition": "A Class C built on a larger commercial truck chassis. The tall truck cab and prominent hood are two clues you’re looking at a Super C.",
+    "images": [
+      {
+        "src": "assets/images/superc.jpg",
+        "alt": "Super C motorhome with a commercial truck cab"
+      }
+    ],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "boondocking",
+    "name": "Boondocking",
+    "descriptor": "Off-grid camping",
+    "definition": "Camping without water, electricity or sewer hookups, usually away from a developed campground. Your fresh tank supplies the water, your batteries supply power and your holding tanks collect wastewater.",
+    "images": [],
+    "category": "Campsite Connections",
+    "recentlyAdded": false
+  },
+  {
+    "id": "stinky-slinky",
+    "name": "Stinky Slinky",
+    "descriptor": "a.k.a. RV sewer hose",
+    "definition": "Campground slang for the flexible hose that carries waste from your black and gray tanks to a sewer inlet or dump station. The ribs let it stretch out and collapse for storage.",
+    "images": [
+      {
+        "src": "assets/images/stinky-slinky.png",
+        "alt": "Ribbed RV sewer hose with an orange bayonet fitting and a clear elbow at the other end."
+      }
+    ],
+    "category": "Water Systems",
+    "recentlyAdded": false
+  },
+  {
+    "id": "tongue-weight",
+    "name": "Tongue Weight",
+    "descriptor": "TW stands for Tongue Weight",
+    "definition": "Tongue weight is the downward force a trailer’s coupler puts on the hitch ball when connected. Moving gear farther forward in the trailer generally increases tongue weight, even though the trailer weighs the same.\n\nThe block above the bed shows how tongue weight uses up truck payload. For example, 600 pounds of tongue weight uses 600 pounds of payload, just like 600 pounds of cargo. Count it once. The force acts at the hitch ball, so its effect on the axles differs from cargo in the bed.",
+    "images": [
+      {
+        "src": "assets/images/tongue-weight.png",
+        "alt": "An unhitched pickup and trailer. One arrow points down at the coupler. A matching weight over the truck bed represents the payload used by tongue weight."
+      }
+    ],
+    "category": "Weights and Ratings",
+    "recentlyAdded": false
+  },
+  {
+    "id": "anti-sway-hitch",
+    "name": "Anti-Sway Hitch",
+    "descriptor": "Weight distribution hitch with built-in sway control",
+    "definition": "See the two long bars extending from the hitch head? One runs along each side of the trailer tongue. These spring bars shift some of the load from the tow vehicle’s rear axle to its front axle and the trailer axles. On this style of hitch, friction where the bars meet the brackets helps resist side-to-side trailer sway.\n\nIn the overhead view, follow the green bars from the hitch head to the silver brackets on the trailer frame. The blue and gold safety chains cross underneath. The spring bars stay on their own sides.",
+    "images": [
+      {
+        "src": "assets/images/anti-sway-hitch.png",
+        "alt": "Illustration of the complete hitch with a tow ball, adjustable shank and two spring bars spreading out from the hitch head"
+      },
+      {
+        "src": "assets/images/mounted-sway-hitch.svg",
+        "alt": "Overhead view of two green spring bars running from the truck’s hitch head to brackets on either side of the trailer tongue. The safety chains cross underneath."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": false
+  },
+  {
+    "id": "flat-towing",
+    "name": "Flat Towing",
+    "descriptor": "a.k.a. Four-down or dinghy towing",
+    "definition": "A tow bar connects the car to the motorhome, and all four of the car’s tires roll on the road. Check the car’s owner’s manual under recreational towing to see whether your exact model and drivetrain allow it.",
+    "images": [
+      {
+        "src": "assets/images/flat-towing.png",
+        "alt": "A tow bar connects the motorhome to a red SUV with all four tires on the road."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": false
+  },
+  {
+    "id": "tow-dolly",
+    "name": "Tow Dolly",
+    "descriptor": "Two wheels up",
+    "definition": "A small trailer that carries one pair of the car’s wheels, usually the front pair. The other two roll on the road. Check the car’s owner’s manual to see whether dolly towing is permitted.",
+    "images": [
+      {
+        "src": "assets/images/tow-dolly.png",
+        "alt": "The front wheels of the SUV ride on a small dolly while its rear wheels roll on the road."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": false
+  },
+  {
+    "id": "car-hauler",
+    "name": "Car Hauler",
+    "descriptor": "a.k.a. Full car trailer",
+    "definition": "A trailer that carries the entire car behind your motorhome. All four tires ride on the trailer deck. The motorhome pulls the weight of both the car and the trailer.",
+    "images": [
+      {
+        "src": "assets/images/car-hauler.png",
+        "alt": "All four wheels of the SUV rest on a tandem-axle trailer behind the motorhome."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": false
+  },
+  {
+    "id": "toad",
+    "name": "Toad",
+    "descriptor": "a.k.a. Dinghy",
+    "definition": "The car you tow behind a motorhome so you can explore without breaking camp. Say “towed” out loud and you’ll hear where the nickname came from.",
+    "images": [
+      {
+        "src": "assets/images/flat-towing.png",
+        "alt": "The red SUV being towed behind the motorhome is the toad."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": false
+  },
+  {
+    "id": "slides",
+    "name": "Slides",
+    "descriptor": "a.k.a. Slide-outs or slide rooms",
+    "definition": "Sections of an RV that extend outward when parked to create more floor space. A slide might move the sofa and dinette out together, opening up the aisle through the living room.",
+    "images": [
+      {
+        "src": "assets/images/slide-out.png",
+        "alt": "Slide-out extended from the side of a parked RV"
+      }
+    ],
+    "category": "RV Features",
+    "recentlyAdded": false
+  },
+  {
+    "id": "pass-thru-storage",
+    "name": "Pass-Thru Storage",
+    "descriptor": "a.k.a. Pass-through storage",
+    "definition": "A storage compartment that runs across the RV with a door on each side. You can slide in a long folding table or reach a camping chair from either side.",
+    "images": [
+      {
+        "src": "assets/images/pass-thru.png",
+        "alt": "View through an open storage bay to the opposite side of the RV"
+      }
+    ],
+    "category": "RV Features",
+    "recentlyAdded": false
+  },
+  {
+    "id": "fifth-wheel",
+    "name": "Fifth Wheel",
+    "descriptor": "a.k.a. 5th wheel or fiver",
+    "definition": "Look for the raised front section that hangs over the bed of a pickup. A pin underneath that overhang locks into a hitch in the truck bed. Inside, a few steps often lead up to a bedroom in the raised section.",
+    "images": [
+      {
+        "src": "assets/images/5thwheel.jpg",
+        "alt": "Fifth wheel with a raised front section that extends over a pickup bed"
+      }
+    ],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "toy-hauler",
+    "name": "Toy Hauler",
+    "descriptor": "An RV with a garage",
+    "definition": "The big rear door folds down into a ramp so you can roll in a motorcycle, ATV or bikes. Once you unload, the garage often doubles as living or sleeping space. Both travel trailers and fifth wheels come in toy hauler models.",
+    "images": [
+      {
+        "src": "assets/images/toy-hauler.png",
+        "alt": "Toy hauler with the rear ramp down and an ATV in the garage"
+      }
+    ],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "pop-up-camper",
+    "name": "Pop-Up Camper",
+    "descriptor": "a.k.a. Folding camper or tent trailer",
+    "definition": "A camper that folds down into a low box for towing. At camp, the roof lifts up and beds often slide out at both ends. On a tent trailer, fabric walls and screened windows enclose the sleeping areas.",
+    "images": [
+      {
+        "src": "assets/images/pop-up-camper.png",
+        "alt": "Pop-up camper with its roof raised and canvas bunks extended at both ends"
+      }
+    ],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "teardrop-trailer",
+    "name": "Teardrop Trailer",
+    "descriptor": "A small trailer with a curved roof",
+    "definition": "The classic teardrop has a rounded front and a roof that slopes down toward the rear. The bed fills most of the cabin, and lifting the back hatch often reveals an outdoor kitchen.",
+    "images": [
+      {
+        "src": "assets/images/teardrop-trailer.png",
+        "alt": "Compact teardrop trailer with a rounded front and a tapered tail"
+      }
+    ],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "destination-trailer",
+    "name": "Destination Trailer",
+    "descriptor": "A trailer for extended stays",
+    "definition": "A roomy trailer designed to spend a season or longer at one campsite. Tall ceilings, large windows and sliding glass doors are common. You can tow it to a new site when you’re ready to move.",
+    "images": [
+      {
+        "src": "assets/images/destination-trailer.png",
+        "alt": "Long destination trailer with tall windows and sliding glass patio doors"
+      }
+    ],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "gvwr",
+    "name": "GVWR",
+    "descriptor": "Gross Vehicle Weight Rating",
+    "definition": "The most a single vehicle or trailer can weigh when fully loaded. Your pickup and trailer each have their own GVWR. For the pickup, count everyone riding in it, everything you’ve packed and the load the trailer puts on the hitch.",
+    "images": [],
+    "category": "Weights and Ratings",
+    "recentlyAdded": false
+  },
+  {
+    "id": "gcwr",
+    "name": "GCWR",
+    "descriptor": "Gross Combination Weight Rating (also called Gross Combined Weight Rating)",
+    "definition": "The most your tow vehicle and trailer can weigh together, loaded for the trip. On a scale with the trailer hitched, add the weights on the truck’s front and rear axles and all the trailer axles. The hitch load is already in that total.",
+    "images": [],
+    "category": "Weights and Ratings",
+    "recentlyAdded": false
+  },
+  {
+    "id": "gawr",
+    "name": "GAWR",
+    "descriptor": "Gross Axle Weight Rating",
+    "definition": "The maximum weight a particular axle can support. Your truck’s front and rear axles may have different ratings. A heavy hitch load can put the rear axle over its limit even when the truck is under its overall weight limit.",
+    "images": [],
+    "category": "Weights and Ratings",
+    "recentlyAdded": false
+  },
+  {
+    "id": "dry-weight",
+    "name": "Dry Weight",
+    "descriptor": "Often listed as UVW (Unloaded Vehicle Weight)",
+    "definition": "The starting weight of an RV before you add fresh water, food, clothes and camping gear. Manufacturers vary in what they include in a published dry weight. Check the label on your specific RV for its factory weight and account for any equipment added later.",
+    "images": [],
+    "category": "Weights and Ratings",
+    "recentlyAdded": false
+  },
+  {
+    "id": "curb-weight",
+    "name": "Curb Weight",
+    "descriptor": "The vehicle before people and cargo",
+    "definition": "What the vehicle weighs with its standard equipment, operating fluids and a full fuel tank, before anyone climbs in or loads gear. A brochure’s base curb weight may be lower than the weight of your truck with its factory options.",
+    "images": [],
+    "category": "Weights and Ratings",
+    "recentlyAdded": false
+  },
+  {
+    "id": "payload",
+    "name": "Payload",
+    "descriptor": "What your tow vehicle can carry",
+    "definition": "The weight available for people, cargo, added equipment and the trailer’s tongue or pin weight. If your truck’s door label allows 1,600 pounds and you load 600 pounds of passengers and gear, you have 1,000 pounds left for the hitch hardware and trailer load on the hitch.",
+    "images": [],
+    "category": "Weights and Ratings",
+    "recentlyAdded": false
+  },
+  {
+    "id": "cargo-carrying-capacity",
+    "name": "Cargo Carrying Capacity",
+    "descriptor": "CCC stands for Cargo Carrying Capacity",
+    "definition": "The weight you can add to a trailer before reaching its gross vehicle weight rating. Fresh water, dealer-installed accessories and everything you pack use up some of that allowance. For example, 30 gallons of fresh water uses about 250 pounds of cargo capacity.",
+    "images": [],
+    "category": "Weights and Ratings",
+    "recentlyAdded": false
+  },
+  {
+    "id": "towing-capacity",
+    "name": "Towing Capacity",
+    "descriptor": "Maximum loaded trailer weight",
+    "definition": "The heaviest loaded trailer your tow vehicle is rated to pull under the manufacturer’s stated conditions. Look up your exact truck configuration and compare the rating with the trailer’s loaded weight. Payload, axle, hitch and combined weight limits can reduce what you can tow.",
+    "images": [
+      {
+        "src": "assets/images/towing-capacity.png",
+        "alt": "A left-pointing Towing Capacity arrow shows a pickup pulling a trailer. The iron weight represents the total weight of the loaded trailer."
+      }
+    ],
+    "category": "Weights and Ratings",
+    "recentlyAdded": false
+  },
+  {
+    "id": "pin-weight",
+    "name": "Pin Weight",
+    "descriptor": "a.k.a. Kingpin weight",
+    "definition": "The downward load a fifth wheel puts on the hitch in the pickup bed through its kingpin. Like tongue weight on a travel trailer, it counts against the truck’s payload. The pin weight in a brochure may be for an empty trailer. Packing the front storage bay can increase it.",
+    "images": [
+      {
+        "src": "assets/images/pin-weight.png",
+        "alt": "A red arrow labeled Pin Weight points down from the fifth wheel onto the hitch in the pickup bed above the rear axle."
+      }
+    ],
+    "category": "Weights and Ratings",
+    "recentlyAdded": false
+  },
+  {
+    "id": "breakaway-cable",
+    "name": "Breakaway Cable",
+    "descriptor": "a.k.a. Breakaway lanyard",
+    "definition": "The thin cable that connects the tow vehicle to the trailer’s emergency brake switch. If the trailer breaks free, the cable pulls a pin from the switch. On a trailer with electric brakes, that lets the onboard battery power the trailer brakes. The cable’s job is to trigger the brakes. The safety chains help keep the trailer connected to the tow vehicle.",
+    "images": [
+      {
+        "src": "assets/images/breakaway-cable.png",
+        "alt": "A coiled red breakaway cable connects a silver snap hook to the pull pin on a trailer brake switch."
+      },
+      {
+        "src": "assets/images/safety-chains-overhead.svg",
+        "alt": "Overhead view with the truck on the left. The blue and gold chains cross under the tongue to opposite receiver loops. The red breakaway cable runs separately."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": false
+  },
+  {
+    "id": "wallydocking",
+    "name": "Wallydocking",
+    "descriptor": "Boondocking in a Walmart parking lot",
+    "definition": "RVers call it Wallydocking when they spend the night in their RV in a Walmart parking lot without hookups.\n\nAsk the store manager before you stay. Overnight parking has become more restrictive over the years, even at some stores that used to welcome RVs. Check posted signs and local rules, and ask where to park if you get the okay.\n\nThe same advice goes for Cracker Barrel, Cabela’s and similar stops. An RV parking space alone doesn’t mean you can stay overnight.",
+    "images": [],
+    "category": "Campsite Connections",
+    "recentlyAdded": false
+  },
+  {
+    "id": "anode-rod",
+    "name": "Anode Rod",
+    "descriptor": "a.k.a. Sacrificial anode",
+    "definition": "A metal rod inside some RV water heaters that corrodes to help protect the steel tank from rust. That’s why it’s called “sacrificial.” Over time, the rod wears away and needs to be replaced.",
+    "quickRead": {
+      "id": "rv-water-heater-anode-rods",
+      "title": "What Is an Anode Rod, and Why Should I Care?"
+    },
+    "images": [
+      {
+        "src": "assets/images/rv-anode-rods-header.png",
+        "alt": "A new anode rod beside a worn rod reduced to its wire core."
+      }
+    ],
+    "category": "Water Systems",
+    "recentlyAdded": false
+  },
+  {
+    "id": "seven-way-plug",
+    "name": "7-Pin (7-Way) Plug",
+    "descriptor": "Seven-way RV blade connector",
+    "definition": "The round plug on the trailer’s electrical cord that fits into a socket on your tow vehicle. On a typical RV, it carries signals for the trailer lights and electric brakes and provides a ground connection and 12-volt power. Look for six flat contacts around a center contact.",
+    "images": [
+      {
+        "src": "assets/images/seven-way-plug.png",
+        "alt": "Trailer-side 7-way RV plug with six brass slots surrounding a center contact."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": false
+  },
+  {
+    "id": "safety-chains",
+    "name": "Safety Chains",
+    "descriptor": "A backup connection for a travel trailer",
+    "definition": "These two chains help keep the trailer attached to the tow vehicle if the coupler comes off the hitch ball. Crossing them under the tongue forms a cradle that can catch it before it hits the road. Use the designated attachment points and leave enough slack for turns without letting the chains drag.\n\nIn the overhead view, follow each color from the trailer to the opposite loop on the truck’s receiver. The tongue is shown partly transparent so you can see the crossing underneath.",
+    "images": [
+      {
+        "src": "assets/images/safety-chains-overhead.svg",
+        "alt": "Overhead view with the truck on the left. The blue and gold chains cross under the tongue to opposite receiver loops. The red breakaway cable runs separately."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": false
+  },
+  {
+    "id": "diesel-pusher",
+    "name": "Diesel Pusher",
+    "descriptor": "Class A with a rear diesel engine",
+    "definition": "The diesel engine sits at the back of the motorhome. With the engine well behind you, you’ll often hear less engine noise up front while you drive.",
+    "images": [],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "diesel-puller",
+    "name": "Diesel Puller",
+    "descriptor": "Class A with a front diesel engine",
+    "definition": "“Puller” is RV shorthand for an engine up front, near the driver. You may also see FRED, short for front-engine diesel. The 2022 Newmar Canyon Star is one example.",
+    "images": [],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "gas-pusher",
+    "name": "Gas Pusher",
+    "descriptor": "Class A with a rear gasoline engine",
+    "definition": "A rare layout that puts a gasoline engine at the back of the coach. Monaco offered one in the 2008 LaPalma XL 38PLT on a Workhorse chassis. So if someone says “pusher,” it’s worth asking which fuel it takes.",
+    "images": [],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "gas-puller",
+    "name": "Gas Puller",
+    "descriptor": "Class A with a front gasoline engine",
+    "definition": "The familiar gas Class A layout puts the engine up front, often under a raised cover between the driver and passenger seats. RVers call that cover the “doghouse.” The nickname “puller” tells you where the engine sits, not which wheels it drives.",
+    "images": [],
+    "category": "RV Types",
+    "recentlyAdded": false
+  },
+  {
+    "id": "fresh-water-hose",
+    "name": "Fresh Water Hose",
+    "descriptor": "a.k.a. Drinking water hose or potable water hose",
+    "definition": "Use this hose to connect a drinking water faucet to your RV’s city water inlet or to fill your fresh water tank.\n\nA regular garden hose may fit the same faucet, but its lining and fittings can release chemicals or metals into the water. A drinking water hose uses materials designed for contact with water you’ll drink. Check the label for “drinking water safe” or “potable water.” Color alone won’t tell you.\n\nKeep this hose for fresh water only. Use a separate hose for rinsing sewer equipment.",
+    "images": [
+      {
+        "src": "assets/images/freshwaterhose.png",
+        "alt": "Camco EvoFlex2 RV drinking water hose."
+      }
+    ],
+    "category": "Water Systems",
+    "recentlyAdded": false
+  },
+  {
+    "id": "receiver",
+    "name": "Receiver",
+    "descriptor": "a.k.a. Hitch receiver or receiver tube",
+    "definition": "Look under the rear bumper for a square opening. That’s the receiver, the part of the hitch that accepts a removable ball mount or an accessory such as a bike rack. A hitch pin holds the insert in place. When someone says “2-inch receiver,” they mean the inside width of that square opening.",
+    "images": [
+      {
+        "src": "assets/images/hitch-receiver.png",
+        "alt": "Empty square hitch receiver under a blue pickup bumper with a safety chain loop on each side."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": false
+  },
+  {
+    "id": "load-balancing-hitch",
+    "name": "Load Balancing Hitch",
+    "descriptor": "a.k.a. Weight distribution hitch (WDH)",
+    "definition": "Ever notice how the back of a pickup can squat and the front can rise when you hitch up a trailer? A weight distribution hitch uses two spring bars to spread the load across the truck and trailer axles.\n\nCompared with the same rig hitched up without tension on the bars, the rear axle carries less weight. The truck’s front axle and the trailer axles carry more. The total weight stays the same. Some models also have built-in sway control.",
+    "images": [
+      {
+        "src": "assets/images/load-balancing-hitch.svg",
+        "alt": "Engaging the spring bars shifts some load off the truck’s rear axle and onto its front axle and the trailer axles."
+      },
+      {
+        "src": "assets/images/without-weight-distribution.svg",
+        "alt": "Without weight distribution the pickup’s front rises, its rear squats and the trailer nose dips. Tilt exaggerated for clarity."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": false
+  },
+  {
+    "id": "low-water-point",
+    "name": "Low Water Point",
+    "descriptor": "a.k.a. Low-point drain",
+    "definition": "A drain near the bottom of your RV’s plumbing that lets water flow out of the lines by gravity. Look underneath the RV for two short tubes, often red for hot water and blue for cold. Depending on the model, you may find caps on the ends or valves inside a nearby compartment.\n\nThe fresh water tank usually has its own drain. Emptying the tank alone can leave water in the hot and cold lines.",
+    "images": [
+      {
+        "src": "assets/images/low-point-drains.png",
+        "alt": "Red and blue low-point drain lines with white caps extending beneath an RV."
+      }
+    ],
+    "category": "Water Systems",
+    "recentlyAdded": false
+  },
+  {
+    "id": "cat-scale",
+    "name": "CAT Scale",
+    "descriptor": "Certified Automated Truck Scale",
+    "definition": "A drive-on scale you’ll find at many truck stops. RVers can use it to see what their rig weighs with everyone aboard and all their gear packed.\n\nUse CAT Scale Locator to find a nearby scale. Once you’ve pulled onto the platforms, open Weigh My Truck on your iPhone or Android phone. The app uses GPS to identify the scale and lets you start the automated weighing and pay without leaving your RV or tow vehicle.\n\nA first weigh currently costs $15.25 in the U.S. Turn on email delivery in Weigh My Truck to get a PDF of your certified scale ticket showing the weights.\n\nWith a pickup and travel trailer on separate scale platforms, the ticket can show the truck’s front axle, its rear axle, the trailer axles as a group and the total weight. Compare those numbers with your weight ratings. A single total can hide an overloaded axle.",
+    "images": [
+      {
+        "src": "assets/images/cat-scale-logo.png",
+        "alt": "CAT Scale logo"
+      }
+    ],
+    "category": "Weights and Ratings",
+    "recentlyAdded": false
+  },
+  {
+    "id": "navy-shower",
+    "name": "Navy Shower",
+    "descriptor": "A water-saving shower",
+    "definition": "Get wet, turn off the water while you soap up, then turn it back on to rinse. When you’re boondocking, a Navy shower makes your fresh water last longer and keeps your gray tank from filling up as quickly.",
+    "images": [],
+    "category": "Water Systems",
+    "recentlyAdded": false
+  },
+  {
+    "id": "wet-bay",
+    "name": "Wet Bay",
+    "descriptor": "Water and sewer service compartment",
+    "definition": "The outside compartment where an RV’s plumbing connections are grouped together. This example has separate inlets for city water, fresh tank fill and black tank flush. You can also see the tank fill selector, outdoor shower and holding tank drain valves. The layout varies by RV.",
+    "images": [
+      {
+        "src": "assets/images/wet-bay-inlets.png",
+        "alt": "Wet bay with separate city water, fresh tank fill and black tank flush inlets, a blue tank fill selector, outdoor shower and holding tank drain valves."
+      }
+    ],
+    "category": "Water Systems",
+    "recentlyAdded": false
+  },
+  {
+    "id": "converter",
+    "name": "Converter",
+    "descriptor": "AC to DC • Often called a converter/charger",
+    "definition": "When you plug into shore power, the converter turns 120-volt alternating current (AC) into direct current (DC) for your RV’s 12-volt equipment, such as lights and the water pump. Most RV converters also charge the house batteries.",
+    "images": [],
+    "category": "Electrical and Batteries",
+    "recentlyAdded": false
+  },
+  {
+    "id": "inverter",
+    "name": "Inverter",
+    "descriptor": "DC to AC • Battery power for household appliances",
+    "definition": "An inverter turns direct current (DC) from your house batteries into 120-volt alternating current (AC). That’s how you might run a TV while camping without hookups. Which outlets work depends on the RV’s wiring, and the inverter’s wattage limits what it can run.",
+    "images": [],
+    "category": "Electrical and Batteries",
+    "recentlyAdded": false
+  },
+  {
+    "id": "tpms",
+    "name": "TPMS",
+    "descriptor": "Tire Pressure Monitoring System",
+    "definition": "A system that warns you when a tire loses pressure. Many RV systems use sensors on the valve stems and a display near the driver. With sensors on the trailer, you can spot a slow leak in a tire you can’t see from the cab.",
+    "images": [],
+    "category": "RV Features",
+    "recentlyAdded": false
+  },
+  {
+    "id": "lithium-battery",
+    "name": "Lithium Battery",
+    "descriptor": "Lithium iron phosphate (LiFePO4 or LFP)",
+    "definition": "When RVers talk about a lithium house battery, they often mean lithium iron phosphate. Compared with a lead-acid battery of the same rated capacity, it generally weighs less and provides more usable energy between charges. Check that your charging equipment supports the battery’s chemistry.\n\nThe light gray battery shown here has screw-down terminals. Look for LiFePO4 on the label to confirm the battery chemistry.",
+    "images": [
+      {
+        "src": "assets/images/lithium-battery.png",
+        "alt": "Light gray lithium iron phosphate battery with two screw-down terminal bolts."
+      }
+    ],
+    "category": "Electrical and Batteries",
+    "recentlyAdded": false
+  },
+  {
+    "id": "agm-battery",
+    "name": "AGM Battery",
+    "descriptor": "Absorbed Glass Mat • Sealed lead-acid battery",
+    "definition": "An AGM battery holds its liquid electrolyte in fiberglass mats between the lead plates. Unlike a conventional flooded battery, it doesn’t need water added to its cells. It’s still a lead-acid battery, so look for the AGM setting on a compatible charger.\n\nSome new RVs, including the 2026 Winnebago Solis Pocket, come from the factory with AGM house batteries. The black battery shown here has raised automotive-style posts. Case colors and terminals vary, so check the label to confirm your battery type.",
+    "images": [
+      {
+        "src": "assets/images/agm-battery.png",
+        "alt": "Black AGM battery with two raised, tapered automotive-style posts."
+      }
+    ],
+    "category": "Electrical and Batteries",
+    "recentlyAdded": false
+  },
+  {
+    "id": "solar-trickle-charge",
+    "name": "Solar Trickle Charge",
+    "descriptor": "Solar battery maintenance",
+    "definition": "A small solar panel supplies a little power in daylight to help keep a stored battery charged. A compatible charge controller regulates the charge. A small maintainer may offset a clock or other small standby loads, but a running refrigerator can quickly outpace it.",
+    "images": [],
+    "category": "Electrical and Batteries",
+    "recentlyAdded": false
+  },
+  {
+    "id": "winterize",
+    "name": "Winterize",
+    "descriptor": "Preparing an RV for freezing temperatures",
+    "definition": "Water expands as it freezes and can crack plumbing. Winterizing means protecting the lines, fixtures, tanks and appliances before a freeze. Draining the fresh tank is only part of the job. Follow your RV’s winterizing instructions, especially for the water heater, ice maker and other appliances.",
+    "images": [],
+    "category": "Cold Weather and Winterizing",
+    "recentlyAdded": false,
+    "services": [
+      {
+        "id": "winterizing",
+        "label": "RV Winterizing"
+      },
+      {
+        "id": "de-winterizing",
+        "label": "De-Winterizing"
+      }
+    ]
+  },
+  {
+    "id": "rv-antifreeze",
+    "name": "RV Antifreeze",
+    "descriptor": "RV anti-freeze • Often called the pink stuff",
+    "definition": "A fluid used during winterizing to protect RV plumbing and drain traps from freeze damage. Look for a product labeled for RV potable water systems. Color alone won’t tell you what’s in the jug. Never use automotive engine antifreeze in your drinking water system.",
+    "images": [
+      {
+        "src": "assets/images/rv-antifreeze.png",
+        "alt": "Two one-gallon jugs of pink antifreeze labeled for RV plumbing."
+      }
+    ],
+    "category": "Cold Weather and Winterizing",
+    "recentlyAdded": false
+  },
+  {
+    "id": "fresh-tank-heater",
+    "name": "Fresh Tank Heater",
+    "descriptor": "Fresh water tank heating pad",
+    "definition": "Some RVs come with a built-in electric heating pad that helps keep water in the fresh tank from freezing. Check your control panel or look nearby for a switch or touchscreen setting labeled “Fresh Tank Heater” or “Tank Heaters” to turn it on or off. One switch may control several tanks, so check your owner’s manual to see which ones it covers.\n\nExposed pipes and valves can still freeze. The separate water heater supplies hot water for your shower.",
+    "images": [],
+    "category": "Cold Weather and Winterizing",
+    "recentlyAdded": false
+  },
+  {
+    "id": "heated-fresh-water-hose",
+    "name": "Heated Fresh Water Hose",
+    "descriptor": "Heated drinking water hose",
+    "definition": "A drinking-water-safe hose with an electric heating element that helps keep water flowing between the campground faucet and your RV in freezing weather. The faucet and the RV inlet can still freeze even when the hose stays warm.",
+    "images": [],
+    "category": "Cold Weather and Winterizing",
+    "recentlyAdded": false
+  },
+  {
+    "id": "curb-side",
+    "name": "Curb Side",
+    "descriptor": "a.k.a. Curbside or passenger side",
+    "definition": "On a typical North American RV, the curb side is the right side when you face the direction of travel. If you stand in front of the RV looking at it, that same side is now on your left. That’s why “the curb-side awning” is clearer than “the awning on the right.”",
+    "images": [],
+    "category": "RV Features",
+    "recentlyAdded": false
+  },
+  {
+    "id": "driver-side",
+    "name": "Driver Side",
+    "descriptor": "a.k.a. Street side, streetside or road side",
+    "definition": "On a typical North American RV, the driver side is the left side when you face the direction of travel. For a trailer, picture the driver’s seat in the tow vehicle. If you tell someone to check the driver-side tires, you’ll both know which ones you mean even if you’re facing opposite directions.",
+    "images": [],
+    "category": "RV Features",
+    "recentlyAdded": true
+  },
+  {
+    "id": "control-panel",
+    "name": "Control Panel",
+    "descriptor": "a.k.a. RV systems monitor panel",
+    "definition": "Want to know how much fresh water you have left or whether the gray tank is getting full? Look for a wall panel with gauges and switches or a touchscreen.\n\nThe example shown here has a switch for the tank heaters between the water pump and light switches. Your RV may have different controls, including a battery monitor or slide-out switches.",
+    "images": [
+      {
+        "src": "assets/images/rv-control-panel.png",
+        "alt": "Example RV panel with fresh, gray and black tank gauges and a lit Tank Heaters switch between Water Pump and Lights."
+      }
+    ],
+    "category": "RV Features",
+    "recentlyAdded": true
+  },
+  {
+    "id": "vin",
+    "name": "VIN",
+    "descriptor": "Vehicle Identification Number",
+    "definition": "A VIN is the 17-character identifier for a modern U.S. motorhome or trailer. So why might you see two different numbers on a motorhome?\n\nWhen a motorhome is built in stages, the chassis builder usually supplies the frame, engine and running gear. Federal rules call that builder the “incomplete vehicle manufacturer.” The chassis VIN it assigns stays with the finished motorhome. “Incomplete” describes the vehicle at that stage of construction. The VIN itself is complete.\n\nThe RV builder may also assign a coach serial number to identify the living quarters it built. That’s a separate identifier, not a second VIN. If you’re calling about a part for the coach, have both numbers handy.",
+    "images": [
+      {
+        "src": "assets/images/vin-label.svg",
+        "alt": "Sample motorhome certification label. The blue arrow points to the 17-character chassis VIN and the orange arrow points to the RV builder’s separate coach serial number."
+      }
+    ],
+    "category": "RV Features",
+    "recentlyAdded": true
+  },
+  {
+    "id": "water-pump",
+    "name": "Water Pump",
+    "descriptor": "a.k.a. 12-volt fresh water demand pump",
+    "definition": "The pump draws water from your fresh tank and pressurizes the RV’s plumbing.\n\nTurn it ON when you’re using water from the tank, such as when you’re boondocking. Once the lines are pressurized, the pump stops. It starts again when you open a faucet or flush the toilet. You don’t have to flip the switch each time.\n\nLeave it OFF when you’re using a pressurized city water hookup. The campground supply already provides the pressure. Turn the pump off when the tank is empty or you leave the RV unattended. If you’re on city water, shut off the campground faucet before you leave, too. The pump switch won’t stop water coming through the hose.",
+    "images": [],
+    "category": "Water Systems",
+    "recentlyAdded": true
+  },
+  {
+    "id": "dogbone",
+    "name": "Dogbone",
+    "descriptor": "RV shore power adapter",
+    "definition": "A short cord with a different connector at each end. The bulky ends and skinny middle give it its nickname. For example, a 30-to-50 dogbone lets you plug a 50-amp RV cord into a 30-amp RV outlet. You still have only 30 amps available from that outlet.",
+    "images": [
+      {
+        "src": "assets/images/dogbone.svg",
+        "alt": "Short adapter with a 30-amp plug for the pedestal and a 50-amp socket for the RV cord."
+      }
+    ],
+    "category": "Campsite Connections",
+    "recentlyAdded": true
+  },
+  {
+    "id": "power-pedestal",
+    "name": "Power Pedestal",
+    "descriptor": "Campsite electrical hookup",
+    "definition": "The campground box where you plug in your RV’s shore power cord. Under the lid you’ll usually find outlets and circuit breakers. Even a pedestal that looks brand new can have a wiring problem.",
+    "images": [
+      {
+        "src": "assets/images/05-pristine-with-sun-flare.png",
+        "alt": "An open campground power pedestal with outlets and breakers."
+      }
+    ],
+    "category": "Campsite Connections",
+    "recentlyAdded": true,
+    "quickRead": {
+      "id": "dangerous-rv-pedestal",
+      "title": "Is This the Most Dangerous Pedestal You Could Plug Into?"
+    }
+  },
+  {
+    "id": "30-amp-service",
+    "name": "30-Amp Service",
+    "descriptor": "30A shore power • TT-30",
+    "definition": "A typical U.S. 30-amp RV hookup supplies one 120-volt circuit through a three-prong plug. That gives you up to 3,600 watts to share. Running the air conditioner, microwave and electric water heater together can trip the breaker.",
+    "images": [
+      {
+        "src": "assets/images/30-amp-plug.png",
+        "alt": "Three-prong 30-amp RV plug with two angled blades and a round ground pin."
+      },
+      {
+        "src": "assets/images/30-amp-service.svg",
+        "alt": "One 120-volt leg at 30 amps supplies up to 3,600 watts."
+      }
+    ],
+    "category": "Electrical and Batteries",
+    "recentlyAdded": true
+  },
+  {
+    "id": "50-amp-service",
+    "name": "50-Amp Service",
+    "descriptor": "50A shore power • 14-50",
+    "definition": "A standard U.S. 50-amp RV hookup has a four-prong plug and two 120-volt power feeds called legs. Each leg can supply up to 50 amps, or 6,000 watts. That’s 12,000 watts total, more than three times the power of a 30-amp hookup. Either leg can still be overloaded.",
+    "images": [
+      {
+        "src": "assets/images/50-amp-plug.png",
+        "alt": "Four-prong 50-amp RV plug with three straight blades and a round ground pin."
+      },
+      {
+        "src": "assets/images/50-amp-service.svg",
+        "alt": "Two 120-volt legs at 50 amps each supply up to 12,000 watts combined."
+      }
+    ],
+    "category": "Electrical and Batteries",
+    "recentlyAdded": true
+  },
+  {
+    "id": "ems",
+    "name": "EMS",
+    "descriptor": "Electrical Management System",
+    "definition": "At the campground pedestal, an EMS checks the incoming power before letting it reach your RV. It can disconnect power if voltage climbs too high or drops too low. Many models also detect wiring faults and protect against brief voltage spikes. Check which faults your model covers.",
+    "images": [
+      {
+        "src": "assets/images/08-30a-ems-shore-power.png",
+        "alt": "Portable 30-amp electrical management system for RV shore power."
+      }
+    ],
+    "category": "Electrical and Batteries",
+    "recentlyAdded": true,
+    "quickRead": {
+      "id": "dangerous-rv-pedestal",
+      "title": "Is This the Most Dangerous Pedestal You Could Plug Into?"
+    }
+  },
+  {
+    "id": "surge-protector",
+    "name": "Surge Protector",
+    "descriptor": "Protection against voltage spikes",
+    "definition": "A surge protector helps protect your RV from brief voltage spikes. A basic model may leave the power connected when campground voltage stays too high or too low.\n\nThat’s why I highly recommend a full Electrical Management System (EMS) over a standalone surge protector. Look for one that combines surge protection with automatic shutoff for high and low voltage and checks for wiring problems at the pedestal.",
+    "images": [
+      {
+        "src": "assets/images/surge-protector.svg",
+        "alt": "A brief voltage spike compared with a longer period of low voltage."
+      }
+    ],
+    "category": "Electrical and Batteries",
+    "recentlyAdded": true,
+    "quickRead": {
+      "id": "dangerous-rv-pedestal",
+      "title": "Is This the Most Dangerous Pedestal You Could Plug Into?"
+    }
+  },
+  {
+    "id": "water-pressure-regulator",
+    "name": "Water Pressure Regulator",
+    "descriptor": "City water pressure reducer",
+    "definition": "A fitting that lowers incoming water pressure before it reaches your RV’s plumbing. Putting it at the campground faucet also protects the hose downstream. A pressure gauge tells you the pressure. The regulator is what controls it.",
+    "images": [
+      {
+        "src": "assets/images/water-pressure-regulator.svg",
+        "alt": "A brass regulator between the campground faucet and drinking water hose."
+      }
+    ],
+    "category": "Water Systems",
+    "recentlyAdded": true
+  },
+  {
+    "id": "black-tank-flush",
+    "name": "Black Tank Flush",
+    "descriptor": "Built-in black tank rinse",
+    "definition": "A hose inlet that feeds a sprayer inside the toilet waste tank to rinse away residue. Look for the black tank flush label in the wet bay. Use a separate rinse hose, keep the black tank drain valve open during flushing and follow your RV’s instructions. Stay with it to prevent an overflow.",
+    "images": [
+      {
+        "src": "assets/images/wet-bay-inlets.png",
+        "alt": "The black tank flush inlet has a yellow label in this example wet bay."
+      }
+    ],
+    "category": "Water Systems",
+    "recentlyAdded": true
+  },
+  {
+    "id": "leveling-jacks",
+    "name": "Leveling Jacks",
+    "descriptor": "Adjusting the height of the RV",
+    "definition": "Jacks designed to raise parts of the RV until the floor is level from side to side and front to back. Some systems do this automatically. A button marked “stabilize” may operate a different system, so check what your jacks are designed to do.",
+    "images": [
+      {
+        "src": "assets/images/leveling-jacks.png",
+        "alt": "Hydraulic leveling jack extended from a motorhome frame to a round footpad on the campsite pad."
+      }
+    ],
+    "category": "Campsite Setup",
+    "recentlyAdded": true
+  },
+  {
+    "id": "stabilizer-jacks",
+    "name": "Stabilizer Jacks",
+    "descriptor": "Reducing movement after leveling",
+    "definition": "Ever feel the trailer rock when someone walks to the bathroom? Stabilizers help take out that movement once the trailer is level. Typical trailer stabilizers are designed to steady the rig. Don’t use them to lift or level it.",
+    "images": [
+      {
+        "src": "assets/images/stabilizer-jacks.png",
+        "alt": "Scissor stabilizer with a horizontal screw and four folding arms under the corner of a travel trailer."
+      }
+    ],
+    "category": "Campsite Setup",
+    "recentlyAdded": true
+  },
+  {
+    "id": "wheel-chocks",
+    "name": "Wheel Chocks",
+    "descriptor": "Wedges that help prevent rolling",
+    "definition": "Blocks that fit snugly against the tires to help keep a parked RV from rolling. On a trailer, chock the wheels before unhitching. A leveling block raises a tire, while a chock helps keep the tire in place.",
+    "images": [
+      {
+        "src": "assets/images/wheel-chocks.png",
+        "alt": "Black rubber wheel chocks snug against the front and back of a travel trailer tire."
+      }
+    ],
+    "category": "Campsite Setup",
+    "recentlyAdded": true
+  },
+  {
+    "id": "leveling-blocks",
+    "name": "Leveling Blocks",
+    "descriptor": "Stackable blocks and curved ramp levelers",
+    "definition": "Wheel levelers raise the tires on the low side of the RV. Two common styles get you there in different ways.\n\nStackable blocks interlock like building bricks. Build steps up to a flat top and back down the other side. That way, if the tire rolls a little too far, it meets another step instead of a sudden drop.\n\nA curved leveler rocks under the tire. Start with the green chock out of the way. Roll slowly onto the thin end of the black leveler. The farther you roll, the higher the wheel rises. Once the RV is level, stop and hold the brakes while a helper slides the green chock snugly under the raised end to hold it in position.",
+    "images": [
+      {
+        "src": "assets/images/leveling-steps.svg",
+        "alt": "Orange interlocking blocks step up to the tire and back down on the far side."
+      },
+      {
+        "src": "assets/images/curved-leveler.svg",
+        "alt": "First the tire rolls onto the black curved leveler. Once stopped, the green chock fits underneath the raised end."
+      }
+    ],
+    "category": "Campsite Setup",
+    "recentlyAdded": true
+  },
+  {
+    "id": "tail-swing",
+    "name": "Tail Swing",
+    "descriptor": "Rear overhang in a turn",
+    "definition": "The sideways sweep of the body behind the rear wheels when you turn. Start a left turn in a motorhome and the tail swings right. That’s how the back corner can catch a fuel pump even after the front has cleared it.",
+    "images": [
+      {
+        "src": "assets/images/tail-swing.svg",
+        "alt": "Overhead view of a left turn showing the rear of the coach swinging right."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": true
+  },
+  {
+    "id": "brake-controller",
+    "name": "Brake Controller",
+    "descriptor": "Trailer brake controller • Gain",
+    "definition": "Your travel trailer has its own brakes. But when you step on the brake pedal in your tow vehicle, how do the trailer’s electric brakes know how hard to brake? That’s the brake controller’s job. It sends an electrical signal to the trailer telling the brakes how much force to apply.\n\nSome tow vehicles come with a built-in controller. If yours doesn’t, you can add a compatible one. You’ll often find the controls on or under the dash, within easy reach of the driver. The setting called “gain” adjusts how much braking power is available to the trailer.\n\nToo little gain and you may feel the trailer pushing you as you slow down. Your tow vehicle’s brakes have to do more of the work of stopping both vehicles.\n\nToo much gain and the trailer may brake harder than the tow vehicle. You and your passengers may feel a sudden forward lurch as the trailer tugs back on the hitch. The trailer wheels can even lock up and skid.\n\nThe goal is for the tow vehicle and trailer to slow down smoothly together. Follow your controller’s instructions to set the gain for the load you’re towing.",
+    "images": [
+      {
+        "src": "assets/images/brake-controller.svg",
+        "alt": "Example trailer brake controller with gain buttons and a manual slide lever."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": true
+  },
+  {
+    "id": "honey-wagon",
+    "name": "Honey Wagon",
+    "descriptor": "Portable waste tank or sewer tote • Also called a Blue Boy",
+    "definition": "Some RVers call the portable waste tank pictured here a honey wagon or a Blue Boy. At a campsite without a sewer hookup, you can transfer wastewater into the tote and roll it to the dump station without moving your RV.\n\nIf a campground offers “honey wagon service,” that usually means a truck or trailer comes to your site and pumps out your holding tanks for you.",
+    "images": [
+      {
+        "src": "assets/images/blue-boy.png",
+        "alt": "Blue portable wastewater tote with wheels, a handle and a capped inlet."
+      }
+    ],
+    "category": "Water Systems",
+    "recentlyAdded": true
+  },
+  {
+    "id": "pdi",
+    "name": "PDI",
+    "descriptor": "Pre-Delivery Inspection",
+    "definition": "A PDI is the dealer’s final check before handing over your RV. The dealer typically tests basic systems and looks for repairs to make before delivery. Ask for the completed checklist and find out which repairs are still pending.\n\nDon’t mistake a completed PDI for a detailed inspection. A dealer’s delivery check is nowhere near as thorough as a full RV inspection performed by an independent, certified RV inspector who works for you. I recommend arranging that inspection before you sign.",
+    "images": [
+      {
+        "src": "assets/images/pdi.svg",
+        "alt": "Sample dealer checklist for a pre-delivery inspection."
+      }
+    ],
+    "category": "RV Features",
+    "recentlyAdded": true,
+    "services": [
+      {
+        "id": "inspections",
+        "label": "independent RV inspections"
+      }
+    ]
+  },
+  {
+    "id": "tire-date-code",
+    "name": "Tire Date Code",
+    "descriptor": "DOT Tire Identification Number (TIN)",
+    "definition": "Look on the tire sidewall for the letters DOT. The last four digits of the full Tire Identification Number tell you when the tire was made. The first pair gives the week and the second pair gives the year. For example, 2324 means the 23rd week of 2024.\n\nIf you don’t see the date, check the other sidewall. Remember the spare, too. The date is when the tire was manufactured, not when it was installed or when it expires.",
+    "images": [
+      {
+        "src": "assets/images/tire-date-code.svg",
+        "alt": "Example tire date code 2324. The first 23 means week 23 and the last 24 means 2024."
+      }
+    ],
+    "category": "RV Features",
+    "recentlyAdded": true
+  },
+  {
+    "id": "dot-propane-cylinder",
+    "name": "DOT Propane Cylinder",
+    "descriptor": "Department of Transportation • Removable propane tank",
+    "definition": "The portable cylinders you often see on a travel trailer’s tongue usually have a manufacture date stamped on the metal collar. In the U.S., common refillable steel RV propane cylinders generally need their first requalification 12 years after that date.\n\nAfter that, look for the most recent requalification stamp or label. Count from that date. An E means an external visual inspection and a 5-year interval. An S means a proof pressure test and 10 years. No suffix means a volumetric expansion test and 12 years.\n\nIf the date is overdue or the markings are unclear, ask a propane supplier about exchange or a DOT-authorized requalifier before refilling.",
+    "images": [
+      {
+        "src": "assets/images/dot-propane-cylinder.png",
+        "alt": "AI illustration of two upright 30 lb DOT propane cylinders on a travel trailer tongue with the shroud removed to show the regulator and hold-down bar."
+      }
+    ],
+    "category": "Propane Systems",
+    "recentlyAdded": true
+  },
+  {
+    "id": "asme-propane-tank",
+    "name": "ASME Propane Tank",
+    "descriptor": "American Society of Mechanical Engineers • Permanently mounted tank",
+    "definition": "Many motorhomes have a horizontal propane tank mounted to the frame. A propane attendant fills it in place. Look for the ASME marking on the tank’s data plate to identify it.\n\nIn the U.S., these permanently mounted ASME tanks don’t follow the periodic DOT cylinder requalification schedule. The attendant still checks the tank before filling. Damage, severe corrosion or an unreadable data plate can prevent a refill.",
+    "images": [
+      {
+        "src": "assets/images/asme-propane-tank.png",
+        "alt": "AI illustration of a horizontal ASME propane tank bolted to the frame inside a motorhome compartment."
+      }
+    ],
+    "category": "Propane Systems",
+    "recentlyAdded": true
+  },
+  {
+    "id": "data-plate",
+    "name": "Data Plate",
+    "descriptor": "Appliance or equipment identification label",
+    "definition": "You’ll find a data plate on just about every appliance and device in your RV. It typically lists the manufacturer and model or part number. It may also show the serial number and date of manufacture.\n\nOpen your refrigerator and look along the inside walls for an example. Take a picture of the plate before you call for service or order a replacement part.",
+    "images": [
+      {
+        "src": "assets/images/data-plate.png",
+        "alt": "Example data plate inside an RV refrigerator showing the manufacturer, model, serial number and manufacture date."
+      }
+    ],
+    "category": "RV Features",
+    "recentlyAdded": true
+  },
+  {
+    "id": "co-propane-detector",
+    "name": "CO/Propane Detector",
+    "descriptor": "Combination carbon monoxide and propane alarm",
+    "definition": "This alarm warns you about two hazards in your RV — carbon monoxide (CO) and leaking propane.\n\nWhy is it down by the floor when the smoke alarm is up near the ceiling? Smoke rises, but propane is heavier than air and can collect near the floor. That’s why you’ll usually find this combination alarm low on a wall or cabinet. Follow the manufacturer’s placement instructions for your model.\n\nThese detectors wear out. Many RV combination alarms need to be replaced five years after installation. Look for a “Replace By” date on the alarm or on a sticker nearby. If you don’t see one, check the back of the alarm for the manufacture date. That’s when it was made, not when it expires. Check your model’s manual for the replacement schedule, especially if you don’t know when it was installed. Replace the alarm immediately if it gives an end-of-life warning.",
+    "images": [
+      {
+        "src": "assets/images/co-propane-detector.png",
+        "alt": "Combination CO and propane alarm mounted on an RV cabinet just above the floor."
+      }
+    ],
+    "category": "Propane Systems",
+    "recentlyAdded": true,
+    "serviceIntro": "I’ll report the expiration dates of your RV’s smoke and CO/propane detectors as part of my",
+    "services": [
+      {
+        "id": "essentials-inspection",
+        "label": "Health and Wellness Safety mini-inspection"
+      }
+    ]
+  },
+  {
+    "id": "smoke-detector",
+    "name": "Smoke Detector",
+    "descriptor": "RV-rated smoke alarm",
+    "definition": "A smoke detector sounds an alarm when it senses smoke, giving you time to get out of your RV. Smoke rises, so you’ll usually find the alarm on the ceiling.\n\nEven with a fresh battery, a smoke detector has a limited life. Look for the manufacture date on the label on the back of the alarm. Replace the entire unit 10 years after that date, or sooner if the manufacturer specifies. Choose a replacement rated for RV use.",
+    "images": [
+      {
+        "src": "assets/images/smoke-detector.png",
+        "alt": "Round white smoke alarm with a test button mounted on the RV ceiling above the cabinets."
+      }
+    ],
+    "category": "RV Features",
+    "recentlyAdded": true,
+    "quickRead": {
+      "id": "rv-rated-smoke-detectors",
+      "title": "Why RV-Rated Smoke Detectors Matter"
+    },
+    "serviceIntro": "I’ll report the expiration dates of your RV’s smoke and CO/propane detectors as part of my",
+    "services": [
+      {
+        "id": "essentials-inspection",
+        "label": "Health and Wellness Safety mini-inspection"
+      }
+    ]
+  }
+]

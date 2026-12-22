@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" fill="#17365d">
+<title>ASME Propane Tank</title>
+<rect width="640" height="360" rx="16" fill="#eef4f8"/>
+<rect x="34" y="29" width="572" height="39" rx="5" fill="#263849"/>
+<path d="M155 66V128M485 66V128" stroke="#536b82" stroke-width="42"/>
+<rect x="45" y="96" width="550" height="157" rx="78" stroke="#506579" stroke-width="6" fill="white"/>
+<path d="M141 98V251M499 98V251" stroke="#a0b0c0" stroke-width="6"/>
+<rect x="173" y="137" width="139" height="71" rx="5" fill="#17365d"/>
+<text x="242" y="184" fill="white" font-size="33">ASME</text>
+<circle cx="385" cy="174" r="40" stroke="#647a90" stroke-width="8" fill="#edf2f5"/>
+<path d="M385 174l19 -19" stroke="#af411c" stroke-width="7"/>
+<path d="M242 287V219M223 239L242 219L261 239" fill="none" stroke="#b24217" stroke-width="8"/>
+<text x="242" y="333" font-size="36">Data plate</text>
+</svg>

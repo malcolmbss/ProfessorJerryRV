@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" fill="#17365d">
+<title>Tire Date Code</title>
+<rect width="640" height="360" rx="16" fill="#eef4f8"/>
+<text x="320" y="54" font-size="35">End of the DOT number</text>
+<rect x="38" y="78" width="564" height="120" rx="54" fill="#283848"/>
+<text x="162" y="154" font-size="47" fill="white">DOT …</text>
+<g font-family="monospace" font-size="74">
+<text x="337" y="164" fill="#ffcf60">23</text><text x="458" y="164" fill="#84edda">24</text>
+</g>
+<path d="M337 180V219H164V261" stroke="#ac6400" stroke-width="7" fill="none"/>
+<path d="M458 180V261" stroke="#00736a" stroke-width="7"/>
+<text x="164" y="314" font-size="43" fill="#904e00">Week 23</text>
+<text x="458" y="314" font-size="43" fill="#00736a">Year 2024</text>
+</svg>

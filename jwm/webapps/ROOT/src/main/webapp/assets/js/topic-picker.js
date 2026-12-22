@@ -8,7 +8,7 @@
     <div class="topic-picker-panel">
       <label for="topic-filter">Filter topics</label>
       <input id="topic-filter" type="search" placeholder="Try concierge or winterizing"
-        autocomplete="off" aria-controls="topic-links" disabled>
+        autocomplete="off" aria-controls="topic-links">
       <p role="status" hidden></p>
       <ul id="topic-links"></ul>
     </div>`;
@@ -43,13 +43,29 @@
     status.hidden = !message;
   }
 
+  async function readIndex(file) {
+    const response = await fetch(new URL("assets/" + file, siteRoot));
+    if (!response.ok) throw new Error("Index unavailable");
+    return response.json();
+  }
+
   async function loadTopics() {
     loading = true;
     showStatus("Loading topics\u2026");
     try {
-      const response = await fetch(new URL("assets/topics.json", siteRoot));
-      if (!response.ok) throw new Error("Topic list unavailable");
-      const topics = await response.json();
+      const results = await Promise.allSettled([
+        readIndex("topics.json"), readIndex("glossary.json")
+      ]);
+      const topics = results[0].value || [];
+      for (const { name, id, descriptor, category } of results[1].value || []) {
+        topics.push({
+          label: name,
+          href: "glossary.html#" + id,
+          keywords: ["glossary", descriptor, category]
+        });
+      }
+      const incomplete = results.some(result => result.status === "rejected");
+      if (incomplete && !topics.length) throw new Error("Topics unavailable");
       topics.sort((first, second) => first.label.localeCompare(second.label, "en"));
 
       const entries = document.createDocumentFragment();
@@ -58,7 +74,8 @@
         if (url.origin !== siteRoot.origin || !["http:", "https:"].includes(url.protocol)) continue;
         const item = document.createElement("li");
         const link = document.createElement("a");
-        link.href = url.href;
+        link.href = href.startsWith("glossary.html#") && url.pathname === location.pathname
+          ? url.hash : url.href;
         link.textContent = label;
         const aliases = Array.isArray(keywords) ? keywords.filter(keyword => typeof keyword === "string") : [];
         searchText.set(item, [label, ...aliases].map(normalizeSearch).join(" "));
@@ -66,10 +83,9 @@
         entries.append(item);
       }
       list.replaceChildren(entries);
-      loaded = true;
-      filter.disabled = false;
-      showStatus(list.children.length ? "" : "No topics available.");
-      if (picker.open && document.activeElement === summary) filter.focus();
+      loaded = !incomplete;
+      filterTopics();
+      if (incomplete) showStatus("Some topics couldn’t load. Reopen to retry.");
     } catch {
       showStatus("Topics couldn\u2019t load. Close and reopen to try again.");
     } finally {
@@ -77,7 +93,7 @@
     }
   }
 
-  filter.addEventListener("input", () => {
+  function filterTopics() {
     const words = normalizeSearch(filter.value).split(/\s+/);
     let hasMatch = false;
     for (const item of list.children) {
@@ -86,12 +102,16 @@
       hasMatch ||= !item.hidden;
     }
     showStatus(hasMatch ? "" : "No matching topics.");
+  }
+
+  filter.addEventListener("input", () => {
+    if (!loading && list.childElementCount) filterTopics();
   });
 
   picker.addEventListener("toggle", () => {
     if (!picker.open) return;
-    if (loaded) filter.focus();
-    else if (!loading) loadTopics();
+    if (document.activeElement === summary) filter.focus();
+    if (!loaded && !loading) loadTopics();
   });
 
   picker.addEventListener("keydown", event => {
@@ -106,6 +126,12 @@
   });
 
   document.addEventListener("click", event => {
+    if (event.target.closest("[data-open-topics]")) {
+      event.preventDefault();
+      picker.open = true;
+      filter.focus();
+      return;
+    }
     if (picker.open && !picker.contains(event.target)) picker.open = false;
   });
 })();

@@ -26,6 +26,10 @@
         <thead><tr><th scope="col">Article</th><th scope="col">What it covers</th></tr></thead>
         <tbody>
           <tr>
+            <th scope="row"><a href="quick-reads.html#rv-language">Does RVing Come With a New Language?</a></th>
+            <td>How to make sense of campground slang and find unfamiliar terms in the RV glossary.</td>
+          </tr>
+          <tr>
             <th scope="row"><a href="quick-reads.html#rv-rated-smoke-detectors">Why RV-Rated Smoke Detectors Matter</a></th>
             <td>What to look for in an RV smoke alarm.</td>
           </tr>

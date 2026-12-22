@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1060 600">
+<title>How a weight distribution hitch changes axle loads</title>
+<desc>Compared with towing without spring bar tension, the truck’s rear axle carries less load, while its front axle and the trailer axles carry more.</desc>
+<rect width="1060" height="600" rx="24" fill="#f2f6fa"/>
+<defs>
+  <g id="tire">
+    <circle r="49" fill="#172839"/>
+    <circle r="30" fill="#d0dae4"/>
+    <circle r="16" fill="#54677d"/>
+  </g>
+  <path id="down" d="M-16 0H16V66H39L0 109L-39 66H-16Z" fill="#00785e"/>
+</defs>
+<path d="M24 390H1036" stroke="#91a4b6" stroke-width="6"/>
+<!-- Pickup, drawbar, spring bar and trailer in profile -->
+<path d="M461 314H655" stroke="#283b50" stroke-width="18"/>
+<path d="M532 319L652 341" stroke="#008563" stroke-width="14"/>
+<circle cx="532" cy="314" r="17" fill="#00785e"/>
+<path d="M40 320V260Q40 240 65 238L140 227L192 160Q199 150 215 150H326V238H493V320Z" fill="#2266a8" stroke="#112f4e" stroke-width="7"/>
+<path d="M165 227L211 169H239V227Z M252 169H308V227H252Z" fill="#dfeff8"/>
+<path d="M57 275H103" stroke="#ffe8ac" stroke-width="18"/>
+<path d="M465 255H491" stroke="#cb412e" stroke-width="20"/>
+<path d="M611 315V172Q611 113 670 113H988Q1020 113 1020 145V315Z" stroke="#17365d" stroke-width="8" fill="white"/>
+<path d="M616 261L1016 227V259L616 278Z" fill="#2266a8"/>
+<rect x="653" y="148" width="140" height="75" rx="12" fill="#29485f"/>
+<rect x="879" y="145" width="95" height="165" rx="10" stroke="#17365d" stroke-width="6" fill="#dae5ef"/>
+<path d="M635 307V346H655" stroke="#283b50" stroke-width="10" fill="none"/>
+<use xlink:href="#tire" x="126" y="338"/>
+<use xlink:href="#tire" x="410" y="338"/>
+<use xlink:href="#tire" x="757" y="338"/>
+<use xlink:href="#tire" x="867" y="338"/>
+<use xlink:href="#down" x="126" y="104"/>
+<use xlink:href="#down" x="812" y="104"/>
+<path d="M394 213H426V147H449L410 104L371 147H394Z" fill="#aa5300"/>
+<g font-family="Arial,sans-serif" font-size="42" text-anchor="middle" fill="#172f4c" font-weight="bold">
+  <text x="530" y="65">With the spring bars engaged</text>
+  <text x="126" y="460">Front axle</text>
+  <text x="410" y="460">Rear axle</text>
+  <text x="812" y="460">Trailer axles</text>
+  <text x="126" y="524" fill="#00785e">More load</text>
+  <text x="410" y="524" fill="#aa5300">Less load</text>
+  <text x="812" y="524" fill="#00785e">More load</text>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "RV Types",
+    "description": "How to tell the different kinds of RVs apart."
+  },
+  {
+    "name": "Campsite Connections",
+    "description": "What you can connect to at your campsite."
+  },
+  {
+    "name": "Water Systems",
+    "description": "Where water comes from and where it goes after you use it."
+  },
+  {
+    "name": "Towing and Hitches",
+    "description": "How trailers connect to a tow vehicle and how to bring a car along behind a motorhome."
+  },
+  {
+    "name": "RV Features",
+    "description": "Features that give you more room for living and storage."
+  },
+  {
+    "name": "Weights and Ratings",
+    "description": "A scale tells you what your rig weighs today. A weight rating tells you the limit. Here’s how to read the numbers for your truck, trailer or motorhome."
+  },
+  {
+    "name": "Electrical and Batteries",
+    "description": "How your RV stores, charges and uses power at the campground and off the grid."
+  },
+  {
+    "name": "Cold Weather and Winterizing",
+    "description": "How RVers protect their plumbing during chilly camping trips and winter storage."
+  },
+  {
+    "name": "Campsite Setup",
+    "description": "What raises the low side of your RV, what keeps it steady and what keeps the wheels from rolling."
+  },
+  {
+    "name": "Propane Systems",
+    "description": "How to identify the propane container on your RV and understand its refill requirements in the United States."
+  }
+]

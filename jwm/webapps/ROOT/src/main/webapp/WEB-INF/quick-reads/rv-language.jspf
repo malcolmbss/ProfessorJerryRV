@@ -1,0 +1,15 @@
+<%@ page pageEncoding="UTF-8" %>
+    <article class="quick-read-card" id="rv-language" aria-labelledby="rv-language-heading">
+      <img class="quick-reads-college-logo" src="assets/images/rv-confidence-college-logo.png" width="1136" height="344" alt="RV Confidence College">
+      <p class="eyebrow">Getting Started</p>
+      <h2 id="rv-language-heading">Does RVing Come With a New Language?</h2>
+      <img class="quick-read-image" src="assets/images/rv-language.png" width="1254" height="1254"
+           alt="A frustrated camper puzzles over four terms in his manual — toad, boondocking, stinky slinky and shore power.">
+      <p>“Did you bring your toad?”</p>
+      <p>It’s your first trip in your new motorhome. You’re pretty sure nobody at the dealership mentioned bringing a frog.</p>
+      <p>Your campground neighbor is asking about the car you <em>towed</em> behind you. Say it out loud and you’ll get the joke.</p>
+      <p>That one’s good for a laugh. But when somebody walks you through your new RV and starts talking about shore power, slides and the fresh tank, it’s easy to miss half the explanation while you’re still figuring out the first term. And it can feel awkward to keep asking, “What does that mean?”</p>
+      <p>That’s why I put together the <a href="glossary.html">RV Glossary of Terms</a>. If you’re getting ready for your first trip, browse by category. If somebody just told you to pack a <a href="glossary.html#stinky-slinky">stinky slinky</a>, switch to A-Z or follow that link to see what they meant. You can also open <a href="#topic-filter" data-open-topics>Find a Topic</a> and type in the term you heard.</p>
+      <a class="button glossary-button" href="glossary.html">Go to the Glossary</a>
+      <p>We’re just getting started. Heard a term we missed? Email it to <a href="mailto:info@professorJerryRV.com?subject=RV%20Glossary%20Suggestion">info@professorJerryRV.com</a>. If you remember how someone used it, send that along, too. You might help the next new RVer who’s wondering the same thing.</p>
+    </article>

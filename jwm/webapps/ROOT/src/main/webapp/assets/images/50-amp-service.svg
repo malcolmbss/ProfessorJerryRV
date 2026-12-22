@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+<title>50-Amp Service</title>
+<rect x="0" y="0" width="640" height="360" rx="16" fill="#eff4f8"/>
+<text x="320" y="56" font-size="37" fill="#17365d">50-amp RV service</text>
+<rect x="55" y="92" width="530" height="64" rx="8" fill="#00776b"/>
+<text x="320" y="135" font-size="33" fill="white">120 V × 50 A = 6,000 W</text>
+<rect x="55" y="169" width="530" height="64" rx="8" fill="#00776b"/>
+<text x="320" y="212" font-size="33" fill="white">120 V × 50 A = 6,000 W</text>
+<text x="320" y="309" font-size="34" fill="#17365d">Up to 12,000 watts total</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+<title>Water Pressure Regulator</title>
+<rect x="0" y="0" width="640" height="360" rx="16" fill="#eff4f8"/>
+<text x="320" y="56" font-size="34" fill="#17365d">Water pressure regulator</text>
+<rect x="0" y="150" width="186" height="63" rx="8" fill="#7d8a96"/>
+<rect x="455" y="150" width="185" height="63" rx="8" fill="#5999c5"/>
+<rect x="415" y="136" width="76" height="91" rx="8" fill="#9fafbf"/>
+<rect x="151" y="120" width="102" height="122" rx="8" fill="#b27b2d"/>
+<rect x="229" y="139" width="203" height="86" rx="8" fill="#d19a41"/>
+<rect x="270" y="123" width="113" height="117" rx="8" fill="#f0bf69"/>
+<path d="M301 181H351M334 165L352 181L334 197" fill="none" stroke="#17365d" stroke-width="8" stroke-linejoin="round"/>
+<text x="91" y="294" font-size="30" fill="#17365d">Faucet</text>
+<text x="320" y="294" font-size="30" fill="#17365d">Regulator</text>
+<text x="535" y="294" font-size="30" fill="#17365d">RV hose</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1060 600">
+<title>Safety chains viewed from directly above</title>
+<desc>Truck at left, trailer at right. Each chain goes to the opposite receiver loop. A transparent section of the tongue reveals the crossing below it.</desc>
+<defs>
+  <linearGradient id="steel" x2="0" y2="1">
+    <stop stop-color="#8999a6"/><stop offset=".2" stop-color="#465b70"/><stop offset="1" stop-color="#172839"/>
+  </linearGradient>
+  <linearGradient id="silver" x2="0" y2="1">
+    <stop stop-color="#91a5b5"/><stop offset=".4" stop-color="#fff"/><stop offset="1" stop-color="#8294a5"/>
+  </linearGradient>
+  <g id="anchor" stroke="#152636" stroke-width="6">
+    <rect x="-29" y="-29" width="58" height="58" rx="10" fill="url(#silver)"/>
+    <circle r="17" fill="#203043"/>
+  </g>
+  <g id="link" stroke="currentColor" stroke-width="9" fill="none">
+    <rect x="1" y="-11" width="40" height="22" rx="11"/>
+    <path d="M33 0H60" stroke-linecap="round"/>
+  </g>
+  <g id="chain">
+    <use xlink:href="#link" x="0"/>
+    <use xlink:href="#link" x="52"/>
+    <use xlink:href="#link" x="104"/>
+    <use xlink:href="#link" x="156"/>
+    <use xlink:href="#link" x="208"/>
+    <use xlink:href="#link" x="260"/>
+    <use xlink:href="#link" x="312"/>
+    <use xlink:href="#link" x="364"/>
+    <use xlink:href="#link" x="416"/>
+    <use xlink:href="#link" x="468"/>
+    <use xlink:href="#link" x="520"/>
+    <use xlink:href="#link" x="572"/>
+    <rect x="625" y="-11" width="40" height="22" rx="11" fill="none" stroke="currentColor" stroke-width="9"/>
+  </g>
+</defs>
+<rect width="1060" height="600" rx="20" fill="#f2f6fa"/>
+<!-- Pickup bumper, receiver crossmember and two opposing loops -->
+<rect x="-25" width="132" height="600" rx="25" fill="#16447a"/>
+<rect x="76" y="16" width="67" height="568" rx="18" fill="url(#silver)" stroke="#425062" stroke-width="5"/>
+<path d="M140 146H218V454H140Z M210 263H407V337H210Z" fill="url(#steel)" stroke="#162738" stroke-width="6"/>
+<rect x="155" y="248" width="104" height="104" rx="12" fill="url(#steel)" stroke="#182b3a" stroke-width="7"/>
+<path d="M194 238V362" stroke="#cbd6df" stroke-width="14"/>
+<!-- Trailer A-frame and transparent tongue -->
+<path d="M1070 90L639 300L1070 510" fill="none" stroke="#182939" stroke-width="84" stroke-linejoin="round"/>
+<path d="M1070 90L639 300L1070 510" fill="none" stroke="#415568" stroke-width="66" stroke-linejoin="round"/>
+<rect x="341" y="245" width="344" height="110" rx="50" fill="url(#silver)" stroke="#304257" stroke-width="5"/>
+<rect x="419" y="242" width="215" height="116" fill="#e5eef5"/>
+<circle cx="385" cy="300" r="32" fill="url(#silver)" stroke="#39495d" stroke-width="5"/>
+<rect x="372" y="287" width="80" height="26" rx="8" fill="#56687a"/>
+<use xlink:href="#anchor" x="210" y="166"/><use xlink:href="#anchor" x="210" y="434"/>
+<use xlink:href="#anchor" x="820" y="166"/><use xlink:href="#anchor" x="820" y="434"/>
+<use xlink:href="#chain" transform="translate(210 166) rotate(23.72)" color="#0063b1"/>
+<path d="M467 321L563 279" stroke="#f2f6fa" stroke-width="45"/>
+<use xlink:href="#chain" transform="translate(210 434) rotate(-23.72)" color="#aa5900"/>
+<path d="M419 245H634M419 355H634" stroke="#435669" stroke-width="4" stroke-dasharray="9 7"/>
+<!-- Separate electrical cord and breakaway cable -->
+<path d="M142 83Q465 12 920 117" stroke="#192634" stroke-width="21" fill="none"/>
+<rect x="107" y="59" width="84" height="46" rx="8" fill="#273341"/>
+<path d="M144 518Q440 571 913 487" stroke="#c31c2c" stroke-width="10" fill="none"/>
+<rect x="875" y="457" width="95" height="50" rx="8" fill="#1b2836"/>
+<circle cx="144" cy="518" r="14" stroke="#223244" stroke-width="7" fill="none"/>
+<g font-family="Arial,sans-serif" font-size="32" font-weight="bold" fill="#162f4c" text-anchor="middle">
+  <text transform="translate(55 300) rotate(-90)" fill="white">TRUCK</text>
+  <text x="952" y="311">TRAILER</text>
+  <text x="515" y="117">7-way cord</text>
+  <text x="515" y="584" fill="#ab1226">Breakaway cable</text>
+</g>
+</svg>

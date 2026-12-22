@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+<title>PDI</title>
+<rect x="0" y="0" width="640" height="360" rx="16" fill="#eff4f8"/>
+<rect x="84" y="18" width="472" height="326" rx="18" fill="#17365d"/>
+<rect x="101" y="32" width="438" height="296" rx="8" fill="white"/>
+<rect x="229" y="7" width="182" height="49" rx="8" fill="#8ba1b2"/>
+<text x="320" y="105" font-size="32" fill="#17365d">Sample PDI checklist</text>
+<rect x="150" y="128" width="39" height="39" rx="8" fill="#00776b"/>
+<path d="M157 146l10 10 15 -20" fill="none" stroke="white" stroke-width="5" stroke-linejoin="round"/>
+<text x="345" y="159" font-size="29" fill="#17365d">Water pump</text>
+<rect x="150" y="193" width="39" height="39" rx="8" fill="#00776b"/>
+<path d="M157 211l10 10 15 -20" fill="none" stroke="white" stroke-width="5" stroke-linejoin="round"/>
+<text x="345" y="224" font-size="29" fill="#17365d">Lights</text>
+<rect x="150" y="258" width="39" height="39" rx="8" fill="#00776b"/>
+<path d="M157 276l10 10 15 -20" fill="none" stroke="white" stroke-width="5" stroke-linejoin="round"/>
+<text x="345" y="289" font-size="29" fill="#17365d">Appliances</text>
+</svg>

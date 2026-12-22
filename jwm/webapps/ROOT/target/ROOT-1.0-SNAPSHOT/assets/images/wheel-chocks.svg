@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+<title>Wheel Chocks</title>
+<rect x="0" y="0" width="640" height="360" rx="16" fill="#eff4f8"/>
+<path d="M12 303H628" fill="none" stroke="#8496a8" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="320" cy="163" r="137" fill="#263748"/>
+<circle cx="320" cy="163" r="89" fill="#c4d1db"/>
+<circle cx="320" cy="163" r="50" fill="#17365d"/>
+<path d="M100 300V202H180L265 300Z M540 300V202H460L375 300Z" fill="#f4ae32" stroke="#ae5a10" stroke-width="6"/>
+<text x="320" y="343" font-size="30" fill="#17365d">Wheel chocks</text>
+</svg>

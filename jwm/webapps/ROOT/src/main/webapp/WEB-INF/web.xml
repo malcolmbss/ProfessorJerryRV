@@ -108,4 +108,12 @@
     <servlet-name>quick-reads</servlet-name>
     <url-pattern>/quick-reads.html</url-pattern>
   </servlet-mapping>
+  <servlet>
+    <servlet-name>glossary</servlet-name>
+    <jsp-file>/WEB-INF/pages/glossary.jsp</jsp-file>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>glossary</servlet-name>
+    <url-pattern>/glossary.html</url-pattern>
+  </servlet-mapping>
 </web-app>

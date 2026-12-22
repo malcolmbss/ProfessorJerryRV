@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+<title>Dogbone</title>
+<rect x="0" y="0" width="640" height="360" rx="16" fill="#eff4f8"/>
+<path d="M170 150C280 150 320 247 473 195" fill="none" stroke="#263748" stroke-width="38" stroke-linejoin="round"/>
+<rect x="86" y="91" width="116" height="122" rx="20" fill="#f4ae32"/>
+<rect x="175" y="116" width="47" height="73" rx="8" fill="#263748"/>
+<rect x="36" y="112" width="54" height="14" rx="8" fill="#a37726"/>
+<rect x="36" y="180" width="54" height="14" rx="8" fill="#a37726"/>
+<rect x="24" y="144" width="65" height="17" rx="8" fill="#a37726"/>
+<rect x="432" y="155" width="55" height="83" rx="8" fill="#263748"/>
+<rect x="458" y="115" width="117" height="160" rx="25" fill="#f4ae32"/>
+<circle cx="559" cy="195" r="66" fill="#263748"/>
+<rect x="549" y="144" width="20" height="24" rx="8" fill="#060e1a"/>
+<rect x="551" y="220" width="16" height="28" rx="8" fill="#060e1a"/>
+<rect x="515" y="182" width="13" height="30" rx="2" fill="#060e1a"/>
+<rect x="590" y="182" width="13" height="30" rx="2" fill="#060e1a"/>
+<text x="140" y="59" font-size="30" fill="#17365d">30A plug</text>
+<text x="502" y="76" font-size="30" fill="#17365d">50A socket</text>
+<text x="320" y="324" font-size="27" fill="#17365d">One example of a dogbone</text>
+</svg>

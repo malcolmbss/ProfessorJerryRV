@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+<title>Tail Swing</title>
+<rect x="0" y="0" width="640" height="360" rx="16" fill="#eff4f8"/>
+<rect x="242" y="24" width="117" height="316" rx="22" fill="#c4d2db"/>
+<g transform="rotate(-32 300 219)">
+<rect x="243" y="24" width="114" height="316" rx="19" fill="#17365d"/>
+<rect x="253" y="38" width="94" height="43" rx="8" fill="#91d3f5"/>
+<rect x="233" y="205" width="134" height="27" rx="8" fill="#263748"/>
+<circle cx="300" cy="219" r="10" fill="white"/>
+<rect x="253" y="323" width="23" height="9" rx="8" fill="#ff6044"/>
+<rect x="324" y="323" width="23" height="9" rx="8" fill="#ff6044"/>
+</g>
+<path d="M125 141Q112 91 62 92M85 70L57 92L86 115" fill="none" stroke="#00776b" stroke-width="9" stroke-linejoin="round"/>
+<text x="85" y="183" font-size="28" fill="#00776b">Left turn</text>
+<path d="M428 282Q508 277 538 226M497 234L541 221L547 264" fill="none" stroke="#ac4914" stroke-width="10" stroke-linejoin="round"/>
+<text x="510" y="169" font-size="28" fill="#ac4914">Tail swings</text>
+<text x="510" y="202" font-size="28" fill="#ac4914">right</text>
+</svg>
