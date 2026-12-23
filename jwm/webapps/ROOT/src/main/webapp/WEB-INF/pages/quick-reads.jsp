@@ -28,6 +28,7 @@
         <li><a href="#rv-water-heater-anode-rods">What Is an Anode Rod, and Why Should I Care?</a></li>
         <li><a href="#dangerous-rv-pedestal">Is This the Most Dangerous Pedestal You Could Plug Into?</a></li>
         <li><a href="#rv-theft-and-burglary">Is My RV at Risk of Being Stolen or Burglarized?</a></li>
+        <li><a href="#towing-with-a-smaller-truck">What If I Don't Have a Really Large Truck for Towing?</a></li>
       </ul>
     </nav>
 <%@ include file="/WEB-INF/quick-reads/rv-language.jspf" %>
@@ -35,6 +36,7 @@
 <%@ include file="/WEB-INF/quick-reads/rv-water-heater-anode-rods.jspf" %>
 <%@ include file="/WEB-INF/quick-reads/dangerous-rv-pedestal.jspf" %>
 <%@ include file="/WEB-INF/quick-reads/rv-theft-and-burglary.jspf" %>
+<%@ include file="/WEB-INF/quick-reads/towing-with-a-smaller-truck.jspf" %>
   </div>
 </main>
 <%@ include file="/WEB-INF/shared/footer.jspf" %>

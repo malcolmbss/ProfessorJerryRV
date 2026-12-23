@@ -42,6 +42,10 @@
             <td>A visual comparison of campsite power pedestal conditions. Article in progress.</td>
           </tr>
           <tr>
+            <th scope="row"><a href="quick-reads.html#towing-with-a-smaller-truck">What If I Don't Have a Really Large Truck for Towing?</a></th>
+            <td>Choosing a trailer for your truck. Article coming soon.</td>
+          </tr>
+          <tr>
             <th scope="row"><a href="quick-reads.html#rv-theft-and-burglary">Is My RV at Risk of Being Stolen or Burglarized?</a></th>
             <td>RV theft and break-in prevention. Article coming soon.</td>
           </tr>

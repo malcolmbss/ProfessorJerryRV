@@ -1227,5 +1227,46 @@
     ],
     "category": "RV Features",
     "recentlyAdded": true
+  },
+  {
+    "id": "ultralite",
+    "name": "UltraLite",
+    "descriptor": "Ultra Lite • Ultra-light travel trailer",
+    "definition": "When you see UltraLite on the side of a trailer, the manufacturer is telling you it was designed to save weight. Forest River’s Rockwood Ultra Lite is one example. In that line, Forest River uses aluminum framing in the walls, roof and floor. Aluminum framing and laminated panels can save weight compared with traditional wood-framed construction. Size, slide-outs and other features also affect what the trailer weighs.\n\nIf you’re shopping for one, ask to see the weight label on the actual trailer. Remember to account for the water, food and gear you’ll take along.",
+    "images": [],
+    "category": "RV Types",
+    "recentlyAdded": true
+  },
+  {
+    "id": "minilite",
+    "name": "MiniLite",
+    "descriptor": "Mini Lite • Rockwood Mini Lite",
+    "definition": "If you see Mini Lite on a Rockwood travel trailer, you’re looking at one of Forest River’s compact trailer lines. Jayco uses a similar name, Jay Feather Micro.\n\nRockwood uses aluminum framing in the Mini Lite’s walls, roof and floor. You’ll still find wood in the plywood floor laid over that framing.\n\nIs a Mini Lite smaller than a Micro Lite? Check the length and weight of the specific floor plans. Mini and Micro are model names with no standard size or weight limits.",
+    "images": [],
+    "category": "RV Types",
+    "recentlyAdded": true
+  },
+  {
+    "id": "microlite",
+    "name": "MicroLite",
+    "descriptor": "Micro Lite • Compact travel trailer",
+    "definition": "MicroLite is a name you may see on a line of compact travel trailers, such as Forest River’s Flagstaff Micro Lite. In the Flagstaff Micro Lite, aluminum takes the place of wood studs in the walls. That can help keep the weight down. A compact floor plan can still include a kitchen, a full bathroom and a slide-out.\n\nDoes MicroLite mean it weighs less than an UltraLite? You can’t tell from the names. Compare the length and weight ratings of the two floor plans you’re considering.",
+    "images": [],
+    "category": "RV Types",
+    "recentlyAdded": true
+  },
+  {
+    "id": "slide-cover",
+    "name": "Slide Cover",
+    "descriptor": "a.k.a. Slide Topper or Slide-Out Awning",
+    "definition": "A slide cover is a small awning that unrolls over the roof of your slide-out as you extend it. When you bring the slide back in, the fabric rolls up automatically.\n\nIf you’ve ever camped under a pine tree, you’ll appreciate how a slide cover helps keep needles, leaves and twigs off the slide roof. That means less debris to get caught in the seals when you bring the slide in.",
+    "images": [
+      {
+        "src": "assets/images/slide-cover.png",
+        "alt": "Gray fabric slide topper stretched from the RV wall to a roller along the outer edge of an extended slide-out."
+      }
+    ],
+    "category": "RV Features",
+    "recentlyAdded": true
   }
 ]
