@@ -105,6 +105,7 @@
       <% } if (previous!=null) out.print("</section>"); %>
     </div>
     <% if (detail) { %>
+      <%@ include file="/WEB-INF/shared/topic-signup.jspf" %>
       <nav class="quick-reads-index" aria-label="Related terms">
         <h2>More in <%= escape(term.getString("category")) %></h2>
         <ul>

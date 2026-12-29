@@ -1,0 +1,14 @@
+  <% if (request.getAttribute("weeklyEntries") instanceof Integer weekly &&
+         request.getAttribute("grandEntries") instanceof Integer grand) { %>
+    <dl class="drawing-counts" aria-label="Your entries">
+      <div><dt>This week&#8217;s drawing</dt>
+        <dd><%= weekly %> <%= weekly == 1 ? "entry" : "entries" %></dd>
+        <dd class="drawing-date"><%= request.getAttribute("weeklyDrawing") %></dd>
+      </div>
+      <div><dt>Grand prize drawing</dt>
+        <dd><%= grand %> <%= grand == 1 ? "entry" : "entries" %></dd>
+        <dd class="drawing-date"><%= request.getAttribute("grandDrawing") %></dd>
+      </div>
+    </dl>
+    <small>Weekly entries run Monday through Sunday. Grand prize entries reset each calendar quarter. All times Central.</small>
+  <% } %>

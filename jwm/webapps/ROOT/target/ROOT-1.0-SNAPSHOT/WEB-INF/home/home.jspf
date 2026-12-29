@@ -7,11 +7,17 @@
         <h1>Understand your RV.<br>Travel with confidence.</h1>
         <p class="hero-copy">Patient, practical help for RV owners&#x2014;whether you are buying, learning,
           troubleshooting, or preparing for the next trip.</p>
+        <div class="learn-promo">
+        <a href="/giveaway.html"><strong>Learn &amp; Win</strong> &middot; Weekly RV accessories and a custom RV miniature each quarter &rarr;</a>
+        <% if (request.getAttribute("dailyTopic") instanceof rv.DailyTopics.Topic feature) { %>
+        <a class="daily-feature" href="<%= rv.Glossary.escape(feature.href()) %>">
+          <strong>Topic of the Day</strong> <span><%= rv.Glossary.escape(feature.title()) %> &rarr;</span>
+        </a>
+        <% } %>
+        </div>
         <div class="button-row">
           <a class="button" href="#contact">Schedule a conversation</a>
           <a class="button button-gold" href="#services">Explore services</a>
-          <% if (GRAND_OPENING_ENABLED) { %><button class="button button-gold" type="button" aria-haspopup="dialog"
-            aria-controls="grand-opening-popup" data-sale-open>Grand Opening Sale Info</button><% } %>
           <a class="button button-gold" href="veterans-first-responders.html">Veterans/First Responders Discount</a>
           <button class="button button-gold" type="button" aria-haspopup="dialog"
             aria-controls="college-intro-popup" data-college-open>Explore RV Confidence College</button>

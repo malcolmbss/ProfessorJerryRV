@@ -7,6 +7,9 @@
   <div class="partner-body">
     <p class="tag">Camping and RV Gear</p>
     <h2>5-Gallon Bucket Seat with 360&deg; Swivel</h2>
+    <% if (request.getAttribute("signupTopic") instanceof rv.DailyTopics.Topic chosen && "bucket-seat".equals(chosen.pick())) { %>
+      <%@ include file="/WEB-INF/shared/topic-signup.jspf" %>
+    <% } %>
     <p>This snap-on seat turns a standard five-gallon bucket into a padded stool. It has a
       3-inch foam cushion, a waterproof cover, and a quiet 360-degree swivel so you can turn
       without moving the bucket.</p>

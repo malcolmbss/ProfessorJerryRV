@@ -10,10 +10,16 @@
         <a href="index.html#services">Services</a>
         <a href="index.html#partners">Products &amp; Partners</a>
         <a href="index.html#contact">Contact</a>
+        <a href="/giveaway.html">Learn &amp; Win</a>
+        <a href="/giveaway-winners.html">Giveaway winners</a>
+        <% if (Boolean.TRUE.equals(request.getAttribute("showAdministration"))) { %>
+          <a href="/admin/giveaway.html">Administration</a>
+        <% } %>
       </div>
       <div>
         <strong>Policies</strong>
         <a href="privacy.html">Privacy policy</a>
+        <a href="/giveaway-rules.html">Giveaway rules</a>
         <a href="termsandconditions.html">Terms and Conditions</a>
         <a href="code-of-ethics.html">Code of ethics</a>
         <a href="advertising.html">Advertising disclosure</a>

@@ -5,6 +5,9 @@
   <div class="partner-body">
     <p class="tag">Truck and Tow Vehicle Gear</p>
     <h2>TraXion Tailgate Ladder XL</h2>
+    <% if (request.getAttribute("signupTopic") instanceof rv.DailyTopics.Topic chosen && "tailgate-ladder".equals(chosen.pick())) { %>
+      <%@ include file="/WEB-INF/shared/topic-signup.jspf" %>
+    <% } %>
     <p>A fold-away ladder for getting into a pickup bed. The XL model has a pivoting frame designed to adjust to
       uneven ground.</p>
 

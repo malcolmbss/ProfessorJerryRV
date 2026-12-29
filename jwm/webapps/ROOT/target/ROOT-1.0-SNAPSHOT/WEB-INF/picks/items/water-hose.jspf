@@ -6,6 +6,9 @@
           <div class="partner-body">
             <p class="tag">Water and Plumbing</p>
             <h2>Camco EvoFlex2 25-ft RV Drinking Water Hose</h2>
+    <% if (request.getAttribute("signupTopic") instanceof rv.DailyTopics.Topic chosen && "water-hose".equals(chosen.pick())) { %>
+      <%@ include file="/WEB-INF/shared/topic-signup.jspf" %>
+    <% } %>
             <p>A 25-foot hose designed for connecting an RV to a drinking water hookup.</p>
 
             <aside aria-labelledby="water-hose-take" class="pick-assessment">

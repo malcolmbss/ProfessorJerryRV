@@ -11,10 +11,13 @@
     <script type="application/ld+json"><%= request.getAttribute("schemaJson") %></script>
   <% } %>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <% if (request.getAttribute("dailyTopic") != null) { %>
+    <link rel="stylesheet" href="/assets/css/daily-topic.css?v=5">
+  <% } %>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=service-headings-1">
+  <link rel="stylesheet" href="assets/css/styles.css?v=learn-win-1">
   <link rel="icon" type="image/png" href="/favicon.png">

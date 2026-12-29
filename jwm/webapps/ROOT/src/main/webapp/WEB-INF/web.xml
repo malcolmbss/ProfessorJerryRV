@@ -14,6 +14,16 @@
     <url-pattern>/*</url-pattern>
   </filter-mapping>
   <servlet>
+    <servlet-name>learn-win</servlet-name>
+    <jsp-file>/WEB-INF/pages/learn-win.jsp</jsp-file>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>learn-win</servlet-name>
+    <url-pattern>/giveaway.html</url-pattern>
+    <url-pattern>/giveaway-rules.html</url-pattern>
+    <url-pattern>/giveaway-winners.html</url-pattern>
+  </servlet-mapping>
+  <servlet>
     <servlet-name>index</servlet-name>
     <jsp-file>/index.jsp</jsp-file>
   </servlet>

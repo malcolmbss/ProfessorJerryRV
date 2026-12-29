@@ -6,6 +6,9 @@
             <p class="tag">Towing Safety</p>
             <h2>Trailer Breakaway Cable,Car Accessories Heavy Duty Stainless Steel Spring Towing Coiled Wire,Travel
               Trailer Accessories,Suitable for Trailers,RVs,Mobile Homes,Emergency,Camper (4FT-1PCS)</h2>
+    <% if (request.getAttribute("signupTopic") instanceof rv.DailyTopics.Topic chosen && "breakaway-cable".equals(chosen.pick())) { %>
+      <%@ include file="/WEB-INF/shared/topic-signup.jspf" %>
+    <% } %>
             <aside aria-labelledby="breakaway-cable-take" class="pick-assessment">
               <h3 id="breakaway-cable-take">Jerry&#x2019;s take</h3>
 

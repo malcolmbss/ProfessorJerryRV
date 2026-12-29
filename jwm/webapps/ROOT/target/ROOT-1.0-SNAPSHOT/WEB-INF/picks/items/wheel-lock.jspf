@@ -6,6 +6,9 @@
             <p class="tag">Security</p>
             <h2>2 Pcs Wheel Lock for Cars, Heavy Duty Trailer Wheel Lock Universal Security Anti Theft Tire Clamp for
               Vehicles Boot Camper SUV ATV Boat Motorcycle Deterrent</h2>
+    <% if (request.getAttribute("signupTopic") instanceof rv.DailyTopics.Topic chosen && "wheel-lock".equals(chosen.pick())) { %>
+      <%@ include file="/WEB-INF/shared/topic-signup.jspf" %>
+    <% } %>
             <p>
 
             </p>

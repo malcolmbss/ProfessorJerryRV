@@ -1,0 +1,33 @@
+.hero .daily-feature {
+  display: flex; flex-wrap: wrap; gap: .3rem .9rem; width: fit-content;
+  margin: 1rem 0; padding: .8rem 1rem; border-left: .3rem solid #f5bb44;
+  border-radius: .3rem; color: white; background: #0b203b; text-decoration: none;
+}
+.daily-feature strong { color: #ffcd67; }
+.hero .learn-promo { margin: 1rem 0; color: white; font-weight: 600; }
+.hero .learn-promo > a:first-child { text-underline-offset: .2em; }
+.hero .learn-promo > a:first-child strong { color: #ffcd67; }
+.hero .learn-promo .daily-feature { margin-top: .5rem; }
+.hero:has(.learn-promo) { padding-top: 9rem; }
+.daily-signup nav { margin-top: .7rem; font-size: .9rem; }
+.daily-feature span { text-decoration: underline; text-underline-offset: .2em; }
+.daily-signup {
+  box-sizing: border-box; width: 100%; margin: 1rem 0; padding: 1rem;
+  background: #fff6df; color: #0b203b; border-left: .3rem solid #e7a424;
+  border-radius: .5rem; overflow-wrap: anywhere;
+}
+.daily-signup fieldset { border: 0; padding: 0; margin: .6rem 0; min-width: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.daily-signup input { padding: .6rem; min-width: 0; max-width: 100%; }
+.pick-card:target { scroll-margin-top: 7rem; }
+.daily-signup { scroll-margin-top: 7rem; }
+.daily-signup .drawing-counts {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .6rem; margin: .85rem 0; max-width: 35rem;
+}
+.daily-signup .drawing-counts div { background: white; border: 1px solid #e5d5ac; border-radius: .4rem; padding: .6rem .85rem; }
+.daily-signup .drawing-counts dt { font-size: .9rem; font-weight: 500; }
+.daily-signup .drawing-counts dd { margin: 0; font-size: 1.25rem; font-weight: 700; }
+.daily-signup .drawing-counts .drawing-date { margin-top: .25rem; font-size: .9rem; font-weight: 400; }
+.daily-signup [role="status"] { margin-top: .7rem; color: #123959; }
+.daily-signup .button { white-space: normal; }
+.daily-signup input { box-sizing: border-box; font: inherit; width: 16rem; border: 1px solid #69798a; border-radius: .35rem; }

@@ -1,3 +1,16 @@
+rv\DrawingPortal.class
+rv\Giveaway.class
+rv\Giveaway$Drawings.class
+rv\Giveaway$Challenge.class
 rv\Glossary.class
+rv\DailyTopics$Topic.class
+rv\PrizeMail.class
+rv\DrawingStore.class
+rv\DrawingPortal$Login.class
+rv\Giveaway$Result.class
+rv\DailyTopics.class
+rv\IdManager.class
+rv\IdManager$Account.class
+rv\IdManager$EntryStatus.class
 rv\QuickRead.class
 rv\SearchFilter.class

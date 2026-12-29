@@ -6,6 +6,13 @@ Save every new or edited Facebook image in `S:\Repositories\ProfessorJerryRV\Fac
 
 After each completed web update, run `mvn clean install` from `jwm/` using the default staging profile. This syncs images and deploys the WAR to staging. Check both the Maven result and the Tomcat deployment response and report any failure or unverified deployment. Do not select production unless explicitly requested.
 
+# PostgreSQL and Flyway
+
+- Keep one ordered migration history in `jwm/db/migrations/VNNN__description.sql` for both `pjrv_staging` and `pjrv_prod`. Include schema, grants and shared reference data in Git. Never edit applied migrations. Add a forward correction. Keep test fixtures, customer records, entries, secrets and environment settings out of migrations.
+- Handle migration authoring, staging tests and release reconciliation for the user. From the repository root run `wsl.exe -d Ubuntu -- bash jwm/db/staging.sh` for status. Append `migrate` to apply pending staging changes and validate. Review pending SQL first. Maven install does not migrate. Never run Flyway clean, automatic baseline or blind repair.
+- Use dedicated migration owners and restricted runtime accounts. Keep credentials on the host outside Git, Maven and WAR files. Never use James credentials for application access or Flyway.
+- For an explicitly authorized production release, verify the exact staged revision, target database, recent restorable backup, migration history, pending SQL and rollback plan before applying the same migrations with production-only credentials. Stop on drift or failed checks. Validate, verify reference data and smoke-test the app. Report versions and failures. Keep schema changes compatible with the previous WAR until cutover. Never copy staging data into production.
+
 # Search visibility
 
 - Give each public page a specific title, a useful unique meta description, one descriptive H1 and logical subheadings. Use readers’ words naturally. Avoid keyword stuffing and meta keywords.

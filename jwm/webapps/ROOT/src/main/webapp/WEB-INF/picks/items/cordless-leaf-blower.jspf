@@ -8,6 +8,9 @@
   <div class="partner-body">
     <p class="tag">Camping and RV Gear</p>
     <h2>2027 Upgraded Cordless Leaf Blower</h2>
+    <% if (request.getAttribute("signupTopic") instanceof rv.DailyTopics.Topic chosen && "cordless-leaf-blower".equals(chosen.pick())) { %>
+      <%@ include file="/WEB-INF/shared/topic-signup.jspf" %>
+    <% } %>
     <p>This lightweight handheld blower comes with two 5.0 Ah batteries and a fast charger.
       Use it to clear dry leaves and loose debris from a patio, truck bed, or campsite.</p>
     <aside aria-labelledby="cordless-leaf-blower-take" class="pick-assessment">

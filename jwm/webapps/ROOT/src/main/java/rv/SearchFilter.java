@@ -12,6 +12,8 @@ public final class SearchFilter extends HttpFilter {
     private static final String BRAND = "Professor Jerry RV";
     private static final String LABEL = "RV Glossary";
     private Glossary glossary;
+    private DailyTopics topics;
+    private Giveaway giveaway;
     private boolean production;
     private String sitemap;
     private final Map<String,String> routes = new TreeMap<>();
@@ -19,7 +21,16 @@ public final class SearchFilter extends HttpFilter {
     @Override public void init() {
         var context = getServletContext();
         production = SITE.equals(context.getInitParameter("deploymentOrigin"));
+        if ("https://staging.professorjerryrv.com".equals(context.getInitParameter("deploymentOrigin"))) {
+            try { giveaway = new Giveaway(); }
+            catch (Exception e) { context.log("Staging signup unavailable: " + e.getClass().getSimpleName()); }
+        }
         glossary = new Glossary(context);
+        try {
+            topics = new DailyTopics(context.getResourceAsStream("/WEB-INF/daily-topics.tsv"));
+        } catch (Exception e) {
+            context.log("Daily topics unavailable", e);
+        }
         routes.put("/", "Home");
         context.getServletRegistrations().values().forEach(reg -> {
             for (String path : reg.getMappings()) {
@@ -29,6 +40,9 @@ public final class SearchFilter extends HttpFilter {
                     + label.substring(1)).replace("Rv ", "RV ").replace("Termsandconditions","Terms and conditions"));
             }
         });
+        routes.put("/giveaway.html","Learn & Win");
+        routes.put("/giveaway-rules.html","Learn & Win Rules");
+        routes.put("/giveaway-winners.html","Learn & Win Winners");
         var xml = new StringBuilder("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n");
         routes.keySet().forEach(path -> entry(xml, path));
         QuickRead.visible(false).stream().forEach(a -> entry(xml, a.path()));
@@ -55,6 +69,11 @@ public final class SearchFilter extends HttpFilter {
         String path = req.getRequestURI();
         boolean staging = !production || req.getServerName().equalsIgnoreCase("staging.professorjerryrv.com");
         if (staging) res.setHeader("X-Robots-Tag","noindex");
+        if (path.equals(DrawingPortal.ADMIN) || path.equals(DrawingPortal.CLAIM)) {
+            if (giveaway == null || !staging) { res.sendError(404); return; }
+            giveaway.portal.handle(req,res,topics);
+            return;
+        }
         if (path.equals("/robots.txt") || path.equals("/sitemap.xml")) {
             boolean robots = path.endsWith(".txt");
             res.setContentType(robots ? "text/plain;charset=UTF-8" : "application/xml;charset=UTF-8");
@@ -63,6 +82,24 @@ public final class SearchFilter extends HttpFilter {
             return;
         }
         if (path.equals("/index.html") || path.equals("/index.jsp")) path = "/";
+        if (giveaway != null && "GET".equals(req.getMethod())
+                && (routes.containsKey(path) || path.startsWith("/quick-reads/") || path.startsWith("/glossary/")))
+            giveaway.visit(req,res);
+        if (giveaway != null && (path.equals("/giveaway.html") || path.equals("/giveaway-winners.html"))) {
+            res.setHeader("Cache-Control","private, no-store");
+            giveaway.results(req,path.equals("/giveaway-winners.html"));
+        }
+        if (topics != null && (path.equals("/") || path.equals("/giveaway.html") || path.equals("/rv-picks.html")
+                || path.startsWith("/glossary/") || path.startsWith("/quick-reads/"))) {
+            if (!res.containsHeader("Cache-Control")) res.setHeader("Cache-Control", "no-cache");
+            var current = topics.today(java.time.LocalDate.now(DailyTopics.CENTRAL));
+            if (current == null && staging) current = topics.today(DailyTopics.START);
+            if (current != null) {
+                req.setAttribute("dailyTopic", current);
+                var selected = topics.select(current, path, req.getParameter("topic"));
+                if (selected != null && giveaway != null && giveaway.handle(req,res,selected)) return;
+            }
+        }
         String label = routes.get(path);
         var graph = Json.createArrayBuilder();
         req.setAttribute("showPreviews", !production);
@@ -128,5 +165,9 @@ public final class SearchFilter extends HttpFilter {
             req.setAttribute("noindex",staging || az || (article != null && !article.published()));
         }
         chain.doFilter(req,res);
+    }
+
+    @Override public void destroy() {
+        if (giveaway != null) giveaway.close();
     }
 }

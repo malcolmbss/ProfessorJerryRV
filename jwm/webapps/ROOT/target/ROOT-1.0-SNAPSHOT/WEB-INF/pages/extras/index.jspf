@@ -31,15 +31,6 @@
     })();
   </script>
 
-  <% if (GRAND_OPENING_ENABLED) { %><dialog class="grand-opening-popup" id="grand-opening-popup" aria-label="Professor Jerry RV Grand Opening Sale">
-    <img class="grand-opening-popup__image" src="/assets/images/grandopeningsale.png"
-      alt="Professor Jerry RV Grand Opening Sale. <%= GRAND_OPENING_PERCENT %>% off most services through <%= GRAND_OPENING_END %>. See individual services for details."
-      width="1536" height="1024">
-    <div class="grand-opening-popup__actions">
-      <a class="button button-small" href="/index.html#services">View services and sale prices</a>
-      <button class="button button-small button-secondary" type="button" data-sale-dismiss autofocus>Dismiss</button>
-    </div>
-  </dialog><% } %>
   <dialog class="college-intro-popup" id="college-intro-popup" aria-labelledby="college-intro-title"
     aria-describedby="college-intro-description">
     <p class="college-intro-popup__introducing" id="college-intro-title">Introducing....</p>
@@ -58,4 +49,4 @@
       </form>
     </div>
   </dialog>
-  <script src="assets/js/grand-opening.js?v=college-intro-5" defer></script>
+  <script src="assets/js/college-intro.js?v=college-intro-5" defer></script>

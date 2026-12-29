@@ -89,6 +89,7 @@
           <img src="/assets/images/rv-antifreeze.png" alt="RV antifreeze for winterizing the plumbing" style="max-width:100%; height:auto">
         <% } %>
       <% } %>
+      <%@ include file="/WEB-INF/shared/topic-signup.jspf" %>
     </article>
     <nav class="quick-reads-index read-links" aria-label="Further reading">
       <h2>Related RV terms</h2>

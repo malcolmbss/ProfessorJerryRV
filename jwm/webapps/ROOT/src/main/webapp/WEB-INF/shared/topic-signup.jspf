@@ -1,0 +1,54 @@
+<% if (request.getAttribute("signupTopic") instanceof rv.DailyTopics.Topic featuredTopic) {
+     String signupAction = (String)request.getAttribute("signupAction"); %>
+<aside class="daily-signup" id="daily-signup" aria-label="Giveaway signup" data-topic="<%= featuredTopic.token() %>">
+  <strong>Professor Jerry&#8217;s Learn &amp; Win</strong><br>
+  Featured topic &middot; <%= rv.Glossary.escape(featuredTopic.title()) %>
+  <div>Weekly RV accessories &middot; Grand prize: a custom miniature of your RV.</div>
+  <small>Staging test only. No prizes awarded. One entry per email per day, resetting at midnight Central.</small>
+  <% if (request.getAttribute("signupNotice") instanceof String notice) { %>
+    <div role="status"><strong><%= rv.Glossary.escape(notice) %></strong></div>
+  <% } %>
+  <%@ include file="/WEB-INF/shared/entry-counts.jspf" %>
+  <form action="<%= featuredTopic.href().split("#")[0] %>#daily-signup" method="post">
+    <input type="hidden" name="csrf" value="<%= request.getAttribute("signupCsrf") %>">
+    <fieldset>
+    <% if ("verify".equals(signupAction) || Boolean.TRUE.equals(request.getAttribute("needsAgreement"))) { %>
+      <label style="flex-basis:100%"><input type="checkbox" name="agree" value="yes" required style="width:auto">
+        I agree to the <a href="/giveaway-rules.html" target="_blank" rel="noopener">Learn &amp; Win rules</a> for this test.</label>
+    <% } %>
+    <% if ("send".equals(signupAction)) { %>
+      <input type="email" name="email" autocomplete="email" required maxlength="254" placeholder="Email address" aria-label="Email address">
+      <button name="action" value="send" class="button button-dark">Email me a code</button>
+    <% } else { %>
+      <% if ("verify".equals(signupAction)) { %>
+        <label style="flex-basis:100%"><input type="checkbox" name="remember" value="yes" checked style="width:auto">
+          Remember me on this device for 90 days after each visit</label>
+        <input name="code" inputmode="numeric" autocomplete="one-time-code" required pattern="[0-9]{6}" maxlength="6"
+          aria-label="Six-digit verification code" placeholder="6-digit code">
+        <button name="action" value="verify" class="button button-dark">Verify and enter</button>
+        <button name="action" value="reset" formnovalidate class="button button-dark">Use another email</button>
+      <% } else { %>
+        <% if ("admin".equals(signupAction)) { %>
+          <a href="/admin/giveaway.html">Manage drawings</a> Administrators cannot enter.
+        <% } else if (Boolean.TRUE.equals(request.getAttribute("canEnter"))) { %>
+          <button name="action" value="enter" class="button button-dark">Enter for today</button>
+        <% } else if (Boolean.FALSE.equals(request.getAttribute("canEnter"))) { %>
+          <strong role="status" style="flex-basis:100%">You&#8217;re already entered for today. Come back tomorrow!</strong>
+        <% } else { %>
+          <span role="status">We couldn&#8217;t check your entry. Please refresh in a minute.</span>
+        <% } %>
+        <div style="display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;max-width:100%">
+          <span>Signed in as <strong><%= rv.Glossary.escape((String)request.getAttribute("signupEmail")) %></strong></span>
+          <button name="action" value="reset" formnovalidate class="button button-dark">Sign out</button>
+        </div>
+      <% } %>
+    <% } %>
+    </fieldset>
+  </form>
+  <% if ("verify".equals(signupAction)) { %>
+    <small>Codes expire in 10 minutes. Use this browser to finish signing up.</small>
+  <% } %>
+  <nav aria-label="Learn and Win"><a href="/giveaway.html">How it works</a> &middot;
+    <a href="/giveaway-rules.html">Official rules</a> &middot; <a href="/giveaway-winners.html">Previous winners</a></nav>
+</aside>
+<% } %>

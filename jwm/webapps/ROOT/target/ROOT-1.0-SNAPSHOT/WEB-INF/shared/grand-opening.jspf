@@ -1,5 +1,5 @@
 <%!
-    private static final boolean GRAND_OPENING_ENABLED = true;
+    private static final boolean GRAND_OPENING_ENABLED = false;
     private static final int GRAND_OPENING_PERCENT = GRAND_OPENING_ENABLED ? 20 : 0;
     private static final String GRAND_OPENING_END = "December 31, 2026";
 %>

@@ -97,8 +97,17 @@
     "keywords": ["price", "cost"]
   },
   {
-    "label": "Grand Opening Sale 20% Discount Through December 31, 2026",
-    "href": "services.html#grand-opening-sale"
+    "label": "Learn & Win RV Accessory Giveaway",
+    "href": "giveaway.html",
+    "keywords": ["sweepstakes", "topic of the day", "prizes", "miniature"]
+  },
+  {
+    "label": "Learn & Win Rules",
+    "href": "giveaway-rules.html"
+  },
+  {
+    "label": "Learn & Win Winners",
+    "href": "giveaway-winners.html"
   },
   {
     "label": "Home",
