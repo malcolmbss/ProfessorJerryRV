@@ -1,9 +1,4 @@
 <%@ page pageEncoding="UTF-8" %>
-  <article class="quick-read-card" id="dangerous-rv-pedestal" aria-labelledby="pedestal-heading">
-    <img class="quick-reads-college-logo" src="assets/images/rv-confidence-college-logo.png" width="1136" height="344"
-      alt="RV Confidence College">
-    <p class="eyebrow">RV Electrical</p>
-    <h2 id="pedestal-heading">Is This the Most Dangerous Pedestal You Could Plug Into?</h2>
     <img class="quick-read-pedestal-image" src="assets/images/03-all-outlets-burned.png" width="1536" height="1024"
       alt="Open RV pedestal panel with all three outlets badly burned" loading="lazy">
     <p>The answer is "<b>No</b>." This isn't the most dangerous pedestal you could plug into. Neither are these:</p>
@@ -161,4 +156,3 @@
     </p>
     <p><strong>Would you like to understand your RV's electrical system better?</strong></p>
     <a class="button button-dark" href="services.html#walkthrough">Schedule a personalized RV walkthrough</a>
-  </article>

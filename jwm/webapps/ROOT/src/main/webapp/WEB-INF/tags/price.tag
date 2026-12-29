@@ -16,4 +16,8 @@
     String regularAmount = pricePrefix + "$" + dollars.format(regularPrice) + priceSuffix;
     String saleAmount = pricePrefix + "$" + dollars.format(regularPrice * (100L - discountPercent) / 100) + priceSuffix;
 %>
+<% if (discountPercent == 0) { %>
+<strong class="<%= walkthroughPrice ? "rv-price-card__current" : "service-price-current" %>"><%= regularAmount %></strong>
+<% } else { %>
 <% if (!walkthroughPrice) { %><span class="service-price-pair"><% } %><s class="<%= walkthroughPrice ? "rv-price-card__regular" : "service-price-regular" %>"><span class="sr-only">Regular price </span><%= regularAmount %></s><% if (note != null) { %> <%= note %><br><% } %><span class="rv-sale-price"><strong class="<%= walkthroughPrice ? "rv-price-card__current" : "service-price-current" %>"><span class="sr-only">Sale price </span><%= saleAmount %></strong><span class="grand-opening-mini">Grand<br>Opening</span></span><% if (!walkthroughPrice) { %></span><% } %>
+<% } %>

@@ -1,0 +1,21 @@
+<%@ page pageEncoding="UTF-8" %>
+    <img src="<%= article.imagePath() %>" alt="<%= escape(article.alt()) %>"
+         width="1536" height="1024" style="display:block; width:100%; height:auto; margin-bottom:1.5rem; border-radius:.5rem">
+    <p>Well, maybe jail is a bit harsh. If you just swapped the empty propane cylinder on the tongue of your travel trailer for a full one, I wouldn’t lose any sleep over it.</p>
+    <p>But while you’re standing there, take a look at the regulator between those two cylinders. Suppose it needs replacing, too. You’ve already got the cover off. Can you go ahead and replace it?</p>
+    <p><strong>That’s the question I’d ask before I picked up a wrench.</strong></p>
+
+    <h2>What counts as “opening up” the propane system?</h2>
+    <p>The fellow behind bars is hanging on to what most of us call a propane tank. Technically, it’s a portable <a href="/glossary/dot-propane-cylinder.html">DOT cylinder</a>. It’s designed to come off the trailer for a refill or exchange. Likewise, if your RV came with an outside propane quick-connect for a compatible grill, the manufacturer put it there for you to use.</p>
+    <p>Now think about what you’d have to disconnect to replace that regulator. You’d be opening up the gas line that feeds your RV. A leak in a pressurized propane system can cause a fire or an explosion.</p>
+    <p>Replacing a permanently mounted <a href="/glossary/asme-propane-tank.html">ASME tank</a> like the one you’ll find on many motorhomes is another job I’d leave to a qualified propane technician. And you don’t have to go outside to run into licensing questions. Even a repair to a burner on your RV’s cooktop may fall under state rules for gas appliances.</p>
+
+    <h2>What if it’s my own RV?</h2>
+    <p>Good question. Now suppose your camping buddy walks over and says, “Hey, while you’ve got your tools out, would you do mine, too?”</p>
+    <p>That little word <em>mine</em> can make a difference. If a state makes an exception for work on your own rig, don’t assume it covers your buddy’s rig, too. And if you hire a mobile RV tech, ask whether they’re authorized to do propane work in that state.</p>
+    <p>So where did I get the idea about jail? In Florida, <a href="https://www.flsenate.gov/Laws/Statutes/2026/527.02">state law</a> makes it a third-degree felony to intentionally or willfully perform certain <a href="https://www.flsenate.gov/Laws/Statutes/2026/527.01">regulated propane activities</a> without the required license. Florida even has a <a href="https://www.flsenate.gov/Laws/Statutes/2026/527.0201">qualification exam specifically for RV propane service and repair</a>.</p>
+
+    <h2>Which state should I check?</h2>
+    <p>Start with the state where you’re parked. The license plate on the back of your trailer tells me where you registered it. It doesn’t tell me who can work on your propane system at this campground.</p>
+    <p>I’d search for the state’s name and “LP gas licensing,” then call the state agency that handles it. Be specific. “I own this travel trailer, and I want to replace the propane regulator myself. Do I need a license to do that here?”</p>
+    <p>And if your buddy is still standing there, ask that second question, too. “Can I replace the regulator on his trailer without a license?”</p>

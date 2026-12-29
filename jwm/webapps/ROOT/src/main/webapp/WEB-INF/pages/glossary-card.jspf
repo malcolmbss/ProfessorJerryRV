@@ -1,0 +1,24 @@
+<article class="quick-read-card" id="<%= item.getString("id") %>" tabindex="-1">
+  <% if (!detail) { String tag = az ? "h2" : "h3"; %>
+    <<%= tag %>><a href="<%= url(item) %>"><%= escape(item.getString("name")) %></a>
+      <% if (item.getBoolean("recentlyAdded",false)) { %><span class="new-term">Recently Added</span><% } %>
+    </<%= tag %>>
+  <% } %>
+  <% if (item.containsKey("descriptor")) { %><p class="descriptor"><%= escape(item.getString("descriptor")) %></p><% } %>
+  <% if (!item.getJsonArray("images").isEmpty()) { %>
+    <div class="term-images">
+      <% for (JsonObject image : item.getJsonArray("images").getValuesAs(JsonObject.class)) { %>
+        <img loading="lazy" src="<%= escape(image.getString("src")) %>" alt="<%= escape(image.getString("alt","")) %>">
+      <% } %>
+    </div>
+  <% } %>
+  <p><%= escape(item.getString("definition")) %><% if (item.containsKey("quickRead")) {
+      JsonObject read = item.getJsonObject("quickRead"); %> Read my article, <a href="/quick-reads/<%= escape(read.getString("id")) %>.html"><%= escape(read.getString("title")) %></a><% } %></p>
+  <% if (item.containsKey("services")) { %>
+    <p><%= escape(item.getString("serviceIntro","See my services and pricing for")) %> <%
+      int position = 0;
+      for (JsonObject service : item.getJsonArray("services").getValuesAs(JsonObject.class)) {
+        if (position++ > 0) out.print(" and ");
+      %><a href="/services.html#<%= escape(service.getString("id")) %>"><%= escape(service.getString("label")) %></a><% } %>.</p>
+  <% } %>
+</article>

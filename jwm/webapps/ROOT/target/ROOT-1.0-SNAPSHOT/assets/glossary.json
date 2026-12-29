@@ -1,5 +1,14 @@
 [
   {
+    "id": "air-conditioner-soft-start",
+    "name": "Air Conditioner Soft Start",
+    "descriptor": "a.k.a. A/C soft starter",
+    "definition": "A device that reduces the brief surge of current your RV’s air conditioner draws when the compressor kicks on. If your generator can run the air conditioner but struggles to start it, a soft start may help. The generator still needs enough power to run the air conditioner and anything else you have turned on.",
+    "images": [],
+    "category": "Electrical and Batteries",
+    "recentlyAdded": true
+  },
+  {
     "id": "motorhome",
     "name": "Motorhome",
     "descriptor": "a.k.a. Motor coach",
@@ -515,6 +524,15 @@
     "recentlyAdded": false
   },
   {
+    "id": "marker-lights",
+    "name": "Marker Lights",
+    "descriptor": "a.k.a. Side marker lamps",
+    "definition": "The small lights along the sides of your RV that help other drivers see how long it is at night. Look for amber lights near the front and red lights near the rear. Longer rigs may also have amber lights midway down each side.",
+    "images": [],
+    "category": "Towing and Hitches",
+    "recentlyAdded": true
+  },
+  {
     "id": "safety-chains",
     "name": "Safety Chains",
     "descriptor": "A backup connection for a travel trailer",
@@ -683,7 +701,7 @@
     "id": "tpms",
     "name": "TPMS",
     "descriptor": "Tire Pressure Monitoring System",
-    "definition": "A system that warns you when a tire loses pressure. Many RV systems use sensors on the valve stems and a display near the driver. With sensors on the trailer, you can spot a slow leak in a tire you can’t see from the cab.",
+    "definition": "A TPMS monitors tire pressure and warns you when it drops too low. Many RV systems also monitor temperature. A separate high-temperature alarm can warn you that a tire may be overheating even when its pressure is still within the normal range.\n\nMany RV systems use sensors on the valve stems and a display near the driver. With sensors on the trailer, you can spot a slow leak or a rising temperature from the cab.",
     "images": [],
     "category": "RV Features",
     "recentlyAdded": false

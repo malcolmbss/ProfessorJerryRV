@@ -93,3 +93,5 @@
   aspect-ratio: auto;
   padding: .5rem;
 }
+#terms { scroll-margin-top: 9rem; }
+#glossary article :is(h2,h3) a { color: inherit; text-underline-offset: .18em; }

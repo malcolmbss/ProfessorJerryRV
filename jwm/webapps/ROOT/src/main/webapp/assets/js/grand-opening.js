@@ -3,7 +3,7 @@
   const openButton = document.querySelector("[data-sale-open]");
   const collegePopup = document.getElementById("college-intro-popup");
   const collegeOpenButton = document.querySelector("[data-college-open]");
-  if (!popup || !openButton) return;
+  const saleEnabled = Boolean(popup && openButton);
 
   const seenKey = "professor-jerry-grand-opening-2026-seen";
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -77,27 +77,29 @@
     closeTimer = setTimeout(dismissSale, 10000);
   }
 
-  popup.addEventListener("cancel", event => {
-    event.preventDefault();
-    dismissSale();
-  });
-  popup.addEventListener("close", () => {
-    clearTimeout(closeTimer);
-    motion?.cancel();
-    popup.querySelector(".sale-confetti")?.remove();
-    popup.classList.remove("is-closing");
-    closing = false;
-    previousFocus?.focus({ preventScroll: true });
-  });
-  popup.querySelector("[data-sale-dismiss]").addEventListener("click", dismissSale);
-  openButton.addEventListener("click", showSale);
+  let alreadySeen = !saleEnabled;
+  if (saleEnabled) {
+    popup.addEventListener("cancel", event => {
+      event.preventDefault();
+      dismissSale();
+    });
+    popup.addEventListener("close", () => {
+      clearTimeout(closeTimer);
+      motion?.cancel();
+      popup.querySelector(".sale-confetti")?.remove();
+      popup.classList.remove("is-closing");
+      closing = false;
+      previousFocus?.focus({ preventScroll: true });
+    });
+    popup.querySelector("[data-sale-dismiss]").addEventListener("click", dismissSale);
+    openButton.addEventListener("click", showSale);
 
-  let alreadySeen = false;
-  try { alreadySeen = localStorage.getItem(seenKey) === "true"; } catch {
-    // Without storage, show automatically once per page load.
-  }
-  if (!alreadySeen) {
-    openTimer = setTimeout(showSale, 7000);
+    try { alreadySeen = localStorage.getItem(seenKey) === "true"; } catch {
+      // Without storage, show automatically once per page load.
+    }
+    if (!alreadySeen) {
+      openTimer = setTimeout(showSale, 7000);
+    }
   }
 
   const collegeSeenKey = "professor-jerry-rv-confidence-college-intro-seen";
@@ -132,7 +134,7 @@
   });
 
   function showCollege() {
-    if (popup.open || collegePopup.open) return;
+    if (popup?.open || collegePopup.open) return;
     collegePopup.showModal();
     const entranceDuration = reducedMotion.matches ? 0 : 1100;
     collegeAutoClose = setTimeout(dismissCollege, entranceDuration + 15000);

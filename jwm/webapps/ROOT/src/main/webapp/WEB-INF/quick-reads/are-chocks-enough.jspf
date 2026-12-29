@@ -1,0 +1,29 @@
+<%@ page pageEncoding="UTF-8" %>
+    <img src="<%= article.imagePath() %>" alt="<%= escape(article.alt()) %>"
+         width="1536" height="1024" style="display:block; width:100%; height:auto; margin-bottom:1.5rem; border-radius:.5rem">
+    <p>The street next to my house slopes downhill. That’s where I park my travel trailer while I’m loading up for a trip and again when I’m unloading before I take it back to storage.</p>
+    <p>As long as the truck stays hitched, I don’t give that hill a whole lot of thought. I’ve got the truck in Park, the parking brake set and <a href="/glossary/wheel-chocks.html">chocks</a> snug against the trailer tires.</p>
+    <p>Then I remember something I need to pick up at the store.</p>
+    <p>It only takes a few minutes to unhitch the truck. But now I’ve got several thousand pounds of travel trailer sitting on free-turning wheels on a hill. And what’s keeping it there?</p>
+    <p>Those chocks.</p>
+    <p>My daughter used to call me a “belt and suspenders” guy. If my belt breaks, my suspenders will still keep my pants up.</p>
+    <p>Well, I could see the belt sitting right there on the pavement. Where were my suspenders?</p>
+    <p>I haven’t had a problem so far. But I happen to believe a little constructive paranoia is a good thing. I’d hate to be loading groceries into my kitchen and discover I was on my way to somebody else’s living room.</p>
+
+    <h2>Doesn’t the trailer have brakes?</h2>
+    <p>Sure does. Mine has electric brakes on every wheel. When I’m towing, the <a href="/glossary/brake-controller.html">brake controller</a> in the truck tells the trailer brakes when to apply and how hard. When I drive off in the truck, the controller goes to the store with me.</p>
+    <p>But there’s still a way to apply those brakes. If the trailer breaks loose on the highway, the <a href="/glossary/breakaway-cable.html">breakaway cable</a> pulls a pin out of a switch on the trailer tongue. That lets a battery on the trailer power the brakes.</p>
+    <p>Which got me to thinking. Could those brakes be my suspenders?</p>
+
+    <h2>What could I do with a $10 dog tie-out stake?</h2>
+    <p>I suppose I could chain the trailer to a light pole. I’m not sure how the folks who own the light pole would feel about that.</p>
+    <p>Instead, I bought one of those corkscrew stakes you twist into the ground to tie up a dog. It cost me less than $10. My idea was to use the stake in the grass next to the curb as an anchor for the breakaway cable.</p>
+    <p>The chocks were Plan A. As long as they did their job, the brakes wouldn’t have a thing to do. Plan B would come into play only if the chocks let go and the trailer started rolling. All I wanted that little stake to do was pull the pin. I’d leave the business of stopping several thousand pounds of trailer to the brakes.</p>
+    <p>Now let’s apply a little of that constructive paranoia to my $10 idea. <strong>How far would the trailer roll before the pin came out?</strong></p>
+    <p>That depends on which way the tongue moves, how much slack is in the cable and whether the stake stays put. Even if the pin comes out, the battery has to have enough charge and the brakes still have to stop a moving trailer. How much room have I got between my trailer and the car parked in front of it?</p>
+    <p>CURT, a towing equipment manufacturer, warns in its <a href="https://assets.curtmfg.com/masterlibrary/52041/installsheet/52041_INS.pdf">breakaway kit instructions</a> against using the system as a parking brake. Leaving the pin out keeps drawing power from the battery. My idea was to pull the pin only in an emergency. The part I can’t count on is whether that stake would pull it in time.</p>
+
+    <h2>So, are chocks enough on a hill?</h2>
+    <p>On my street, I wouldn’t leave the trailer there on chocks alone. If I need the truck, the safer choice is to move the trailer to firm, level ground and chock the wheels before I unhitch. Check your tow vehicle and trailer manuals for the parking and unhitching instructions for your rig.</p>
+    <p>Of course, there’s an even simpler solution to my particular problem. Make the trip to the store <em>before</em> I pick up the trailer.</p>
+    <p>Now, if I could just remember what I went to the store for.</p>

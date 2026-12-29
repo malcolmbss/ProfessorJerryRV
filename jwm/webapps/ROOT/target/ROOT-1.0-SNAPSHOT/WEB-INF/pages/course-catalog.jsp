@@ -1,8 +1,9 @@
+<%@ page import="rv.QuickRead,static rv.Glossary.escape" %>
 <%@ page pageEncoding="UTF-8" contentType="text/html; charset=UTF-8" isELIgnored="true" %>
 <% boolean homePage = false; boolean picksPage = false; %>
 <%@ include file="/WEB-INF/shared/head-start.jspf" %>
 <meta name="description" content="Browse private RV training, consulting, and group seminars from RV Confidence College.">
-<title>Course Catalog | RV Confidence College | Professor Jerry RV</title>
+<title>RV Training Courses &amp; Group Seminars | RV Confidence College</title>
 <link rel="stylesheet" href="assets/css/rv-confidence-college.css">
 <link rel="stylesheet" href="assets/css/course-catalog.css">
 </head>
@@ -25,30 +26,12 @@
       <table aria-label="Short Online Courses">
         <thead><tr><th scope="col">Article</th><th scope="col">What it covers</th></tr></thead>
         <tbody>
+          <% for (QuickRead read : QuickRead.visible(Boolean.TRUE.equals(request.getAttribute("showPreviews")))) { %>
           <tr>
-            <th scope="row"><a href="quick-reads.html#rv-language">Does RVing Come With a New Language?</a></th>
-            <td>How to make sense of campground slang and find unfamiliar terms in the RV glossary.</td>
+            <th scope="row"><a href="<%= read.path() %>"><%= escape(read.title()) %></a></th>
+            <td><%= escape(read.summary()) %><%= read.published() ? "" : " Coming soon." %></td>
           </tr>
-          <tr>
-            <th scope="row"><a href="quick-reads.html#rv-rated-smoke-detectors">Why RV-Rated Smoke Detectors Matter</a></th>
-            <td>What to look for in an RV smoke alarm.</td>
-          </tr>
-          <tr>
-            <th scope="row"><a href="quick-reads.html#rv-water-heater-anode-rods">What Is an Anode Rod, and Why Should I Care?</a></th>
-            <td>The role of an anode rod in RV water heater maintenance.</td>
-          </tr>
-          <tr>
-            <th scope="row"><a href="quick-reads.html#dangerous-rv-pedestal">Is This the Most Dangerous Pedestal You Could Plug Into?</a></th>
-            <td>A visual comparison of campsite power pedestal conditions. Article in progress.</td>
-          </tr>
-          <tr>
-            <th scope="row"><a href="quick-reads.html#towing-with-a-smaller-truck">What If I Don't Have a Really Large Truck for Towing?</a></th>
-            <td>Choosing a trailer for your truck. Article coming soon.</td>
-          </tr>
-          <tr>
-            <th scope="row"><a href="quick-reads.html#rv-theft-and-burglary">Is My RV at Risk of Being Stolen or Burglarized?</a></th>
-            <td>RV theft and break-in prevention. Article coming soon.</td>
-          </tr>
+          <% } %>
         </tbody>
       </table>
     </section>

@@ -1,7 +1,7 @@
 [
   {
     "label": "Does RVing Come With a New Language?",
-    "href": "quick-reads.html#rv-language",
+    "href": "quick-reads/rv-language.html",
     "keywords": ["RV glossary", "campground slang", "jargon", "beginners", "terminology"]
   },
   { "label": "RV Glossary of Terms", "href": "glossary.html" },
@@ -223,17 +223,17 @@
   },
   {
     "label": "Why RV-Rated Smoke Detectors Matter",
-    "href": "quick-reads.html#rv-rated-smoke-detectors",
+    "href": "quick-reads/rv-rated-smoke-detectors.html",
     "keywords": ["rv rated smoke detector", "smoke alarm", "fire safety", "smoke detector replacement"]
   },
   {
     "label": "What Is an Anode Rod, and Why Should I Care?",
-    "href": "quick-reads.html#rv-water-heater-anode-rods",
+    "href": "quick-reads/rv-water-heater-anode-rods.html",
     "keywords": ["anode", "anode rod", "water heater", "tank corrosion", "sacrificial rod"]
   },
   {
     "label": "Is This the Most Dangerous Pedestal You Could Plug Into?",
-    "href": "quick-reads.html#dangerous-rv-pedestal",
+    "href": "quick-reads/dangerous-rv-pedestal.html",
     "keywords": [
       "rv pedestal", "shore power", "campground power", "burned outlet", "corroded outlet", "30 amp", "50 amp",
       "EMS", "energy management system", "electrical management system", "surge protector",
@@ -241,13 +241,18 @@
     ]
   },
   {
+    "label": "How Level Do I Really Need to Be?",
+    "href": "quick-reads/how-level-do-i-really-need-to-be.html",
+    "keywords": ["leveling", "levelling", "campsite setup", "leveling blocks", "side to side", "front to back"]
+  },
+  {
     "label": "What If I Don't Have a Really Large Truck for Towing?",
-    "href": "quick-reads.html#towing-with-a-smaller-truck",
+    "href": "quick-reads/towing-with-a-smaller-truck.html",
     "keywords": ["smaller truck", "lightweight trailers", "tow vehicle", "towing capacity"]
   },
   {
     "label": "Is My RV at Risk of Being Stolen or Burglarized?",
-    "href": "quick-reads.html#rv-theft-and-burglary",
+    "href": "quick-reads/rv-theft-and-burglary.html",
     "keywords": ["rv theft", "rv burglary", "rv security", "break-in", "wheel locks", "wheel clamps", "trailer theft"]
   },
   {

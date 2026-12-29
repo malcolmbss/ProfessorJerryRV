@@ -32,7 +32,7 @@
               <p>Service is available in the Austin area, the Texas Hill Country, San Antonio, and parts of South Texas.
                 Contact me to confirm availability at your storage location.</p>
 
-              <div class="offering-price"><rv:price regular="149" discount="<%= GRAND_OPENING_PERCENT %>" regularNote="per monthly visit." /> per month for 1st three visits.
+              <div class="offering-price"><rv:price regular="149" discount="<%= GRAND_OPENING_PERCENT %>" regularNote="per monthly visit." /> <%= GRAND_OPENING_ENABLED ? "per month for 1st three visits." : "per monthly visit." %>
                 <!-- Original wording
 per Monthly Visit (Client approves each month in
 

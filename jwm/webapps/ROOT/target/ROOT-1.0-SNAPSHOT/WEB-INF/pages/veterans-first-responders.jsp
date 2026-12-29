@@ -1,4 +1,5 @@
 <%@ page pageEncoding="UTF-8" contentType="text/html; charset=UTF-8" isELIgnored="true" %>
+<%@ include file="/WEB-INF/shared/grand-opening.jspf" %>
 <% boolean homePage = false; boolean picksPage = false; %>
 <%@ include file="/WEB-INF/shared/head-start.jspf" %>
 <title>Veterans &amp; First Responders Discount | Professor Jerry RV</title>

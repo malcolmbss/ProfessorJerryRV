@@ -60,7 +60,7 @@
       for (const { name, id, descriptor, category } of results[1].value || []) {
         topics.push({
           label: name,
-          href: "glossary.html#" + id,
+          href: "glossary/" + id + ".html",
           keywords: ["glossary", descriptor, category]
         });
       }
@@ -74,8 +74,7 @@
         if (url.origin !== siteRoot.origin || !["http:", "https:"].includes(url.protocol)) continue;
         const item = document.createElement("li");
         const link = document.createElement("a");
-        link.href = href.startsWith("glossary.html#") && url.pathname === location.pathname
-          ? url.hash : url.href;
+        link.href = url.href;
         link.textContent = label;
         const aliases = Array.isArray(keywords) ? keywords.filter(keyword => typeof keyword === "string") : [];
         searchText.set(item, [label, ...aliases].map(normalizeSearch).join(" "));

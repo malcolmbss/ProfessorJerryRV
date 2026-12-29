@@ -1,0 +1,6 @@
+<%@ page pageEncoding="UTF-8" %>
+    <p><strong>Coming soon</strong></p>
+    <img src="<%= article.imagePath() %>" alt="<%= escape(article.alt()) %>"
+         width="1536" height="1024" style="width:100%; height:auto; border-radius:.5rem">
+    <p>Well, a little more level than <em>that</em>!</p>
+    <p>But what if you’re only slightly off, front to back or side to side? How do you know when you’re close enough to call it good?</p>

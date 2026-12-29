@@ -1,9 +1,5 @@
 <%@ page pageEncoding="UTF-8" %>
-    <article class="quick-read-card" id="rv-language" aria-labelledby="rv-language-heading">
-      <img class="quick-reads-college-logo" src="assets/images/rv-confidence-college-logo.png" width="1136" height="344" alt="RV Confidence College">
-      <p class="eyebrow">Getting Started</p>
-      <h2 id="rv-language-heading">Does RVing Come With a New Language?</h2>
-      <img class="quick-read-image" src="assets/images/rv-glossary-dealership.png" width="1254" height="1254"
+    <img class="quick-read-image" src="assets/images/rv-glossary-dealership.png" width="1254" height="1254"
            alt="A puzzled shopper scratches his head as an RV salesman rattles off GVWR, tongue weight, shore power, boondocking and stinky slinky.">
       <p>“Did you bring your toad?”</p>
       <p>It’s your first trip in your new motorhome. You’re pretty sure nobody at the dealership mentioned bringing a frog.</p>
@@ -11,7 +7,6 @@
       <p>That one’s good for a laugh. My first lesson in RV lingo came long before I pulled into a campground.</p>
       <p>The first time I walked into an RV dealership, I didn’t know enough to know what I didn’t know. I guess the salesman was trying to impress me with how much he knew about RVs. He rattled off about 20 terms that went right over my head.</p>
       <p>Have you ever tried to follow a conversation when you’re still trying to figure out the first thing the other fellow said? By the time you’re ready to ask, “What does that mean?” he’s already three terms down the road.</p>
-      <p>That’s why I put together the <a href="glossary.html">RV Glossary of Terms</a>. If you’re getting ready to visit a dealer or head out on your first trip, browse by category. If somebody just told you to pack a <a href="glossary.html#stinky-slinky">stinky slinky</a>, switch to A-Z or follow that link to see what they meant. You can also open <a href="#topic-filter" data-open-topics>Find a Topic</a> and type in the term you heard.</p>
+      <p>That’s why I put together the <a href="glossary.html">RV Glossary of Terms</a>. If you’re getting ready to visit a dealer or head out on your first trip, browse by category. If somebody just told you to pack a <a href="glossary/stinky-slinky.html">stinky slinky</a>, switch to A-Z or follow that link to see what they meant. You can also open <a href="/quick-reads/rv-language.html#topic-filter" data-open-topics>Find a Topic</a> and type in the term you heard.</p>
       <a class="button glossary-button" href="glossary.html">Go to the Glossary</a>
       <p>We’re just getting started. Heard a term we missed? Email it to <a href="mailto:info@professorJerryRV.com?subject=RV%20Glossary%20Suggestion">info@professorJerryRV.com</a>. If you remember how someone used it, send that along, too. You might help the next new RVer who’s wondering the same thing.</p>
-    </article>
