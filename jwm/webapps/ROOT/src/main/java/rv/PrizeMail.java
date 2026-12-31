@@ -52,7 +52,7 @@ record PrizeMail(IdManager accounts, Session mail) implements Runnable {
             message.setText("This is a staging test. No actual prize is awarded.\r\n\r\n"
                 +"Your "+row.get("kind")+" drawing test entry was selected. Verify this email address and use sample shipping details by "
                 +row.get("deadline")+" Central.\r\n\r\nhttps://staging.professorjerryrv.com"+DrawingPortal.CLAIM
-                +"\r\n\r\nWe never ask for payment to claim a prize.");
+                +"\r\n\r\nProfessor Jerry RV will NEVER ask for a credit card, payment or shipping fee to claim a prize. Never share your verification code.");
             Transport.send(message);
             sent=true;
         } catch(MessagingException e) { LOG.warning("Test notification delivery failed for winner "+row.get("winner_id")); }

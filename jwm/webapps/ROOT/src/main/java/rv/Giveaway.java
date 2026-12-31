@@ -12,14 +12,15 @@ import java.time.temporal.TemporalAdjusters;
 import java.util.*;
 
 final class Giveaway implements AutoCloseable {
-    private static final String RULES_VERSION = "learn-win-staging-1";
+    private static final String RULES_VERSION = "learn-win-staging-2";
     public record Result(String date,String kind,String name,String prize) {}
     private static final DateTimeFormatter DRAW_DATE = DateTimeFormatter.ofPattern("EEEE, MMMM d, uuuu", Locale.US);
-    record Drawings(LocalDate weekly, LocalDate grand) {
+    record Drawings(LocalDate weekly, LocalDate monthly, LocalDate grand) {
         static Drawings next(LocalDate today) {
             int months = 3 - (today.getMonthValue() - 1) % 3;
-            return new Drawings(today.with(TemporalAdjusters.next(DayOfWeek.MONDAY)),
-                today.withDayOfMonth(1).plusMonths(months));
+            LocalDate monday = today.with(TemporalAdjusters.next(DayOfWeek.MONDAY));
+            return new Drawings(monday.equals(LocalDate.of(2027,1,4)) ? monday.plusWeeks(1) : monday,
+                today.withDayOfMonth(1).plusMonths(1), today.withDayOfMonth(1).plusMonths(months));
         }
     }
     private final IdManager accounts = new IdManager();
@@ -78,7 +79,7 @@ final class Giveaway implements AutoCloseable {
         message.setFrom(new InternetAddress("noreply@professorjerryrv.com"));
         message.setRecipient(Message.RecipientType.TO,recipient);
         message.setSubject("Professor Jerry RV staging verification code");
-        message.setText(("admin".equals(purpose) ? "Administrator sign-in. Never share this code.\r\n\r\n" : "") + emailBody(code));
+        message.setText(("admin".equals(purpose) ? "Administrator sign-in.\r\n\r\n" : "") + emailBody(code));
         Transport.send(message);
         session.setAttribute(purpose,new Challenge(email,code,Instant.now()));
         return "Check your email for a six-digit code.";
@@ -86,7 +87,7 @@ final class Giveaway implements AutoCloseable {
 
     static String emailBody(String code) {
         return "Your Professor Jerry RV verification code is\r\n\r\n" + code
-            + "\r\n\r\nEnter it in the same browser within 10 minutes.\r\n\r\n"
+            + "\r\n\r\nEnter it in the same browser within 10 minutes. Never share this code with anyone, including Professor Jerry.\r\n\r\n"
             + "This is a staging test of the RV Accessory Giveaway. No prize entry will be awarded. "
             + "If you didn't request this code, ignore this email.";
     }
@@ -103,7 +104,7 @@ final class Giveaway implements AutoCloseable {
         return cookie;
     }
 
-    private static String token(HttpServletRequest req) {
+    static String token(HttpServletRequest req) {
         Cookie[] cookies = req.getCookies();
         if (cookies != null) for (Cookie cookie : cookies)
             if (COOKIE.equals(cookie.getName()) && cookie.getValue().matches("[0-9a-f]{64}"))
@@ -111,28 +112,64 @@ final class Giveaway implements AutoCloseable {
         return null;
     }
 
-    void visit(HttpServletRequest req, HttpServletResponse res) {
-        String token = token(req);
-        var session = req.getSession(false);
-        var adminId = DrawingPortal.activeAdminId(session);
-        var account = session == null ? null : (IdManager.Account)session.getAttribute("signedInAccount");
-        if (token == null && account == null && adminId == null) return;
-        res.setHeader("Cache-Control","private, no-store");
+    private IdManager.Account currentAccount(HttpServletRequest req,HttpServletResponse res) throws SQLException {
+        String token=token(req);
+        if(token!=null) {
+            var account=accounts.renew(token);
+            res.addCookie(browserCookie(account==null?null:token));
+            if(account!=null) req.setAttribute("rememberedAccount",account);
+            return account;
+        }
+        var session=req.getSession(false);
+        return session==null?null:(IdManager.Account)session.getAttribute("signedInAccount");
+    }
+
+    Long adminId(HttpServletRequest req,HttpServletResponse res) throws SQLException {
+        var account=currentAccount(req,res);
+        return account!=null && accounts.isAdmin(account.id()) ? account.id() : null;
+    }
+
+    void visit(HttpServletRequest req,HttpServletResponse res) {
+        if(token(req)==null && req.getSession(false)==null) return;
         try {
-            if (token != null) {
-                var remembered = accounts.renew(token);
-                res.addCookie(browserCookie(remembered == null ? null : token));
-                if (remembered != null) {
-                    account = remembered;
-                    req.setAttribute("rememberedAccount",account);
-                }
-            }
-            boolean participantAdmin = account != null && accounts.isAdmin(account.id());
-            req.setAttribute("participantAdmin",participantAdmin);
-            if (participantAdmin || (adminId != null && accounts.isAdmin(adminId)))
-                req.setAttribute("showAdministration",true);
+            boolean admin=adminId(req,res)!=null;
+            if(admin || req.getAttribute("rememberedAccount")!=null ||
+                    (req.getSession(false)!=null && req.getSession(false).getAttribute("signedInAccount")!=null))
+                res.setHeader("Cache-Control","private, no-store");
+            req.setAttribute("participantAdmin",admin);
+            if(admin) req.setAttribute("showAdministration",true);
         } catch (SQLException e) {
+            res.setHeader("Cache-Control","private, no-store");
             req.getServletContext().log("Account lookup unavailable: " + e.getSQLState());
+        }
+    }
+
+    void signOut(HttpServletRequest req,HttpServletResponse res) throws SQLException {
+        var session=req.getSession();
+        String previous=token(req);
+        if(previous!=null) accounts.forget(previous);
+        res.addCookie(browserCookie(null));
+        DrawingPortal.clearLogin(session);
+        session.removeAttribute("challenge");
+        session.removeAttribute("signedInAccount");
+        session.removeAttribute("signupCsrf");
+        req.changeSessionId();
+    }
+
+    void signedIn(HttpServletRequest req,HttpServletResponse res,IdManager.Account account) throws SQLException {
+        var session=req.getSession();
+        String previous=token(req);
+        if(previous!=null) accounts.forget(previous);
+        req.changeSessionId();
+        DrawingPortal.clearLogin(session);
+        session.removeAttribute("challenge");
+        session.removeAttribute("signupCsrf");
+        if ("yes".equals(req.getParameter("remember"))) {
+            res.addCookie(browserCookie(accounts.remember(account.id())));
+            session.removeAttribute("signedInAccount");
+        } else {
+            res.addCookie(browserCookie(null));
+            session.setAttribute("signedInAccount",account);
         }
     }
 
@@ -140,22 +177,10 @@ final class Giveaway implements AutoCloseable {
             throws MessagingException, SQLException {
         String action = req.getParameter("action");
         if ("reset".equals(action)) {
-            DrawingPortal.clearLogin(session);
-            String token = token(req);
-            if (token != null) accounts.forget(token);
-            res.addCookie(browserCookie(null));
-            session.removeAttribute("challenge");
-            session.removeAttribute("signedInAccount");
-            session.removeAttribute("signupCsrf");
-            req.changeSessionId();
+            signOut(req,res);
             return "Enter an email address to start again.";
         }
-        var account = (IdManager.Account)session.getAttribute("signedInAccount");
-        String token = token(req);
-        if (token != null) {
-            account = accounts.renew(token);
-            res.addCookie(browserCookie(account == null ? null : token));
-        }
+        var account = currentAccount(req,res);
         if (account == null && "send".equals(action))
             return send(session,Objects.toString(req.getParameter("email"),"").strip(),"challenge");
         if (account == null && "verify".equals(action)) {
@@ -165,17 +190,14 @@ final class Giveaway implements AutoCloseable {
                 return pending.active(Instant.now()) ? "Incorrect code. Try again." : "Please request a new code.";
             session.removeAttribute("challenge");
             account = accounts.verifiedAccount(pending.email);
-            req.changeSessionId();
-            if ("yes".equals(req.getParameter("remember"))) {
-                res.addCookie(browserCookie(accounts.remember(account.id())));
-                session.removeAttribute("signedInAccount");
-            } else session.setAttribute("signedInAccount",account);
+            signedIn(req,res,account);
         } else if (account == null || !"enter".equals(action)) return "Please try again.";
         if (accounts.isAdmin(account.id())) return null;
         if (!accepted(account.id(), "yes".equals(req.getParameter("agree"))))
             return "Please read and accept the Learn & Win rules before entering.";
-        accounts.enter(account.id(),topic);
-        return null; // The redirected page reads the current day's status for every topic.
+        return accounts.enter(account.id(),topic)
+            ? "Your entry for today has been successfully registered."
+            : null; // A duplicate uses the normal daily status after redirect.
     }
 
     private boolean accepted(long id,boolean agree) throws SQLException {
@@ -197,9 +219,11 @@ final class Giveaway implements AutoCloseable {
         var status=accounts.entryStatus(id);
         req.setAttribute("canEnter",!status.enteredToday());
         req.setAttribute("weeklyEntries",status.weekly());
+        req.setAttribute("monthlyEntries",status.monthly());
         req.setAttribute("grandEntries",status.grand());
         var drawings=Drawings.next(status.today());
         req.setAttribute("weeklyDrawing",drawings.weekly().format(DRAW_DATE));
+        req.setAttribute("monthlyDrawing",drawings.monthly().format(DRAW_DATE));
         req.setAttribute("grandDrawing",drawings.grand().format(DRAW_DATE));
     }
 
@@ -210,6 +234,12 @@ final class Giveaway implements AutoCloseable {
                 FROM giveaway.public_results ORDER BY draw_date DESC,kind
                 """ + (archive ? "" : " LIMIT 3"));
             req.setAttribute("results",rows);
+            if (!archive) {
+                var store=new DrawingStore(c);
+                req.setAttribute("hangerColors",store.colors(DrawingStore.HANGER));
+                req.setAttribute("binColors",store.colors(DrawingStore.BIN));
+                req.setAttribute("doorstopColors",store.colors(DrawingStore.DOORSTOP));
+            }
         } catch (SQLException e) {
             req.getServletContext().log("Public results unavailable: " + e.getSQLState());
         }

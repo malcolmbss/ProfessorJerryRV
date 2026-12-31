@@ -2,7 +2,6 @@
   const collegePopup = document.getElementById("college-intro-popup");
   const collegeOpenButton = document.querySelector("[data-college-open]");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const collegeSeenKey = "professor-jerry-rv-confidence-college-intro-seen";
   if (!collegePopup) return;
 
   let collegeAutoClose;
@@ -38,22 +37,7 @@
     collegePopup.showModal();
     const entranceDuration = reducedMotion.matches ? 0 : 1100;
     collegeAutoClose = setTimeout(dismissCollege, entranceDuration + 15000);
-    try { localStorage.setItem(collegeSeenKey, "true"); } catch {
-      // The manual button works even when storage is unavailable.
-    }
   }
 
   collegeOpenButton?.addEventListener("click", showCollege);
-
-  {
-    setTimeout(() => {
-      try {
-        if (localStorage.getItem(collegeSeenKey) === "true") return;
-      } catch {
-        return;
-      }
-      showCollege();
-    }, 7000);
-  }
 })();
-

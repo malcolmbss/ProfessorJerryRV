@@ -10,7 +10,7 @@
         <a href="index.html#services">Services</a>
         <a href="index.html#partners">Products &amp; Partners</a>
         <a href="index.html#contact">Contact</a>
-        <a href="/giveaway.html">Learn &amp; Win</a>
+        <a href="/giveaway.html" class="lw-link"><img class="lw-badge" src="/assets/images/learn-win-navy.png" width="32" height="32" alt="">Learn &amp; Win</a>
         <a href="/giveaway-winners.html">Giveaway winners</a>
         <% if (Boolean.TRUE.equals(request.getAttribute("showAdministration"))) { %>
           <a href="/admin/giveaway.html">Administration</a>

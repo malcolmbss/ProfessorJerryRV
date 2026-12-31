@@ -1,6 +1,6 @@
 <header class="site-header<%= homePage ? "" : " site-header-in-flow" %>" data-header>
     <div class="container header-inner<%= homePage ? " header-with-topic-picker" : "" %>">
-      <a class="brand" href="index.html" aria-label="Professor Jerry RV home">
+      <a class="brand" href="/index.html" aria-label="Professor Jerry RV home">
         <img src="/assets/images/logo-banner.png" alt="Professor Jerry RV"
           onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
         <span class="brand-fallback" hidden>Professor Jerry RV</span>
@@ -13,16 +13,16 @@
       </button>
 
       <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation" data-nav>
-        <a href="index.html#about">About</a>
-        <a href="index.html#services">Services</a>
-        <a href="index.html#partners">Products &amp; Partners</a>
+        <a href="/index.html#about">About</a>
+        <a href="/index.html#services">Services</a>
+        <a href="/index.html#partners">Products &amp; Partners</a>
         <% if (picksPage) { %>
-        <a href="rv-picks.html" aria-current="page">RV Picks</a>
+        <a href="/rv-picks.html" aria-current="page">RV Picks</a>
         <% } %>
-        <a href="quick-reads.html">Quick Reads</a>
-        <a href="glossary.html">RV Glossary</a>
-        <a href="/giveaway.html">Learn &amp; Win</a>
-        <a href="index.html#contact">Contact</a>
+        <a href="/quick-reads.html">Quick Reads</a>
+        <a href="/glossary.html">RV Glossary</a>
+        <a href="/giveaway.html" class="lw-link"><img class="lw-badge" src="/assets/images/learn-win-navy.png" width="32" height="32" alt="">Learn &amp; Win</a>
+        <a href="/index.html#contact">Contact</a>
         <a class="button button-small" href="tel:+15129156461">Call (512) 915-6461</a>
       </nav>
     </div>

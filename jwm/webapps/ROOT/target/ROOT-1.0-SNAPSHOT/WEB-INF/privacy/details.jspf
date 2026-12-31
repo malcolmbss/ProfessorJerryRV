@@ -7,12 +7,15 @@
         <p>When you contact us by email, telephone, or a website form, you may provide your name, contact information,
           RV details, service location, and information about your questions or requested services. Please avoid sending
           payment-card details or other sensitive information through ordinary email or contact forms.</p>
-        <h2>Learn &amp; Win</h2>
+        <h2 class="lw-link"><img class="lw-badge" src="/assets/images/learn-win-navy.png" width="32" height="32" alt="">Learn &amp; Win</h2>
         <p>We use your email for verification, entry records and prize notices. We record the featured topic, entry time and rules acceptance.
           A session cookie keeps you signed in. If you choose Remember Me, a separate cookie renews for 90 days on each visit. Sign out to remove it.
           Entry does not subscribe you to marketing email.</p>
         <p>We use claim details to arrange fulfillment. Only winners who give permission have their first name and last initial listed.
           We do not post email addresses, shipping addresses or photo links on the winners page.</p>
+        <p><strong>Professor Jerry RV will NEVER ask for a credit card, bank details or payment to claim a prize.</strong>
+          Enter verification codes only on our website. Never share them by phone, email or social media.
+          <a href="/giveaway-rules.html#prize-safety">Learn how to check a prize notice safely</a>.</p>
         <h2>Website and technical information</h2>
         <p>Like most websites, our hosting infrastructure may record technical information such as IP address, browser
           type, requested pages, dates, and diagnostic or security events. If we add analytics, advertising technology,

@@ -49,4 +49,37 @@
       </form>
     </div>
   </dialog>
-  <script src="assets/js/college-intro.js?v=college-intro-5" defer></script>
+  <script src="assets/js/college-intro.js?v=college-intro-6" defer></script>
+  <% if (request.getAttribute("dailyTopic") instanceof rv.DailyTopics.Topic popupTopic) { %>
+    <dialog id="learn-intro" aria-labelledby="learn-intro-title">
+      <form method="dialog"><button aria-label="Close Learn and Win" autofocus>&times;</button></form>
+      <div class="intro-logos">
+        <img src="/assets/images/logo-banner.png" alt="Professor Jerry RV">
+        <img src="/assets/images/learn-win-navy.png" width="104" height="104" alt="">
+      </div>
+      <h2 id="learn-intro-title">Learn &amp; Win</h2>
+      <p>Pick up an RV tip and enter for a chance to win a weekly accessory, a personalized plaque each month or a custom miniature of your RV each quarter.</p>
+      <a class="button button-gold" href="<%= rv.Glossary.escape(popupTopic.href()) %>">Read today&rsquo;s topic and enter &rarr;</a>
+      <p><a href="/giveaway.html">See the prizes</a> &middot; <a href="/giveaway-rules.html">Official rules</a></p>
+      <small>No purchase necessary. One entry per day.</small>
+    </dialog>
+    <script>
+      (() => {
+        const dialog = document.getElementById('learn-intro');
+        const key = 'pjrv-learn-win-intro-v1';
+        const timer = setTimeout(() => {
+          if (document.hidden || document.querySelector('dialog[open]') ||
+              document.activeElement.matches('input,textarea,select,[contenteditable]')) return;
+          try {
+            if (localStorage.getItem(key)) return;
+            dialog.showModal();
+            localStorage.setItem(key, 'seen');
+          } catch { /* Keep the homepage panel available without storage. */ }
+        }, 7000);
+        document.querySelector('[data-college-open]')?.addEventListener('click', () => clearTimeout(timer));
+        dialog.addEventListener('click', event => {
+          if (event.target.closest('a')) dialog.close();
+        });
+      })();
+    </script>
+  <% } %>

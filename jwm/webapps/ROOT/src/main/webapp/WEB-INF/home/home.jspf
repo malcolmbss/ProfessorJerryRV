@@ -8,12 +8,17 @@
         <p class="hero-copy">Patient, practical help for RV owners&#x2014;whether you are buying, learning,
           troubleshooting, or preparing for the next trip.</p>
         <div class="learn-promo">
-        <a href="/giveaway.html"><strong>Learn &amp; Win</strong> &middot; Weekly RV accessories and a custom RV miniature each quarter &rarr;</a>
+        <a href="/giveaway.html" class="lw-home-badge" aria-label="Learn and Win giveaway"><img class="lw-badge" src="/assets/images/learn-win-navy.png" width="96" height="96" alt=""></a>
+        <div>
+        <a href="/giveaway.html"><strong class="promo-title">Learn &amp; Win &rarr;</strong></a>
+        <div>Visit the Topic of the Day to enter with your email, then come back daily for another chance to win.</div>
+        <div class="promo-prizes">Giveaway prizes include weekly RV accessories, monthly personalized plaques and quarterly custom RV miniatures. <a href="/giveaway.html#prizes"><strong><u>View Prizes</u></strong></a></div>
         <% if (request.getAttribute("dailyTopic") instanceof rv.DailyTopics.Topic feature) { %>
         <a class="daily-feature" href="<%= rv.Glossary.escape(feature.href()) %>">
           <strong>Topic of the Day</strong> <span><%= rv.Glossary.escape(feature.title()) %> &rarr;</span>
         </a>
         <% } %>
+        </div>
         </div>
         <div class="button-row">
           <a class="button" href="#contact">Schedule a conversation</a>

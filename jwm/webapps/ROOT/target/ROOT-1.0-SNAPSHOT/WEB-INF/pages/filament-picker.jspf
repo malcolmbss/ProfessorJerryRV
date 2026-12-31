@@ -1,0 +1,23 @@
+<% {
+    var palette=(List<rv.DrawingStore.Color>)request.getAttribute((product.equals("shelf") || product.equals("kitchen")) ? "binColors" : product+"Colors");
+    if (palette!=null && !palette.isEmpty()) { %>
+      <fieldset class="lw-colors" id="<%= product %>-colors">
+        <legend><%= product.equals("hanger") ? "Hanger" : product.equals("doorstop") ? "Doorstop" : (product.equals("shelf") || product.equals("kitchen")) ? "Shelf" : "Trash bin" %> color &middot; <output><%= escape(palette.getFirst().name()) %></output></legend>
+        <% for (var shade : palette) { %>
+          <input type="radio" name="<%= product %>-preview" aria-label="<%= escape(shade.name()) %>"
+            title="<%= escape(shade.name()) %>" value="<%= shade.hex() %>" style="background-color:<%= shade.hex() %>"
+            <%= shade.equals(palette.getFirst()) ? "checked" : "" %>>
+        <% } %>
+      </fieldset>
+      <small>Colors are approximate and may be unavailable when you claim your prize.</small>
+    <% } else { %>
+      <small>Color previews are currently unavailable.</small>
+    <% }
+} %>
+
+<svg width="0" height="0" aria-hidden="true"><filter id="<%= product %>-tint" color-interpolation-filters="sRGB">
+  <feColorMatrix type="saturate" values="0"/>
+  <feComponentTransfer>
+    <feFuncR type="table"/><feFuncG type="table"/><feFuncB type="table"/>
+  </feComponentTransfer>
+</filter></svg>

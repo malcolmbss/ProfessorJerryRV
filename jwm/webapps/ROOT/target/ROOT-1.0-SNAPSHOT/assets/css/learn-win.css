@@ -7,7 +7,10 @@
 .lw-hero { background:linear-gradient(112deg,#0b203d 30%,#17486a); color:white; }
 .lw-hero .container { display:grid; grid-template-columns: 1.6fr 1fr; gap:2rem; align-items:center; }
 .lw-hero .container > div { padding:clamp(2rem,5vw,4.5rem) 0; }
-.lw-hero img { width:100%; height:auto; max-height:27rem; object-fit:contain; object-position:bottom; align-self:end; }
+.lw-hero .container > img { width:100%; height:auto; max-height:27rem; object-fit:contain; object-position:bottom; align-self:end; transform:scaleX(-1); }
+.lw-title { display:flex; gap:clamp(.7rem,1.5vw,1.2rem); align-items:center; margin-bottom:1rem; }
+.lw-title .lw-badge { width:clamp(3.75rem,8vw,6rem); height:auto; }
+.lw .lw-title h1 { margin:0; }
 .lw-hero h1 { font-size:clamp(2.7rem,6vw,5rem); color:white; letter-spacing:-.045em; }
 .lw-hero span,.lw-hero .eyebrow,.lw-grand .eyebrow { color:#ffcf66; }
 .lw-hero p:not(.eyebrow) { font-size:clamp(1rem,1.6vw,1.22rem); max-width:52ch; }
@@ -25,10 +28,23 @@
 .lw-steps li:before { content:counter(step); display:grid; place-items:center; background:var(--navy); color:white; width:2rem; height:2rem; border-radius:50%; margin-bottom:.8rem; font-weight:700; }
 .lw-body h3 { font-size:1.18rem; margin-bottom:.6rem; }
 .lw-prizes article { background:var(--cream); padding:1.25rem; border-radius:.85rem; }
-.lw-prizes svg { width:7rem; fill:none; stroke:var(--navy); stroke-width:3; stroke-linejoin:round; stroke-linecap:round; margin-bottom:.8rem; }
+.lw-prizes img { width:100%; height:auto; aspect-ratio:8/5; object-fit:contain; border-radius:.5rem; margin-bottom:1rem; }
+/* Match the photographed shelf widths (1052 / 1216) and align the feet. */
+#kitchen-photo { scale:.865; translate:0 12%; }
+:is(#medicine-shelf, #kitchen-shelf) p + p { margin-top:.85rem; }
 .lw-prizes p,.lw-grand p:last-child { margin:0; }
+.lw-prize-divider {
+  width:100%;
+  margin:clamp(1.75rem,4vw,2.75rem) 0;
+  border:0;
+  border-top:.5rem solid var(--navy);
+  border-bottom:.25rem solid var(--gold);
+}
 .lw-grand { background:var(--navy); color:white; padding:clamp(1.4rem,4vw,3rem); border-radius:1rem; border-left:.45rem solid var(--gold); }
 .lw-grand h2 { color:white; }
+.lw-plaque { display:grid; grid-template-columns: 1fr 1.6fr; gap:clamp(1rem,4vw,3rem); align-items:center; }
+.lw-plaque img { width:100%; height:auto; border-radius:.85rem; }
+.lw-plaque blockquote { margin:1rem 0; border-left:4px solid var(--gold); padding-left:1rem; font:italic 1.4rem/1.4 Georgia,serif; color:var(--navy); }
 .lw-body details { padding:1rem 0; border-bottom:1px solid var(--line); }
 .lw-body summary { cursor:pointer; font-weight:700; color:var(--navy); }
 .lw-scroll { overflow-x:auto; margin-bottom:1rem; }
@@ -39,8 +55,47 @@
 .lw-rules h2 { font-size:1.45rem; margin:2rem 0 .5rem; }
 .lw-note { padding:1rem; border-left:4px solid var(--gold); background:var(--cream); }
 @media(max-width:760px) {
-  .lw-steps,.lw-prizes,.lw-hero .container { grid-template-columns:1fr; gap:1rem; }
-  .lw-hero img { display:none; }
+  .lw-steps,.lw-prizes,.lw-plaque,.lw-hero .container { grid-template-columns:1fr; gap:1rem; }
+  .lw-hero .container > img { display:none; }
+  .lw-hero .lw-title h1 { font-size:clamp(1.8rem,8vw,2.7rem); }
   .lw td,.lw th { font-size:.85rem; padding:.55rem .3rem; }
   .lw-bar a { font-size:.85rem; }
 }
+
+.lw-colors { border:0; min-width:0; padding:0; margin:1rem 0 .5rem; display:flex; flex-wrap:wrap; gap:.45rem; }
+.lw-colors legend { padding:0; margin-bottom:.55rem; font-weight:700; }
+.lw-colors input { appearance:none; width:1.65rem; height:1.65rem; border:1px solid #0004; border-radius:50%; margin:0; cursor:pointer; }
+.lw-colors input:checked { box-shadow:0 0 0 2px white,0 0 0 4px var(--navy); }
+.lw-colors input:focus-visible { outline:2px dashed var(--navy); outline-offset:5px; }
+
+@media(min-width:761px) { .lw-prizes { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+.lw-prizes img { max-height:16rem; }
+
+#prizes, #prize-safety { scroll-margin-top:9rem; }
+#prize-safety { margin:1.5rem 0; }
+#prize-safety h2 { margin-top:0; }
+#prize-safety a { text-decoration:underline; overflow-wrap:anywhere; }
+
+#monthly-prize { scroll-margin-top:9rem; }
+.plaque-gallery { min-width:0; }
+.show-assembly { display:block; margin:0 auto 1rem; padding:.5rem .8rem; background:var(--navy); color:white; border:0; border-radius:.5rem; cursor:pointer; font:inherit; }
+.show-assembly[hidden] { display:none; }
+.show-assembly.playing::before, .show-assembly.playing::after { display:inline-block; color:var(--gold); content:"→"; margin:0 .6rem; }
+.show-assembly.playing::after { content:"←"; }
+@media (prefers-reduced-motion:no-preference) {
+  .show-assembly.playing::before { animation:join-shelves 1s ease-in-out 2; }
+  .show-assembly.playing::after { animation:join-shelves 1s ease-in-out 2; --direction:-1; }
+}
+@keyframes join-shelves { 80%,100% { transform:translateX(calc(.5rem * var(--direction,1))); } }
+.plaque-slides { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
+.plaque-slides img { flex:0 0 100%; min-width:0; aspect-ratio:3/2; object-fit:contain; scroll-snap-align:start; }
+.plaque-thumbs:not([hidden]) { display:flex; justify-content:center; gap:.45rem; margin-top:.65rem; }
+.plaque-thumbs button { overflow-wrap:anywhere; flex:1; min-width:0; max-width:6rem; padding:.3rem; background:white; color:var(--navy); border:2px solid #ced7df; border-radius:.6rem; cursor:pointer; font-family:inherit; font-size:.85rem; font-weight:600; }
+.plaque-thumbs img { display:block; height:3rem; object-fit:contain; border-radius:0; }
+.plaque-thumbs button:hover { border-color:var(--gold); }
+.plaque-thumbs button[aria-pressed=true] { border-color:var(--navy); background:#fff1ce; }
+.plaque-thumbs button:focus-visible { outline:3px solid #17645b; outline-offset:2px; }
+
+:is(#medicine-shelf, #kitchen-shelf, #hanger, #doorstop, #trash-bin) { min-width:0; scroll-margin-top:9rem; }
+:is(#medicine-shelf, #kitchen-shelf, #hanger, #doorstop, #trash-bin) img { margin-bottom:0; }
+:is(#medicine-shelf, #kitchen-shelf, #hanger, #doorstop, #trash-bin) .plaque-thumbs { margin-bottom:1rem; }

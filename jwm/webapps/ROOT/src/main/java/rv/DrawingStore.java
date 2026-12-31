@@ -5,7 +5,24 @@ import java.sql.*;
 import java.time.LocalDate;
 import java.util.*;
 
-final class DrawingStore {
+public final class DrawingStore {
+    public record Color(String name,String hex) {}
+    static final String SHELF="Shelf", KITCHEN="Kitchen Cabinet Shelf Organizer", HANGER="Closet-Saver Hanger", BIN="Cabinet handle trash bin", DOORSTOP="Flexible RV Doorstop";
+
+    List<Color> colors(String prize) throws SQLException {
+        var palette=switch(prize) {
+            case DOORSTOP -> rows("""
+                SELECT name,hex FROM giveaway.filament_color
+                JOIN giveaway.tpu_inventory ON color=name
+                WHERE available ORDER BY lower(name)='black' DESC,position,name
+                """);
+            case HANGER,SHELF,KITCHEN,BIN -> rows("SELECT name,hex FROM giveaway.accessory_colors WHERE hanger OR NOT ? ORDER BY (? AND lower(name)='black') DESC,position,name",HANGER.equals(prize),!HANGER.equals(prize));
+            default -> throw new IllegalArgumentException("Unknown accessory.");
+        };
+        return palette
+            .stream().map(row -> new Color(row.get("name"),row.get("hex"))).toList();
+    }
+
     private static final SecureRandom RANDOM = new SecureRandom();
     private final Connection db;
     DrawingStore(Connection db) { this.db=db; }
@@ -40,6 +57,65 @@ final class DrawingStore {
         if(db.getAutoCommit()) throw new IllegalStateException("Transaction required");
         // Serialize cross-period repeat-winner checks as well as competing clicks.
         try(var q=db.createStatement()) { q.execute("SELECT pg_advisory_xact_lock(721404)"); }
+    }
+
+    List<Map<String,String>> inventory() throws SQLException {
+        return rows("""
+            SELECT c.name,c.hex,c.revision,a.carried AS pla,p.carried AS petg,t.carried AS tpu,
+                   t.carried AND NOT t.available AS tpu_out,
+                   a.carried AND NOT a.available AS pla_out,p.carried AND NOT p.available AS petg_out
+            FROM giveaway.filament_color c
+            LEFT JOIN giveaway.pla_inventory a ON a.color=c.name
+            LEFT JOIN giveaway.petg_inventory p ON p.color=c.name
+            LEFT JOIN giveaway.tpu_inventory t ON t.color=c.name
+            ORDER BY lower(c.name)
+            """);
+    }
+
+    void saveColor(String name,String hex,long revision,boolean pla,boolean plaOut,boolean petg,boolean petgOut,boolean tpu,boolean tpuOut)
+            throws SQLException {
+        lock();
+        if(name.isBlank() || name.length()>50 || name.chars().anyMatch(Character::isISOControl)
+                || !hex.matches("#[0-9a-fA-F]{6}"))
+            throw new IllegalArgumentException("Enter a color name and select a swatch.");
+        if(!pla && !petg && !tpu) throw new IllegalArgumentException("Select at least one material.");
+        if(revision == -1) {
+            if(!rows("SELECT 1 FROM giveaway.filament_color WHERE lower(name)=lower(?)",name).isEmpty())
+                throw new IllegalArgumentException("That color already exists. Update its row below.");
+            change("INSERT INTO giveaway.filament_color(name,hex) VALUES (?,?)",name,hex);
+        } else {
+            change("UPDATE giveaway.filament_color SET hex=?,revision=revision+1 WHERE name=? AND revision=?",
+                hex,name,revision);
+        }
+        stock("pla_inventory",name,pla,plaOut);
+        stock("petg_inventory",name,petg,petgOut);
+        stock("tpu_inventory",name,tpu,tpuOut);
+    }
+
+    boolean renameColor(String name,String next,long revision) throws SQLException {
+        if(next.isBlank() || next.length()>50 || next.chars().anyMatch(Character::isISOControl))
+            throw new IllegalArgumentException("Enter a valid color name.");
+        lock();
+        if(!rows("SELECT 1 FROM giveaway.filament_color WHERE lower(name)=lower(?) AND name<>?",next,name).isEmpty())
+            return false;
+        change("UPDATE giveaway.filament_color SET name=?,revision=revision+1 WHERE name=? AND revision=?",next,name,revision);
+        return true;
+    }
+
+    void deleteColor(String name,long revision) throws SQLException {
+        lock();
+        if(rows("SELECT 1 FROM giveaway.filament_color WHERE name=? AND revision=? FOR UPDATE",name,revision).isEmpty())
+            throw new IllegalArgumentException("Color changed or removed. Review the current inventory.");
+        for(String table:List.of("pla_inventory","petg_inventory","tpu_inventory")) {
+            try(var q=prepare("DELETE FROM giveaway."+table+" WHERE color=?",name)) { q.executeUpdate(); }
+        }
+        change("DELETE FROM giveaway.filament_color WHERE name=? AND revision=?",name,revision);
+    }
+
+    private void stock(String table,String name,boolean carried,boolean out) throws SQLException {
+        change("INSERT INTO giveaway."+table+" (color,carried,available) VALUES (?,?,?) "+
+            "ON CONFLICT (color) DO UPDATE SET carried=excluded.carried,available=excluded.available",
+            name,carried,carried && !out);
     }
 
     List<Map<String,String>> periods() throws SQLException {
@@ -98,19 +174,25 @@ final class DrawingStore {
         audit(id,actor,send?"Staging emails authorized":"Preview claim window started");
     }
 
-    void claim(long actor,long id,String name,String address,String prize,String details,String photo,boolean publicity)
+    void claim(long actor,long id,String name,String address,String prize,String details,String photo,boolean publicity,String wording,String color)
             throws SQLException {
         lock();
+        boolean shelf=SHELF.equals(prize) || KITCHEN.equals(prize), hanger=HANGER.equals(prize), bin=BIN.equals(prize), doorstop=DOORSTOP.equals(prize);
+        if((shelf || hanger || bin || doorstop) && colors(prize).stream().noneMatch(c -> c.name().equals(color)))
+            throw new IllegalArgumentException("Choose an available color for your prize.");
+        if (wording.length()>160 || wording.contains("\n") || wording.contains("\r"))
+            throw new IllegalArgumentException("Use one short line for your wording request.");
         if(name.isBlank() || address.isBlank() || name.length()>120 || address.length()>500 || details.length()>1000
             || photo.length()>1000 || (!photo.isEmpty() && !photo.matches("https://[^\\s]+")))
             throw new IllegalArgumentException("Check the name, address and optional HTTPS photo link.");
         change("""
-            INSERT INTO giveaway.claim(winner_id,name,address,prize,details,photo_link,publicity)
-            SELECT w.id,?,?,?,?,?,? FROM giveaway.winner w JOIN giveaway.prize p ON p.kind=w.kind
+            INSERT INTO giveaway.claim(winner_id,name,address,prize,details,photo_link,publicity,plaque_wording,hanger_color,bin_color,doorstop_color,shelf_color)
+            SELECT w.id,?,?,?,?,?,?,CASE WHEN w.kind='Monthly' THEN nullif(trim(?),'') END,?,?,?,?
+            FROM giveaway.winner w JOIN giveaway.prize p ON p.kind=w.kind
             WHERE w.id=? AND w.account_id=? AND p.name=? AND w.replaced_reason IS NULL
               AND w.notified_at+interval '168 hours'>now() AND (w.kind='Weekly' OR trim(?)<>'')
             ON CONFLICT DO NOTHING
-            """,name,address,prize,details,photo,publicity,id,actor,prize,details);
+            """,name,address,prize,details,photo,publicity,wording,hanger?color:null,bin?color:null,doorstop?color:null,shelf?color:null,id,actor,prize,details);
         audit(id,actor,"Claimed");
     }
     void ship(long actor,long id) throws SQLException {
@@ -123,7 +205,7 @@ final class DrawingStore {
     }
     List<Map<String,String>> history() throws SQLException {
         return rows("""
-            SELECT w.*,a.email,e.topic_token,c.name,c.address,c.prize,c.details,c.photo_link,c.publicity,
+            SELECT w.*,a.email,e.topic_token,c.name,c.address,c.prize,c.details,c.photo_link,c.publicity,c.plaque_wording,c.hanger_color,c.bin_color,c.doorstop_color,c.shelf_color,
                CASE WHEN w.replaced_reason IS NOT NULL THEN 'Replaced'
                  WHEN shipped_at IS NOT NULL THEN 'Shipped' WHEN c.winner_id IS NOT NULL THEN 'Claimed'
                  WHEN notified_at IS NULL THEN 'Selected'

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-tar -cf - migrations/V00{1,3,6,7,8,9}__*.sql migrations/V010__*.sql tests/DrawingCheck.java -C ../webapps/ROOT/src/main/java/rv DrawingStore.java |
+tar -cf - migrations/V00{1,3,6,7,8,9}__*.sql migrations/V01{0,1,2,3,4,5,6,7,8}__*.sql tests/DrawingCheck.java -C ../webapps/ROOT/src/main/java/rv DrawingStore.java |
 ssh -o BatchMode=yes lightsail-deploy 'bash -c "
 set -euo pipefail
 work=\$(mktemp -d)

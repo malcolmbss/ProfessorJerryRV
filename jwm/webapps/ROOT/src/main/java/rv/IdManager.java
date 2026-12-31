@@ -70,12 +70,12 @@ final class IdManager implements AutoCloseable {
         }
     }
 
-    record EntryStatus(boolean enteredToday, int weekly, int grand, java.time.LocalDate today) {}
+    record EntryStatus(boolean enteredToday, int weekly, int monthly, int grand, java.time.LocalDate today) {}
 
     EntryStatus entryStatus(long id) throws SQLException {
         try (var c = pool.getConnection();
              var query = c.prepareStatement("""
-                 SELECT entered_today, weekly_entries, grand_entries,
+                 SELECT entered_today, weekly_entries, monthly_entries, grand_entries,
                         (statement_timestamp() AT TIME ZONE 'America/Chicago')::date
                  FROM (VALUES (1)) AS visitor(dummy)
                  LEFT JOIN giveaway.entry_status ON account_id = ?
@@ -84,7 +84,7 @@ final class IdManager implements AutoCloseable {
             try (var rows = query.executeQuery()) {
                 rows.next();
                 return new EntryStatus(rows.getBoolean(1),rows.getInt(2),rows.getInt(3),
-                    rows.getObject(4,java.time.LocalDate.class));
+                    rows.getInt(4),rows.getObject(5,java.time.LocalDate.class));
             }
         }
     }

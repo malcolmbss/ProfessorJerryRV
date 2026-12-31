@@ -69,7 +69,7 @@ public final class SearchFilter extends HttpFilter {
         String path = req.getRequestURI();
         boolean staging = !production || req.getServerName().equalsIgnoreCase("staging.professorjerryrv.com");
         if (staging) res.setHeader("X-Robots-Tag","noindex");
-        if (path.equals(DrawingPortal.ADMIN) || path.equals(DrawingPortal.CLAIM)) {
+        if (path.equals(DrawingPortal.ADMIN) || path.equals(DrawingPortal.INVENTORY) || path.equals(DrawingPortal.CLAIM)) {
             if (giveaway == null || !staging) { res.sendError(404); return; }
             giveaway.portal.handle(req,res,topics);
             return;

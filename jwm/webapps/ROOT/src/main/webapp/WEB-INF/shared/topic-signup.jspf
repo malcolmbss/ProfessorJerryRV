@@ -1,9 +1,9 @@
 <% if (request.getAttribute("signupTopic") instanceof rv.DailyTopics.Topic featuredTopic) {
      String signupAction = (String)request.getAttribute("signupAction"); %>
 <aside class="daily-signup" id="daily-signup" aria-label="Giveaway signup" data-topic="<%= featuredTopic.token() %>">
-  <strong>Professor Jerry&#8217;s Learn &amp; Win</strong><br>
-  Featured topic &middot; <%= rv.Glossary.escape(featuredTopic.title()) %>
-  <div>Weekly RV accessories &middot; Grand prize: a custom miniature of your RV.</div>
+  <a class="lw-signup-title" href="/giveaway.html"><img class="lw-badge" src="/assets/images/learn-win-navy.png" width="64" height="64" alt=""><strong>Professor Jerry&#8217;s Learn &amp; Win</strong></a>
+  Featured Topic &middot; <a href="<%= rv.Glossary.escape(featuredTopic.href()) %><%= featuredTopic.pick() == null ? "#main" : "" %>"><strong><%= rv.Glossary.escape(featuredTopic.title()) %></strong></a>
+  <div>Each daily entry counts toward a weekly RV accessory, a monthly personalized campsite plaque and a quarterly miniature of your RV.</div>
   <small>Staging test only. No prizes awarded. One entry per email per day, resetting at midnight Central.</small>
   <% if (request.getAttribute("signupNotice") instanceof String notice) { %>
     <div role="status"><strong><%= rv.Glossary.escape(notice) %></strong></div>
@@ -33,7 +33,9 @@
         <% } else if (Boolean.TRUE.equals(request.getAttribute("canEnter"))) { %>
           <button name="action" value="enter" class="button button-dark">Enter for today</button>
         <% } else if (Boolean.FALSE.equals(request.getAttribute("canEnter"))) { %>
-          <strong role="status" style="flex-basis:100%">You&#8217;re already entered for today. Come back tomorrow!</strong>
+          <% if (request.getAttribute("signupNotice") == null) { %>
+            <strong role="status" style="flex-basis:100%">You&#8217;re already entered for today. Come back tomorrow!</strong>
+          <% } %>
         <% } else { %>
           <span role="status">We couldn&#8217;t check your entry. Please refresh in a minute.</span>
         <% } %>
