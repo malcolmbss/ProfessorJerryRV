@@ -4,7 +4,7 @@
   <a class="lw-signup-title" href="/giveaway.html"><img class="lw-badge" src="/assets/images/learn-win-navy.png" width="64" height="64" alt=""><strong>Professor Jerry&#8217;s Learn &amp; Win</strong></a>
   Featured Topic &middot; <a href="<%= rv.Glossary.escape(featuredTopic.href()) %><%= featuredTopic.pick() == null ? "#main" : "" %>"><strong><%= rv.Glossary.escape(featuredTopic.title()) %></strong></a>
   <div>Each daily entry counts toward a weekly RV accessory, a monthly personalized campsite plaque and a quarterly miniature of your RV.</div>
-  <small>Staging test only. No prizes awarded. One entry per email per day, resetting at midnight Central.</small>
+  <small><% if (Boolean.TRUE.equals(request.getAttribute("showPreviews"))) { %>Staging test only. No prizes awarded. <% } %>One entry per email per day, resetting at midnight Central.</small>
   <% if (request.getAttribute("signupNotice") instanceof String notice) { %>
     <div role="status"><strong><%= rv.Glossary.escape(notice) %></strong></div>
   <% } %>
@@ -13,8 +13,8 @@
     <input type="hidden" name="csrf" value="<%= request.getAttribute("signupCsrf") %>">
     <fieldset>
     <% if ("verify".equals(signupAction) || Boolean.TRUE.equals(request.getAttribute("needsAgreement"))) { %>
-      <label style="flex-basis:100%"><input type="checkbox" name="agree" value="yes" required style="width:auto">
-        I agree to the <a href="/giveaway-rules.html" target="_blank" rel="noopener">Learn &amp; Win rules</a> for this test.</label>
+      <label style="flex-basis:100%"><input type="checkbox" name="agree" value="<%= request.getAttribute("rulesVersion") %>" required style="width:auto">
+        I agree to the <a href="/giveaway-rules.html" target="_blank" rel="noopener">Learn &amp; Win rules</a>. If I win, the website will show my masked email (for example, J****@******.com). I can choose my first name and last initial instead when I claim.</label>
     <% } %>
     <% if ("send".equals(signupAction)) { %>
       <input type="email" name="email" autocomplete="email" required maxlength="254" placeholder="Email address" aria-label="Email address">

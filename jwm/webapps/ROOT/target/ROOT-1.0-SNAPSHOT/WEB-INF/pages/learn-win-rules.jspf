@@ -1,10 +1,10 @@
 <%@ page pageEncoding="UTF-8" %>
 <article class="container lw-body lw-rules">
-  <p class="eyebrow">Learn &amp; Win &middot; Draft for review</p>
+  <p class="eyebrow">Learn &amp; Win</p>
   <div class="lw-title"><img class="lw-badge" src="/assets/images/learn-win-navy.png" width="96" height="96" alt=""><h1>Official rules</h1></div>
   <p><strong>No purchase necessary. Buying a product or service does not improve your odds.</strong></p>
-  <aside class="lw-note"><strong>This is a rehearsal.</strong> Staging entries have no prize value and will not transfer to a live drawing.
-    Use sample information for test claims. The proposed live rules below still need final dates, prize quantities and values, sponsor mailing address and fulfillment terms.</aside>
+  <% if (Boolean.TRUE.equals(request.getAttribute("showPreviews"))) { %><aside class="lw-note"><strong>This is a rehearsal.</strong> Staging entries have no prize value and will not transfer to a live drawing.
+    Use sample information for test claims. The proposed live rules below still need final dates, prize quantities and values, sponsor mailing address and fulfillment terms.</aside><% } %>
   <section id="prize-safety" class="lw-note">
     <h2>Watch out for fake prize notices</h2>
     <p><strong>Professor Jerry RV will NEVER ask for a credit card, bank details or payment to claim a prize.</strong>
@@ -15,17 +15,17 @@
     <p>If a message looks suspicious, don&rsquo;t reply or click its links. Contact <a href="mailto:info@professorjerryrv.com">info@professorjerryrv.com</a> directly or <a href="https://reportfraud.ftc.gov/">report the scam to the FTC</a>.</p>
   </section>
   <h2>Who can enter</h2>
-  <p>Malcolm Enterprises LLC, doing business as Professor Jerry RV, sponsors Learn &amp; Win. The proposed giveaway is open to legal residents of the 48 contiguous United States and the District of Columbia who are at least 18 and have reached the age of majority where they live.</p>
+  <p>Malcolm Enterprises LLC, doing business as Professor Jerry RV, sponsors Learn &amp; Win. The giveaway is open to legal residents of the 48 contiguous United States and the District of Columbia who are at least 18 and have reached the age of majority where they live.</p>
   <p>The sponsor’s owners, employees, giveaway administrators, their immediate families and members of their households are ineligible. Void where prohibited.</p>
   <h2>How to enter for free</h2>
-  <p>Starting January 1, 2027, visit <a href="/giveaway.html">Learn &amp; Win</a>, open a featured topic and use its signup form. Verify your email and accept these rules. On later visits, select <strong>Enter for today</strong>. Check for confirmation on the page.</p>
+  <p>Starting December 31, 2026, visit <a href="/giveaway.html">Learn &amp; Win</a>, open a featured topic and use its signup form. Verify your email and accept these rules. On later visits, select <strong>Enter for today</strong>. Check for confirmation on the page.</p>
   <p>Use one email address per person. Limit one entry per person per calendar day across all topics. Older topic links count for the current day. Only completed entries recorded by the sponsor’s server count. No purchase, social media activity, affiliate link click or marketing subscription is required.</p>
   <h2>Entry periods and drawings</h2>
-  <p>All times are Central. Each eligible entry counts for the weekly, monthly and quarterly drawings covering the entry date. Daily periods start at midnight. With New Year&#8217;s Day falling on a Friday, we&#8217;re combining the holiday weekend and the first full week. Entries from January 1&ndash;10 count toward the first drawing on Monday, January 11, 2027.</p>
+  <p>All times are Central. Each eligible entry counts for the weekly, monthly and quarterly drawings covering the entry date. Daily periods start at midnight. December 31, 2026 entries count toward the January plaque and the first quarter of 2027. You may enter again on January 1. With New Year&#8217;s Day falling on a Friday, we&#8217;re combining the holiday weekend and the first full week. Early entries on December 31 and entries from January 1&ndash;10 count toward the first drawing on Monday, January 11, 2027.</p>
   <ul>
     <li><strong>Weekly.</strong> A full week runs Monday through Sunday. Entries close at midnight as Monday begins. One winner is selected on Monday.</li>
-    <li><strong>Monthly.</strong> Entries close at midnight as a new calendar month begins. On the first day of that month, one winner is selected from the previous month’s entries. The first proposed plaque drawing is February 1, 2027.</li>
-    <li><strong>Quarterly.</strong> Entries close at midnight as January 1, April 1, July 1 or October 1 begins. One winner is selected for the preceding calendar quarter. The first proposed grand prize drawing is April 1, 2027.</li>
+    <li><strong>Monthly.</strong> Entries close at midnight as a new calendar month begins. On the first day of that month, one winner is selected from the previous month’s entries. The first plaque drawing is February 1, 2027.</li>
+    <li><strong>Quarterly.</strong> Entries close at midnight as January 1, April 1, July 1 or October 1 begins. One winner is selected for the preceding calendar quarter. The first grand prize drawing is April 1, 2027.</li>
   </ul>
   <p>Each eligible entry has an equal chance in a random drawing. Your odds depend on your number of eligible entries and the total eligible entries for that drawing. A delayed selection does not extend an entry period.</p>
   <p>Limit one weekly win per calendar quarter and one grand prize win per calendar year. The last day of the entry period determines which quarter or year applies. Prior winners remain eligible for each new monthly drawing. Winning one type of prize does not affect eligibility for the other two.</p>
@@ -40,7 +40,7 @@
   <p>We email the selected entrant at the address used to enter. Within seven days (168 hours) of notification, verify that address on the <a href="/giveaway/claim.html">claim page</a>, confirm eligibility and provide your name, shipping address and prize details. <a href="#prize-safety">How to spot a fake prize notice</a>.</p>
   <p>If a claim expires, we may randomly select an alternate from the remaining eligible entries. Incomplete, fraudulent, automated or duplicate entries may be disqualified. We may suspend a drawing if a technical problem or interference prevents fair selection.</p>
   <h2>Privacy and results</h2>
-  <p>We use your information to administer the drawings and fulfill prizes as described in our <a href="/privacy.html">privacy policy</a>. Permission to publish your first name and last initial on the <a href="/giveaway-winners.html">winners page</a> is optional and does not affect eligibility. Photo publication requires separate permission.</p>
+  <p>We use your information to administer the drawings and fulfill prizes as described in our <a href="/privacy.html">privacy policy</a>. When selected, winners appear on the public <a href="/giveaway-winners.html">winners page</a> and in recent results with the drawing date, prize, claim or shipping status and a masked email. For example, jordan@example.com appears as <strong>J****@******.com</strong>. We show only the first character and the final domain suffix. The number of stars is fixed. When claiming, you may choose to show your first name and last initial instead. This choice does not affect eligibility. If we cannot safely mask an address, we show a winner number. Photo publication requires separate permission.</p>
   <h2>Independence and questions</h2>
   <p>Facebook and Amazon do not sponsor, endorse, administer or associate themselves with this giveaway. You provide your information to the sponsor. To the extent permitted by law, entrants release Facebook from liability arising from this promotion.</p>
   <p>Questions about eligibility, results or an email you received? Contact <a href="mailto:info@professorjerryrv.com">info@professorjerryrv.com</a>.</p>

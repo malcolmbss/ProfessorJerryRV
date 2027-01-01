@@ -171,7 +171,7 @@ public final class DrawingStore {
             """,id);
         for(int day:new int[]{0,3,6})
             change("INSERT INTO giveaway.notification(winner_id,day_offset,due_at,send_enabled) VALUES (?,?,now()+? * interval '24 hours',?)",id,day,day,send);
-        audit(id,actor,send?"Staging emails authorized":"Preview claim window started");
+        audit(id,actor,send?"Emails authorized":"Preview claim window started");
     }
 
     void claim(long actor,long id,String name,String address,String prize,String details,String photo,boolean publicity,String wording,String color)

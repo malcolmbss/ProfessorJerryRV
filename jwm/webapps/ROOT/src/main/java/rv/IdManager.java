@@ -23,14 +23,15 @@ final class IdManager implements AutoCloseable {
         }
     }
 
-    IdManager() throws IOException {
+    IdManager(boolean production) throws IOException {
+        String database = production ? "pjrv_prod" : "pjrv_staging";
         Properties config = new Properties();
-        try (var in = Files.newInputStream(Path.of("/etc/pjrv/staging.properties"))) {
+        try (var in = Files.newInputStream(Path.of("/etc/pjrv", production ? "prod.properties" : "staging.properties"))) {
             config.load(in);
         }
-        if (!"pjrv_staging_app".equals(config.getProperty("username"))
-                || !config.getProperty("jdbcUrl","").contains("/pjrv_staging?sslmode=verify-full&"))
-            throw new IOException("Unexpected staging configuration");
+        if (!(database + "_app").equals(config.getProperty("username"))
+                || !config.getProperty("jdbcUrl","").contains("/" + database + "?sslmode=verify-full&"))
+            throw new IOException("Unexpected database configuration");
         var settings = new HikariConfig(config);
         // Tomcat initializes DriverManager before the WAR's drivers are visible.
         settings.setDriverClassName("org.postgresql.Driver");

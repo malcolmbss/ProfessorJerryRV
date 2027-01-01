@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: rv.GiveawayTest
 -------------------------------------------------------------------------------
-Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.208 s -- in rv.GiveawayTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.098 s -- in rv.GiveawayTest

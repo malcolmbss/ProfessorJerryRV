@@ -6,6 +6,13 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 class GiveawayTest {
+    @Test void maskedRevealUsesFixedWidthAndOnlyTheFinalSuffix() {
+        assertEquals("J****@******.com", DrawingPortal.maskedEmail("jordan@example.COM"));
+        assertEquals("J****@******.com", DrawingPortal.maskedEmail("J@a.com"));
+        assertEquals("A****@******.uk", DrawingPortal.maskedEmail("amy+rv@example.co.uk"));
+        assertEquals("Email hidden", DrawingPortal.maskedEmail("invalid"));
+    }
+
     @Test void claimSwatchesSubmitColorNames() {
         var html=new StringBuilder();
         DrawingPortal.colorPicker(html,"shelf","shelfColor","Shelf color",java.util.List.of(
@@ -49,8 +56,8 @@ class GiveawayTest {
     @Test void drawingDatesFollowTheCurrentEntryPeriods() {
         var december = Giveaway.Drawings.next(LocalDate.of(2026,12,31));
         assertEquals(LocalDate.of(2027,1,11),december.weekly());
-        assertEquals(LocalDate.of(2027,1,1),december.grand());
-        assertEquals(LocalDate.of(2027,1,1),december.monthly());
+        assertEquals(LocalDate.of(2027,4,1),december.grand());
+        assertEquals(LocalDate.of(2027,2,1),december.monthly());
         assertEquals(LocalDate.of(2028,3,1),Giveaway.Drawings.next(LocalDate.of(2028,2,29)).monthly());
         var january = Giveaway.Drawings.next(LocalDate.of(2027,1,3));
         for(int day=1;day<=10;day++)
@@ -68,9 +75,11 @@ class GiveawayTest {
         assertEquals("Lax",cookie.getAttribute("SameSite"));
         assertEquals("/",cookie.getPath());
         assertNull(cookie.getDomain());
-        assertTrue(Giveaway.emailBody("123456").contains("Never share this code"));
+        assertFalse(Giveaway.emailBody("123456", true).contains("staging"));
+        assertTrue(Giveaway.emailBody("123456", false).contains("staging"));
+        assertTrue(Giveaway.emailBody("123456", true).contains("Never share this code"));
         assertEquals(0,Giveaway.browserCookie(null).getMaxAge());
-        assertTrue(Giveaway.emailBody("123456").contains("\r\n\r\n123456\r\n\r\n"));
+        assertTrue(Giveaway.emailBody("123456", true).contains("\r\n\r\n123456\r\n\r\n"));
     }
     @Test void singleUseAndExpiry() {
         Instant now = Instant.EPOCH;

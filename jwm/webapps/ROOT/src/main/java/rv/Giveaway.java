@@ -12,33 +12,39 @@ import java.time.temporal.TemporalAdjusters;
 import java.util.*;
 
 final class Giveaway implements AutoCloseable {
-    private static final String RULES_VERSION = "learn-win-staging-2";
+    private final String rulesVersion;
+    final boolean production;
     public record Result(String date,String kind,String name,String prize) {}
     private static final DateTimeFormatter DRAW_DATE = DateTimeFormatter.ofPattern("EEEE, MMMM d, uuuu", Locale.US);
     record Drawings(LocalDate weekly, LocalDate monthly, LocalDate grand) {
         static Drawings next(LocalDate today) {
+            if (today.equals(DailyTopics.START.minusDays(1))) today = DailyTopics.START;
             int months = 3 - (today.getMonthValue() - 1) % 3;
             LocalDate monday = today.with(TemporalAdjusters.next(DayOfWeek.MONDAY));
             return new Drawings(monday.equals(LocalDate.of(2027,1,4)) ? monday.plusWeeks(1) : monday,
                 today.withDayOfMonth(1).plusMonths(1), today.withDayOfMonth(1).plusMonths(months));
         }
     }
-    private final IdManager accounts = new IdManager();
+    private final IdManager accounts;
     private final SecureRandom random = new SecureRandom();
     private final Map<String,Instant> sent = new HashMap<>();
     private final Session mail;
     private final java.util.concurrent.ScheduledExecutorService reminders =
         java.util.concurrent.Executors.newSingleThreadScheduledExecutor();
-    final DrawingPortal portal = new DrawingPortal(accounts,this);
+    final DrawingPortal portal;
 
-    Giveaway() throws IOException {
+    Giveaway(boolean production) throws IOException {
+        this.production = production;
+        rulesVersion = production ? "learn-win-2027-2" : "learn-win-staging-3";
+        accounts = new IdManager(production);
+        portal = new DrawingPortal(accounts,this);
         Properties props = new Properties();
         props.setProperty("mail.smtp.host","127.0.0.1");
         props.setProperty("mail.smtp.port","587");
         for (String timeout : List.of("connectiontimeout","timeout","writetimeout"))
             props.setProperty("mail.smtp." + timeout,"6000");
         mail = Session.getInstance(props);
-        reminders.scheduleWithFixedDelay(new PrizeMail(accounts,mail),30,60,java.util.concurrent.TimeUnit.SECONDS);
+        reminders.scheduleWithFixedDelay(new PrizeMail(accounts,mail,production),30,60,java.util.concurrent.TimeUnit.SECONDS);
     }
 
     static final class Challenge {
@@ -78,17 +84,17 @@ final class Giveaway implements AutoCloseable {
         var message = new MimeMessage(mail);
         message.setFrom(new InternetAddress("noreply@professorjerryrv.com"));
         message.setRecipient(Message.RecipientType.TO,recipient);
-        message.setSubject("Professor Jerry RV staging verification code");
-        message.setText(("admin".equals(purpose) ? "Administrator sign-in.\r\n\r\n" : "") + emailBody(code));
+        message.setSubject(production ? "Professor Jerry RV verification code" : "Professor Jerry RV staging verification code");
+        message.setText(("admin".equals(purpose) ? "Administrator sign-in.\r\n\r\n" : "") + emailBody(code, production));
         Transport.send(message);
         session.setAttribute(purpose,new Challenge(email,code,Instant.now()));
         return "Check your email for a six-digit code.";
     }
 
-    static String emailBody(String code) {
+    static String emailBody(String code, boolean production) {
         return "Your Professor Jerry RV verification code is\r\n\r\n" + code
             + "\r\n\r\nEnter it in the same browser within 10 minutes. Never share this code with anyone, including Professor Jerry.\r\n\r\n"
-            + "This is a staging test of the RV Accessory Giveaway. No prize entry will be awarded. "
+            + (production ? "" : "This is a staging test of the RV Accessory Giveaway. No prize entry will be awarded. ")
             + "If you didn't request this code, ignore this email.";
     }
 
@@ -193,7 +199,7 @@ final class Giveaway implements AutoCloseable {
             signedIn(req,res,account);
         } else if (account == null || !"enter".equals(action)) return "Please try again.";
         if (accounts.isAdmin(account.id())) return null;
-        if (!accepted(account.id(), "yes".equals(req.getParameter("agree"))))
+        if (!accepted(account.id(), rulesVersion.equals(req.getParameter("agree"))))
             return "Please read and accept the Learn & Win rules before entering.";
         return accounts.enter(account.id(),topic)
             ? "Your entry for today has been successfully registered."
@@ -206,12 +212,12 @@ final class Giveaway implements AutoCloseable {
                 INSERT INTO giveaway.rules_acceptance(account_id,version) VALUES (?,?) ON CONFLICT DO NOTHING
                 """)) {
                 q.setLong(1,id);
-                q.setString(2,RULES_VERSION);
+                q.setString(2,rulesVersion);
                 q.executeUpdate();
                 return true;
             }
             return !new DrawingStore(c).rows("SELECT 1 FROM giveaway.rules_acceptance WHERE account_id=? AND version=?",
-                    id,RULES_VERSION).isEmpty();
+                    id,rulesVersion).isEmpty();
         }
     }
 
@@ -230,7 +236,7 @@ final class Giveaway implements AutoCloseable {
     void results(HttpServletRequest req,boolean archive) {
         try (var c = accounts.connection()) {
             var rows = new DrawingStore(c).rows("""
-                SELECT to_char(draw_date,'FMMonth FMDD, YYYY') AS day,kind,display_name,prize
+                SELECT to_char(draw_date,'FMMonth FMDD, YYYY') AS day,kind,display_name,prize,prize_status
                 FROM giveaway.public_results ORDER BY draw_date DESC,kind
                 """ + (archive ? "" : " LIMIT 3"));
             req.setAttribute("results",rows);
@@ -276,6 +282,7 @@ final class Giveaway implements AutoCloseable {
                 return true;
             }
             req.setAttribute("signupTopic",topic);
+            req.setAttribute("rulesVersion",rulesVersion);
             req.setAttribute("signupCsrf",csrf);
             req.setAttribute("signupNotice",session.getAttribute("signupNotice"));
             session.removeAttribute("signupNotice");

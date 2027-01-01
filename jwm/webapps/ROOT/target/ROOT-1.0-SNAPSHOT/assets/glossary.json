@@ -1,5 +1,19 @@
 [
   {
+    "id": "four-way-plug",
+    "name": "4-Pin (4-Way) Flat Plug",
+    "descriptor": "Four-way flat trailer connector",
+    "definition": "The small plug with four contacts in a row that you’ll see on U-Haul trailers and many small flatbed trailers. It connects the trailer’s running lights, brake lights and turn signals to the tow vehicle and provides a ground. Some tow vehicles have only a 4-way socket. Most travel trailers need a 7-way connection so the tow vehicle’s brake controller can operate the trailer’s electric brakes. A simple plug adapter alone won’t add brake control.",
+    "images": [
+      {
+        "src": "assets/images/four-way-plug.png",
+        "alt": "Trailer-side 4-way flat plug with one recessed socket and three exposed brass pins in a row."
+      }
+    ],
+    "category": "Towing and Hitches",
+    "recentlyAdded": true
+  },
+  {
     "id": "air-conditioner-soft-start",
     "name": "Air Conditioner Soft Start",
     "descriptor": "a.k.a. A/C soft starter",

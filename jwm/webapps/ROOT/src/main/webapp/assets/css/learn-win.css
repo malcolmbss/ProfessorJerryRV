@@ -30,7 +30,9 @@
 .lw-prizes article { background:var(--cream); padding:1.25rem; border-radius:.85rem; }
 .lw-prizes img { width:100%; height:auto; aspect-ratio:8/5; object-fit:contain; border-radius:.5rem; margin-bottom:1rem; }
 /* Match the photographed shelf widths (1052 / 1216) and align the feet. */
-#kitchen-photo { scale:.865; translate:0 12%; }
+/* Center the shelf within the transparent padding of the square product photo. */
+#kitchen-photo { scale:1.24; translate:0 -2%; }
+#kitchen-photo + img { scale:1.045; }
 :is(#medicine-shelf, #kitchen-shelf) p + p { margin-top:.85rem; }
 .lw-prizes p,.lw-grand p:last-child { margin:0; }
 .lw-prize-divider {

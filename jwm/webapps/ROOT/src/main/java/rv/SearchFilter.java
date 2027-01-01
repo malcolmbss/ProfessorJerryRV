@@ -21,9 +21,9 @@ public final class SearchFilter extends HttpFilter {
     @Override public void init() {
         var context = getServletContext();
         production = SITE.equals(context.getInitParameter("deploymentOrigin"));
-        if ("https://staging.professorjerryrv.com".equals(context.getInitParameter("deploymentOrigin"))) {
-            try { giveaway = new Giveaway(); }
-            catch (Exception e) { context.log("Staging signup unavailable: " + e.getClass().getSimpleName()); }
+        if (production || "https://staging.professorjerryrv.com".equals(context.getInitParameter("deploymentOrigin"))) {
+            try { giveaway = new Giveaway(production); }
+            catch (Exception e) { context.log("Signup unavailable: " + e.getClass().getSimpleName()); }
         }
         glossary = new Glossary(context);
         try {
@@ -70,7 +70,7 @@ public final class SearchFilter extends HttpFilter {
         boolean staging = !production || req.getServerName().equalsIgnoreCase("staging.professorjerryrv.com");
         if (staging) res.setHeader("X-Robots-Tag","noindex");
         if (path.equals(DrawingPortal.ADMIN) || path.equals(DrawingPortal.INVENTORY) || path.equals(DrawingPortal.CLAIM)) {
-            if (giveaway == null || !staging) { res.sendError(404); return; }
+            if (giveaway == null) { res.sendError(404); return; }
             giveaway.portal.handle(req,res,topics);
             return;
         }
@@ -93,7 +93,7 @@ public final class SearchFilter extends HttpFilter {
                 || path.startsWith("/glossary/") || path.startsWith("/quick-reads/"))) {
             if (!res.containsHeader("Cache-Control")) res.setHeader("Cache-Control", "no-cache");
             var current = topics.today(java.time.LocalDate.now(DailyTopics.CENTRAL));
-            if (current == null && staging) current = topics.today(DailyTopics.START);
+            if (current == null && (staging || java.time.LocalDate.now(DailyTopics.CENTRAL).equals(DailyTopics.START.minusDays(1)))) current = topics.today(DailyTopics.START);
             if (current != null) {
                 req.setAttribute("dailyTopic", current);
                 var selected = topics.select(current, path, req.getParameter("topic"));

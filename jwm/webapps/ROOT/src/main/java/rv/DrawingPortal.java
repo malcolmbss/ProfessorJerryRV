@@ -169,8 +169,8 @@ final class DrawingPortal {
             if(admin) req.getRequestDispatcher("/WEB-INF/shared/admin-header.jsp").include(req,res);
             out.print("<main id=main><header>"
                 +"<a href='/giveaway.html'><img src='/assets/images/learn-win-navy.png' width=72 height=72 alt='Learn and Win'></a>"
-                +"Professor Jerry RV &middot; Staging</header><h1>"+title+"</h1>"
-                +(inventory?"":"<p>Test drawings only. Use sample shipping details. All times Central.</p>"));
+                +"Professor Jerry RV"+(giveaway.production?"":" &middot; Staging")+"</header><h1>"+title+"</h1>"
+                +(inventory || giveaway.production?"":"<p>Test drawings only. Use sample shipping details. All times Central.</p>"));
             if(!admin) out.print("<p><strong>We will NEVER ask for a credit card or payment to claim a prize.</strong> "
                 +"Never share your verification code. <a href='/giveaway-rules.html#prize-safety'>Check a prize notice safely</a>.</p>");
             if(s.getAttribute("portalNotice") instanceof String notice) out.print("<p role=status>"+escape(notice)+"</p>");
@@ -242,9 +242,9 @@ final class DrawingPortal {
                     case "deleteColor" -> field(r,"name")+" removed from inventory.";
                     case "stock" -> field(r,"name")+" saved. Prize colors updated.";
                     case "draw" -> "Winner recorded. See drawing history below.";
-                    case "notify" -> "Seven-day test claim period started. " + ("yes".equals(field(r,"sendMail"))?"Test emails queued.":"Preview only.");
+                    case "notify" -> "Seven-day claim period started. " + ("yes".equals(field(r,"sendMail"))?"Emails queued.":"Preview only.");
                     case "ship" -> "Marked shipped.";
-                    default -> "Your test claim was recorded.";
+                    default -> "Your claim was recorded.";
                 };
             } catch(SQLException | RuntimeException e) {
                 db.rollback(); throw e;
@@ -368,12 +368,19 @@ final class DrawingPortal {
         }
     }
 
+    static String maskedEmail(String email) {
+        if (email == null || !email.matches("[A-Za-z0-9][^@]*@[^@]+[.][A-Za-z]{2,63}"))
+            return "Email hidden";
+        return Character.toUpperCase(email.charAt(0)) + "****@******."
+            + email.substring(email.lastIndexOf('.') + 1).toLowerCase(java.util.Locale.ROOT);
+    }
+
     private void dashboard(StringBuilder b,DrawingStore store,String form,DailyTopics topics,String reveal) throws SQLException {
         var history=store.history();
         if(!reveal.isEmpty()) {
             for(var w:history) if(reveal.equals(w.get("id"))) {
                 b.append("<section class=reveal><h2>We have a winner!</h2><strong>")
-                    .append(escape(w.get("email").substring(0,1))).append("***</strong><p>")
+                    .append(escape(maskedEmail(w.get("email")))).append("</strong><p>")
                     .append(text(w,"kind")).append(" drawing &middot; ").append(text(w,"draw_date"))
                     .append("</p><p>Winning entry &middot; ").append(text(w,"entry_day")).append(" &middot; ")
                     .append(escape(topics.title(w.get("topic_token")))).append("</p><p>")
@@ -398,7 +405,7 @@ final class DrawingPortal {
             .append(escape(topics.title(w.get("topic_token")))).append("</p>");
         if(w.get("deadline")!=null) b.append("<p>Claim deadline &middot; ").append(text(w,"deadline")).append("</p>");
         if(status.equals("Selected")) b.append(form).append(hidden("id",id))
-            .append("<label><input type=checkbox name=sendMail value=yes> Send actual test email to the winner and reminders on days 3 and 6 if unclaimed. Leave unchecked for preview only.</label>")
+            .append("<label><input type=checkbox name=sendMail value=yes> Send email to the winner and reminders on days 3 and 6 if unclaimed. Leave unchecked for preview only.</label>")
             .append(button("notify","Start seven-day claim period")).append("</form>");
         if(status.equals("Expired")) b.append(drawForm(form,w,true));
         if(w.get("name")!=null) {
@@ -420,7 +427,7 @@ final class DrawingPortal {
                     b.append("<p><strong>Optional request for review</strong> &middot; ").append(text(w,"plaque_wording"))
                         .append("</p><p>Use the standard wording unless you approve the request.</p>");
             }
-            b.append("<p>Public announcement permission &middot; ")
+            b.append("<p>Permission to display name &middot; ")
                 .append("t".equals(w.get("publicity"))?"Yes":"No").append("</p>");
             if(status.equals("Claimed")) b.append(form).append(hidden("id",id)).append(button("ship","Mark shipped")).append("</form>");
             b.append("</details>");
@@ -448,10 +455,11 @@ final class DrawingPortal {
         }
         b.append("<details><summary>Activity log</summary>");
         for(var log:store.rows("""
-            SELECT event,actor,to_char(recorded_at AT TIME ZONE 'America/Chicago','YYYY-MM-DD HH24:MI') stamp
-            FROM giveaway.audit_log WHERE winner_id=? ORDER BY recorded_at
+            SELECT l.event,a.email,to_char(l.recorded_at AT TIME ZONE 'America/Chicago','YYYY-MM-DD HH24:MI') stamp
+            FROM giveaway.audit_log l JOIN id_manager.account a ON a.account_id=l.actor
+            WHERE l.winner_id=? ORDER BY l.recorded_at
             """,id))
-            b.append("<p>").append(text(log,"stamp")).append(" &middot; Account ").append(text(log,"actor"))
+            b.append("<p>").append(text(log,"stamp")).append(" &middot; ").append(text(log,"email"))
                 .append(" &middot; ").append(text(log,"event")).append("</p>");
         b.append("</details></section>");
     }
@@ -524,8 +532,8 @@ final class DrawingPortal {
             } else b.append(input("details",grand?"RV year, make and model":"Dimensions or compatibility notes",
                 "maxlength=1000"+(grand?" required":"")));
             if(grand) b.append(input("photo","Optional HTTPS link to RV photos","type=url maxlength=1000"));
-            b.append("<label><input type=checkbox name=publicity value=yes> You may announce my first name and last initial.</label>")
-                .append(button("claim","Submit test claim")).append("</form></section>");
+            b.append("<label><input type=checkbox name=publicity value=yes> Show my first name and last initial on the public winners page instead of my masked email or winner number. Leave unchecked to keep my name private.</label>")
+                .append(button("claim","Submit claim")).append("</form></section>");
         }
     }
 }

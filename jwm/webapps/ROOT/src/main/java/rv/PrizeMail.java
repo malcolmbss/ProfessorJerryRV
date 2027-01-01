@@ -5,8 +5,8 @@ import jakarta.mail.internet.*;
 import java.sql.*;
 import java.util.logging.Logger;
 
-/** Only notifications explicitly authorized by a staging administrator can be sent. */
-record PrizeMail(IdManager accounts, Session mail) implements Runnable {
+/** Only notifications explicitly authorized by an administrator can be sent. */
+record PrizeMail(IdManager accounts, Session mail, boolean production) implements Runnable {
     private static final Logger LOG=Logger.getLogger(PrizeMail.class.getName());
     @Override public void run() {
         try {
@@ -44,18 +44,18 @@ record PrizeMail(IdManager accounts, Session mail) implements Runnable {
             var message=new MimeMessage(mail);
             message.setFrom(new InternetAddress("noreply@professorjerryrv.com"));
             message.setRecipient(Message.RecipientType.TO,new InternetAddress(row.get("email"),true));
-            message.setSubject("[STAGING TEST] Professor Jerry RV "+switch(row.get("day_offset")) {
-                case "0" -> "test winner selection";
-                case "3" -> "test claim reminder";
-                default -> "final test claim reminder";
+            message.setSubject((production ? "" : "[STAGING TEST] ") + "Professor Jerry RV "+switch(row.get("day_offset")) {
+                case "0" -> "winner selection";
+                case "3" -> "claim reminder";
+                default -> "final claim reminder";
             });
-            message.setText("This is a staging test. No actual prize is awarded.\r\n\r\n"
-                +"Your "+row.get("kind")+" drawing test entry was selected. Verify this email address and use sample shipping details by "
-                +row.get("deadline")+" Central.\r\n\r\nhttps://staging.professorjerryrv.com"+DrawingPortal.CLAIM
+            message.setText((production ? "" : "This is a staging test. No actual prize is awarded.\r\n\r\n")
+                +"Your "+row.get("kind")+" drawing entry was selected. Verify this email address and submit your claim by "
+                +row.get("deadline")+" Central.\r\n\r\nhttps://" + (production ? "" : "staging.") + "professorjerryrv.com"+DrawingPortal.CLAIM
                 +"\r\n\r\nProfessor Jerry RV will NEVER ask for a credit card, payment or shipping fee to claim a prize. Never share your verification code.");
             Transport.send(message);
             sent=true;
-        } catch(MessagingException e) { LOG.warning("Test notification delivery failed for winner "+row.get("winner_id")); }
+        } catch(MessagingException e) { LOG.warning("Notification delivery failed for winner "+row.get("winner_id")); }
         try(var q=db.prepareStatement("""
             UPDATE giveaway.notification SET attempts=attempts+1,last_attempt=now(),
             sent_at=CASE WHEN ? THEN now() END WHERE winner_id=? AND day_offset=?

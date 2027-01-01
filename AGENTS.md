@@ -2,7 +2,11 @@
 
 Save every new or edited Facebook image in `S:\Repositories\ProfessorJerryRV\Facebook`.
 
+For tall Facebook images, keep the artwork full width and leave about 5% clear space above the headline and below the footer logos to allow for feed cropping. Adjust spacing and text layout while preserving cartoon Jerry’s original proportions.
+
 # Web updates
+
+Whenever you add an article, glossary entry or Amazon pick, update the giveaway Topic of the Day list in `jwm/webapps/ROOT/src/main/webapp/WEB-INF/daily-topics.tsv`. Append the next Central date with a unique topic token, preserve existing dates and links, and verify DailyTopicsTest passes.
 
 After each completed web update, run `mvn clean install` from `jwm/` using the default staging profile. This syncs images and deploys the WAR to staging. Check both the Maven result and the Tomcat deployment response and report any failure or unverified deployment. Do not select production unless explicitly requested.
 

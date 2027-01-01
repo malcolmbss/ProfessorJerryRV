@@ -64,9 +64,11 @@ public final class Glossary {
         String category = term.getString("category");
         String id = term.getString("id");
         var family = Set.of("microlite", "minilite", "ultralite");
+        var plugs = Set.of("four-way-plug", "seven-way-plug");
         return alphabetical.stream().filter(t -> !t.equals(term) && t.getString("category").equals(category))
             .sorted(Comparator.comparingInt(t -> {
                 String other = t.getString("id");
+                if (plugs.contains(id) && plugs.contains(other)) return 0;
                 if (family.contains(id) && family.contains(other)) return 0;
                 if (term.getString("definition").toLowerCase(Locale.ROOT)
                         .contains(t.getString("name").toLowerCase(Locale.ROOT))) return 1;
